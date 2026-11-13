@@ -1,6 +1,7 @@
 {
   "schema": 1,
   "pages": [
-    {"file": "index.html", "nav": "课程简介"}
+    {"file": "index.html", "nav": "课程简介"},
+    {"file": "chapter1-statics.html", "nav": "第 1 章 静力学基础"}
   ]
 }
