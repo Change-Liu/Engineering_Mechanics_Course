@@ -1,0 +1,58 @@
+.university-course .lesson-supplement { padding-top: 0; }
+.university-course .lesson-supplement > h3:first-child { margin-top: 0; }
+.lesson-table-wrap { overflow-x: auto; margin: 22px 0; }
+.lesson-table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.8; }
+.lesson-table th, .lesson-table td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.lesson-table thead th { color: #22516b; background: #f3f7f9; font-weight: 600; }
+.lesson-table tbody th { color: #22516b; font-weight: 600; min-width: 90px; }
+.lesson-figure { margin: 24px 0; }
+.lesson-figure img { width: 100%; height: auto; max-height: 280px; }
+.lesson-lab { container-type: inline-size; scroll-margin-top: 98px; }
+.lesson-lab-grid { display: grid; grid-template-columns: minmax(220px,.9fr) minmax(0,1.2fr); gap: 24px; align-items: start; }
+.lesson-controls, .lesson-observation { min-width: 0; }
+.lesson-controls { display: grid; gap: 14px; align-content: start; }
+.lesson-input-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.lesson-controls label { display: grid; gap: 5px; font-size: 13px; color: #4d5b64; line-height: 1.5; }
+.lesson-controls :is(input,select) { min-height: 36px; padding: 6px 8px; font-size: 14px; }
+.lesson-controls .lab-reset { justify-self: start; }
+.lesson-controls fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+.lesson-controls legend { padding: 0; margin-bottom: 8px; font-size: 13px; color: #4d5b64; }
+.lesson-modes { display: flex; gap: 0; flex-wrap: wrap; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+.lesson-modes button { background: none; border: 0; border-bottom: 2px solid transparent; color: #4d5b64; font: inherit; font-size: 13px; padding: 9px 12px; cursor: pointer; }
+.lesson-modes button[aria-pressed="true"] { border-bottom-color: #0079ba; color: #006398; font-weight: 600; }
+.lesson-plot { margin: 0 0 10px; min-width: 0; }
+.lesson-plot > svg { display: block; width: 100%; height: auto; max-height: 200px; }
+.lesson-plot figcaption { margin-top: 6px; }
+.lesson-plot text { font-size: 13px; fill: #465660; }
+.lesson-readouts { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 10px; margin: 12px 0 0; }
+.lesson-readouts > div { min-width: 0; border-bottom: 1px solid var(--line); padding: 4px 0; }
+.lesson-readouts dt { font-size: 13px; line-height: 1.5; color: #56626a; min-height: 20px; }
+.lesson-readouts dd { font-size: 15px; line-height: 1.5; font-weight: 600; margin: 2px 0 0; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.university-course .lesson-lab .lab-conclusion { margin: 14px 0 0; font-size: 13px; line-height: 1.7; padding: 10px 12px; min-height: 42px; }
+.lesson-lab[data-invalid="true"] .lab-conclusion { border-left-color: #c62c30; }
+.material-matrix { overflow-x: auto; min-height: 265px; }
+.university-course .material-matrix mjx-container[display="true"] { margin: 0 !important; font-size: 92% !important; }
+.material-count { font-size: 15px; line-height: 1.6; color: #22516b; }
+.material-count output { font-size: 26px; font-weight: 650; display: block; }
+.lesson-note { font-size: 14px; color: #56626a; }
+.hooke-quiz fieldset { border: 0; border-bottom: 1px solid var(--line); margin: 0 0 20px; padding: 0 0 16px; min-width: 0; }
+.hooke-quiz legend { font-size: 15px; font-weight: 600; margin-bottom: 12px; }
+.hooke-quiz label { display: flex; align-items: start; gap: 9px; font-size: 14px; line-height: 1.8; padding: 6px 0; cursor: pointer; }
+.hooke-quiz input { width: 16px; min-height: 16px; flex: 0 0 16px; margin-top: 5px; }
+.hooke-quiz [data-feedback] { font-size: 14px; color: #22516b; margin-top: 8px; }
+.hooke-quiz [data-feedback]:empty { display: none; }
+.hooke-quiz [data-correct="false"] { color: #a92128; }
+.hooke-page .doc-hero { min-height: 0; }
+@container (max-width: 560px) {
+  .lesson-lab-grid { grid-template-columns: minmax(0,1fr); gap: 18px; }
+  .lesson-plot > svg { max-height: 180px; }
+}
+@media (max-width: 600px) {
+  .lesson-lab-grid { grid-template-columns: minmax(0,1fr); }
+  .lesson-table { font-size: 13px; }
+  .lesson-table th, .lesson-table td { padding: 10px 8px; }
+  .lesson-table tbody th { min-width: 68px; }
+  .lesson-readouts { gap: 10px; }
+  .lesson-readouts dd { font-size: 14px; }
+  .lesson-modes button { padding: 8px; }
+}

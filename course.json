@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "code": "mechanics",
+  "name": "工程力学",
+  "nameEn": "Engineering Mechanics",
+  "school": "西南交通大学力学与航空航天学院",
+  "runtime": "1.3",
+  "access": "enrolled",
+  "brand": {
+    "emblem": "assets/swjtu-emblem.png",
+    "emblemAlt": "西南交通大学校徽",
+    "logo": "assets/力学与航空航天学院logo.png",
+    "logoAlt": "西南交通大学力学与航空航天学院"
+  },
+  "footer": "版权所有 &copy; 西南交通大学力学与航空航天学院",
+  "publish": [
+    "assets"
+  ],
+  "links": [
+    {
+      "id": "homework",
+      "label": "课程作业",
+      "url": "",
+      "localUrl": ""
+    },
+    {
+      "id": "discussion",
+      "label": "课程讨论",
+      "url": "",
+      "localUrl": "http://127.0.0.1:8090/local/coursesite/discuss.php?course=mechanics",
+      "sectionUrl": "",
+      "sectionLocalUrl": "http://127.0.0.1:8090/local/coursesite/discuss.php?course=mechanics&section={anchor}&title={title}"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# 发布程序生成的网站
+dist/
+
+# Python 缓存
+__pycache__/
+
+# 本机设置（预览的访问保护等），不提交
+site.local.json
+tmp/
