@@ -267,6 +267,30 @@ def publish(course, runtime, outputs):
         print(f"  提示：dist/ 中有 {len(leftovers)} 个旧文件或文件夹暂时删不掉（可能被其他程序占用），不影响网站使用。")
 
 
+def runtime_files_hash(runtime_dir):
+    """运行库目录中每个文件的 SHA-256（键为相对路径，统一用 /）。"""
+    return {f.relative_to(runtime_dir).as_posix(): hashlib.sha256(f.read_bytes()).hexdigest()
+            for f in sorted(runtime_dir.rglob("*")) if f.is_file()}
+
+
+def verify_runtime(runtime, runtime_dir, problems):
+    """已发布的运行库不得改动：与 runtime/checksums.json 记录的指纹比对。
+    要修改运行库，请复制为新版本（如 1.5 → 1.6），改完后用 python tools/runtime_lock.py 1.6 冻结。"""
+    lock_file = ROOT / "runtime" / "checksums.json"
+    if not lock_file.exists():
+        return
+    locked = json.loads(lock_file.read_text(encoding="utf-8")).get(runtime)
+    if locked is None:
+        print(f"  提示：运行库 {runtime} 尚未冻结（开发中），发布前请运行 python tools/runtime_lock.py {runtime}")
+        return
+    current = runtime_files_hash(runtime_dir)
+    changed = sorted(k for k in set(locked) | set(current) if locked.get(k) != current.get(k))
+    if changed:
+        # 不允许带着被改动的已发布运行库生成网站：直接停止，避免学生浏览器里的缓存与新文件不一致
+        raise SystemExit(f"停止：运行库 {runtime} 已发布，但这些文件与发布时不同：{'、'.join(changed[:8])}"
+                         f"{' 等' if len(changed) > 8 else ''}。请恢复原文件，或复制为新版本（如 runtime/1.6）后再修改。")
+
+
 def build(write=True, quiet=False, override=None):
     """override：{页面文件: 页面全文}，用尚未保存的正文代替文件内容（在线编辑的预览使用，此时不写入 dist/）。"""
     course, outline = load_json("course.json"), load_json("outline.json")
@@ -282,6 +306,7 @@ def build(write=True, quiet=False, override=None):
     for page in outline["pages"]:
         metas[page["file"]], bodies[page["file"]] = read_page(page["file"], (override or {}).get(page["file"]))
     problems, outputs = [], {}
+    verify_runtime(runtime, runtime_dir, problems)
     number_equations(outline, metas, bodies, problems)
     for f in bodies:
         bodies[f] = expand_blocks(f, bodies[f], blocks, problems)

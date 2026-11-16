@@ -1,0 +1,28 @@
+
+  <button class="ai-chat-fab" id="aiChatFab" title="AI助教" aria-label="打开AI对话">
+    <img src="{{RUNTIME_PATH}}/img/ai-avatar.png" alt="AI助教" style="width:44px;height:44px;border-radius:50%;" />
+  </button>
+  <span class="ai-chat-tip" id="aiChatTip">AI助教</span>
+  <div class="ai-chat-panel" id="aiChatPanel">
+    <div class="ai-chat-header">
+      <span style="text-align:center;flex:1;">AI 助教</span>
+      <button id="aiKeyChange" class="ai-key-change-btn" title="更换API Key" style="display:none;">&#0f5e85;</button>
+      <button id="aiChatClose" aria-label="关闭对话">&times;</button>
+    </div>
+    <div class="ai-key-section" id="aiKeySection">
+      <input type="password" id="aiKeyInput" placeholder="请输入 DeepSeek API Key…" autocomplete="off" />
+      <button id="aiKeyConfirm">确认</button>
+    </div>
+    <div class="ai-chat-messages" id="aiChatMessages">
+      <div class="ai-msg bot ai-welcome">
+        <img src="{{RUNTIME_PATH}}/img/ai-avatar.png" alt="AI" class="ai-avatar" />
+        <span>{{AI_WELCOME}}</span>
+      </div>
+    </div>
+    <div class="ai-chat-input-wrap">
+      <input type="text" id="aiChatInput" placeholder="输入力学相关问题…" />
+      <button id="aiChatSend">发送</button>
+    </div>
+    <div class="ai-disclaimer">由 DeepSeek v4 模型驱动 · 回答仅供参考，请结合课程内容学习</div>
+    <div class="ai-resize-handle"></div>
+  </div>

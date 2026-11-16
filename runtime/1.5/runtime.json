@@ -1,0 +1,63 @@
+{
+  "version": "1.5",
+  "source": "在 1.4 基础上：章节标签改用交大蓝，手机屏幕的目录与顶栏优化",
+  "rule": "运行库发布后不再修改；需要改动时复制为新版本（如 1.1），课程在 course.json 中自行选择是否升级。",
+  "templates": {
+    "page": "shell.html",
+    "aiChat": "ai-chat.html"
+  },
+  "files": {
+    "css/styles.css": "全站基础样式（原根目录 styles.css）",
+    "css/theme-polish.css": "主题细节（原 assets/css/theme-polish.css）",
+    "css/course-design.css": "章节排版（原 assets/css/course-design.css）",
+    "css/lesson-extensions.css": "教学组件样式（原 assets/css/lesson-extensions.css）",
+    "css/embed.css": "互动卡片嵌入样式（原 assets/interactive/embed.css）",
+    "js/embed.js": "互动卡片自适应高度（原 assets/interactive/embed.js）",
+    "js/app.js": "侧栏、AI 助教等页面功能；课程专属数据由 window.COURSE_CONTENT 提供",
+    "js/course-graph.js": "知识网络绘制（原 assets/js/course-graph.js）",
+    "js/course-learning.js": "通用学习组件（原 assets/js/course-learning.js）",
+    "mathjax/": "MathJax 3 公式渲染（原 stress-state-explorer/dist/mathjax）",
+    "img/ai-avatar.png": "AI 助教头像"
+  },
+  "changes": [
+    "章节标签（第 N 章 · ……）由红色改为交大蓝深色 #025F8D，红色只保留给“超限”“错误”等状态",
+    "手机屏幕（≤760px）：章节目录收起为“目录：当前小节”按钮，选好小节后自动收起；顶栏隐藏英文课程名与学院标志",
+    "修正 AI 助教“更换密钥”按钮的乱码"
+  ],
+  "blocks": {
+    "formula": {
+      "class": "formula-panel",
+      "label": "重点公式框"
+    },
+    "formula-large": {
+      "class": "formula-panel formula-panel-large",
+      "label": "重点公式框（大）"
+    },
+    "formula-textbook": {
+      "class": "textbook-equation",
+      "label": "教材式编号公式（公式与编号分列）"
+    },
+    "note": {
+      "class": "formula-note",
+      "label": "提示框"
+    },
+    "example": {
+      "class": "doc-details",
+      "label": "可折叠的例题、证明或拓展"
+    },
+    "figure": {
+      "class": "lesson-figure",
+      "label": "图片与图注"
+    },
+    "table": {
+      "class": "lesson-table-wrap",
+      "label": "表格（窄屏可横向滚动）"
+    },
+    "card": {
+      "class": "interactive-card-frame",
+      "attrs": " data-interactive-card",
+      "label": "互动卡片（iframe）"
+    }
+  },
+  "released": "2026-11-14"
+}

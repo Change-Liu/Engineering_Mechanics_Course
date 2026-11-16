@@ -4,7 +4,7 @@
   "name": "工程力学",
   "nameEn": "Engineering Mechanics",
   "school": "西南交通大学力学与航空航天学院",
-  "runtime": "1.3",
+  "runtime": "1.5",
   "access": "enrolled",
   "brand": {
     "emblem": "assets/swjtu-emblem.png",
@@ -19,7 +19,7 @@
   "links": [
     {
       "id": "homework",
-      "label": "课程作业",
+      "label": "智慧教学平台",
       "url": "",
       "localUrl": ""
     },

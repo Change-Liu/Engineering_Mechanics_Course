@@ -8,8 +8,11 @@ Set-Location -LiteralPath $root
 
 function Find-Python {
   $candidates = @()
-  $saved = Join-Path $root 'homework-system/.private/python-path.txt'
-  if (Test-Path -LiteralPath $saved) { $candidates += (Get-Content -LiteralPath $saved -Raw -Encoding UTF8).Trim() }
+  # 平台记录的 Python：新结构 D:\智慧课程教学平台\platform，旧结构为课程文件夹中的 homework-system
+  foreach ($rel in '../../platform/.private/python-path.txt', 'homework-system/.private/python-path.txt') {
+    $saved = Join-Path $root $rel
+    if (Test-Path -LiteralPath $saved) { $candidates += (Get-Content -LiteralPath $saved -Raw -Encoding UTF8).Trim() }
+  }
   foreach ($name in 'python', 'python3') {
     $cmd = Get-Command $name -ErrorAction SilentlyContinue
     if ($cmd -and $cmd.Source -notlike '*WindowsApps*') { $candidates += $cmd.Source }
