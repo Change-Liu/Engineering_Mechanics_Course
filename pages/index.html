@@ -1,7 +1,7 @@
 <!--page
 {
   "title": "课程简介 | 工程力学课程",
-  "bodyClass": "docs-body chapter-page university-course",
+  "bodyClass": "docs-body chapter-page home-page university-course",
   "brand": {
     "href": "#course-intro",
     "ariaLabel": "返回课程简介开头",
@@ -20,6 +20,14 @@
   ],
   "headScripts": [],
   "scripts": [
+    {
+      "src": "assets/js/course-graph-data.js",
+      "defer": false
+    },
+    {
+      "src": "runtime:js/course-graph.js",
+      "defer": false
+    },
     {
       "src": "assets/js/course-content.js",
       "defer": false
@@ -42,11 +50,62 @@
 -->
       <article class="doc-article">
         <section id="course-intro" class="doc-section doc-hero">
-          <p class="chapter-label">工程力学</p>
+          <p class="chapter-label">工程力学 · 课程简介</p>
         </section>
 
         <section id="course-overview" class="doc-section">
           <h2>课程简介</h2>
-          <p>在这里介绍课程的内容、目标和学习方法。可在 Moodle 的“课程网站在线编辑”中修改，或用“AI 导入课件”添加各章内容。</p>
+          <p>《工程力学》研究物体的受力分析，杆件拉压、扭转和弯曲三种基本变形的内力、应力和变形，应力状态分析、强度理论和压杆稳定，以及物体运动的规律。它是土木、机械、交通运输等专业后续力学课程和专业课程的基础。</p>
+          <div data-block="table"><table class="lesson-table">
+            <thead><tr><th scope="col">章节</th><th scope="col">内容</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="chapter1-statics.html#st-chapter-intro">第 1 章 静力学基础</a></th><td>基本概念、静力学公理、约束与约束力、受力图</td></tr>
+              <tr><th scope="row"><a href="chapter2-plane-basic.html#pb-chapter-intro">第 2 章 平面基本力系</a></th><td>平面汇交力系、力对点之矩、平面力偶系</td></tr>
+              <tr><th scope="row"><a href="chapter3-plane-general.html#pg-chapter-intro">第 3 章 平面任意力系</a></th><td>力线平移、向一点简化、平衡方程、物体系与桁架</td></tr>
+              <tr><th scope="row"><a href="chapter4-friction.html#fr-chapter-intro">第 4 章 摩擦</a></th><td>滑动摩擦、考虑摩擦的平衡、滚动摩阻</td></tr>
+              <tr><th scope="row"><a href="chapter5-space.html#sp-chapter-intro">第 5 章 空间力系和重心</a></th><td>空间力系的简化与平衡、重心和形心</td></tr>
+              <tr><th scope="row"><a href="chapter6-axial.html#ax-chapter-intro">第 6 章 拉伸和压缩</a></th><td>轴力、应力、强度、变形、材料力学性能、超静定、连接件</td></tr>
+              <tr><th scope="row"><a href="chapter7-torsion.html#to-chapter-intro">第 7 章 扭转</a></th><td>扭矩、圆杆扭转的应力与变形、强度和刚度条件</td></tr>
+              <tr><th scope="row"><a href="chapter8-bending.html#be-chapter-intro">第 8 章 弯曲</a></th><td>剪力图与弯矩图、弯曲正应力与切应力、挠度与转角、超静定梁</td></tr>
+            </tbody>
+          </table></div>
+        </section>
+
+        <section id="course-books" class="doc-section">
+          <h2>教材与参考书</h2>
+          <ol>
+            <li>奚绍中，邱秉权 主编；邱秉权，沈火明 修订．《工程力学教程》（第四版）．高等教育出版社．（课程教材）</li>
+            <li>高芳清，刘娟 主编．《材料力学基本实验与指导》．机械工业出版社．（实验用书）</li>
+            <li>范钦珊．《工程力学》（第二版）．清华大学出版社．</li>
+            <li>R. C. Hibbeler．《工程力学（静力学与材料力学）》．机械工业出版社．</li>
+          </ol>
+        </section>
+
+        <section id="course-requirements" class="doc-section">
+          <h2>学习要求与成绩评定</h2>
+          <h3>1 先修课程</h3>
+          <ul>
+            <li>高等数学：连续函数、微分、积分等；</li>
+            <li>大学物理：力、摩擦等基本概念。</li>
+          </ul>
+          <h3>2 学习要求</h3>
+          <ul>
+            <li>专心听讲，课后认真看书，掌握相关概念和公式的应用；</li>
+            <li>及时、独立完成作业。</li>
+          </ul>
+          <h3>3 成绩构成</h3>
+          <div data-block="table"><table class="lesson-table">
+            <thead><tr><th scope="col">项目</th><th scope="col">分值</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">作业（书面作业、网络作业）</th><td>20</td></tr>
+              <tr><th scope="row">实验</th><td>10</td></tr>
+              <tr><th scope="row">随堂测验、期中考试</th><td>10</td></tr>
+              <tr><th scope="row">期末考试</th><td>60</td></tr>
+            </tbody>
+          </table></div>
+          <div data-block="note"><p>期末考试成绩低于 45 分而平时成绩偏高的，平时成绩将向下修正；实验必须完成（含重修学生），无实验成绩者总评为零。成绩构成以期末考试前公布的最终标准为准。</p></div>
+          <h3>4 课堂要求</h3>
+          <p>课堂上不看手机、平板等电子产品，不吃东西，不写其他作业，不说话或做其他不适合课堂的事。</p>
+          <div class="chapter-next"><a href="chapter1-statics.html#st-chapter-intro">进入第 1 章：静力学基础</a></div>
         </section>
       </article>

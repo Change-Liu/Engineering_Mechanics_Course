@@ -1,0 +1,157 @@
+<!--page
+{
+  "title": "第 4 章 摩擦 | 工程力学课程",
+  "bodyClass": "docs-body chapter-page university-course",
+  "brand": {
+    "href": "#fr-chapter-intro",
+    "ariaLabel": "返回第 4 章 摩擦开头",
+    "title": "第 4 章 摩擦"
+  },
+  "sidebarLabel": "课程目录",
+  "math": {
+    "tags": true,
+    "tagPrefix": "4."
+  },
+  "styles": [
+    "runtime:css/styles.css",
+    "runtime:css/theme-polish.css",
+    "runtime:css/course-design.css",
+    "runtime:css/lesson-extensions.css",
+    "runtime:css/embed.css"
+  ],
+  "headScripts": [],
+  "scripts": [
+    {
+      "src": "assets/js/course-graph-data.js",
+      "defer": false
+    },
+    {
+      "src": "runtime:js/course-graph.js",
+      "defer": false
+    },
+    {
+      "src": "assets/js/course-content.js",
+      "defer": false
+    },
+    {
+      "src": "runtime:js/app.js",
+      "defer": false
+    },
+    {
+      "src": "runtime:js/embed.js",
+      "defer": true
+    },
+    {
+      "src": "runtime:js/course-learning.js",
+      "defer": false
+    }
+  ],
+  "aiWelcome": "你好！我是工程力学课程 AI 助教，可以帮你解答本章的概念、受力分析和计算问题。"
+}
+-->
+      <article class="doc-article">
+        <section id="fr-chapter-intro" class="doc-section doc-hero">
+          <p class="chapter-label">第 4 章 · 摩擦</p>
+        </section>
+        <div data-block="note"><p><strong>说明：</strong>本章暂按课件内容整理出框架：每节先给出重点公式，再列出课件要点、例题题目和思考题。插图、互动卡片和例题详解将在审阅后逐步补充。</p></div>
+        <section id="fr-41" class="doc-section">
+          <h2>4.1 滑动摩擦</h2>
+          <div data-block="formula">
+            \[
+            0\le F_s\le F_{\max}=f_sF_\mathrm N,\qquad F_d=fF_\mathrm N,\qquad \tan\varphi_m=f_s
+            \]
+          </div>
+          <p>静滑动摩擦力随主动力变化，最大值由库仑摩擦定律给出；\(f_s\) 为静摩擦因数，\(f\) 为动摩擦因数。全约束力与法线的最大夹角 \(\varphi_m\) 称为<strong>摩擦角</strong>。主动力合力的作用线在摩擦角（摩擦锥）以内时，无论主动力多大物体都保持静止，称为<strong>自锁</strong>。</p>
+          <h3>课件要点</h3>
+          <ul>
+            <li>库仑摩擦定律</li>
+            <li>图中为一放置在水平粗糙面上的物体。分析它在几种情况下的受力图：</li>
+            <li>fs: 静摩擦因数</li>
+            <li>金属间的摩擦，静摩擦因数 fs[0.13, 0.3]，混泥土和岩石间的摩擦，fs[0.5, 0.8]。</li>
+            <li>因此，考虑摩擦的物体平衡时，对摩擦力F，必须加条件</li>
+            <li>其中fd 是动摩擦因数。一般情形下，fd 略小于 fs 。因此，动摩擦力一般小于最大静摩擦力！</li>
+            <li>物体间相对滑动时，动摩擦力Fd近似满足</li>
+            <li>FR — 全约束力（全反力）</li>
+            <li>静摩擦角：全反力与法向力夹角的最大值m。</li>
+            <li>摩擦自锁现象：当全部主动力的合力的作用线在摩擦角以内时，无论该力多大，物体都不会滑动！</li>
+            <li>摩擦角与自锁现象</li>
+          </ul>
+        </section>
+
+        <section id="fr-42" class="doc-section">
+          <h2>4.2 考虑摩擦时的物体平衡问题</h2>
+          <div data-block="formula">
+            \[
+            \text{平衡方程}+\ F_s\le f_sF_\mathrm N\ (\text{临界状态取等号})
+            \]
+          </div>
+          <p>摩擦力的方向与相对滑动趋势相反。常分析临界平衡状态，再由不等式确定平衡范围。</p>
+          <h3>课件要点</h3>
+          <ul>
+            <li>⑵ 除满足力系的平衡条件外，各处的摩擦力必须满足摩擦力的物理条件，即 F≤ Fmax=fsFN。若考虑的是摩擦临界状态，则变成加一个补充方程 F=fsFN</li>
+            <li>考虑摩擦的平衡问题的解法与没有摩擦的平衡问题基本上一样。其特点是：</li>
+            <li>⑴ 受力分析时应考虑摩擦力，摩擦力的方向与相对滑动的趋势方向相反（方向必须预先判定，算出来的必须为正值！）</li>
+            <li>⑶ 平衡问题的解一般是以不等式表示的一个范围，称为平衡范围</li>
+            <li>重量为 P 的物体置于斜面上，如图所示。已知物块与斜面之间的静摩擦因数 fs。问：</li>
+            <li>⑴ 斜面的倾角φ 增大到多少时（以φ1表示），物块将下滑？</li>
+          </ul>
+          <details data-block="example"><summary>例题 4-2-01</summary>
+            <p>⑵ 在φ&lt;φ1的情况下，须在物块上沿斜面至少施加多大的力FT 才能使物块下滑？</p>
+            <p>⑶ 欲使物体沿斜面向上滑动，须在物块上沿斜面至少施加多大的力FT？</p>
+            <p>解：⑴ 受力图为</p>
+            <p>考虑临界平衡状态，有</p>
+            <p>测静摩擦系数的方法！</p>
+            <p>⑵ 受力图为</p>
+            <p>⑶ 受力图为</p>
+            <p>考虑临界平衡状态有</p>
+            <p>如图所示的物块，若斜面的倾角大于φ1，而欲阻止物块下滑，问沿斜面至少须在物块上施加多大的力FT?</p>
+            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          </details>
+          <details data-block="example"><summary>思考题 4-2-1</summary>
+            <p>自重P =1.0kN的物体放在水平支承面上，并分别如图(a)、(b)所示，受力F 作用。已知物块与水平支承面之间的静摩擦因数为fs=0.4。问在图示的两种情况下物块是否会滑动？</p>
+            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          </details>
+          <details data-block="example"><summary>思考题 4-2-2</summary>
+            <p>梯子AB 长为2a，重为P，其一端置于水平面上，另一端靠在铅垂墙上。设梯子与墙壁和梯子与地板的静摩擦因数均为fs。 问梯子与水平线所成的倾角φ多大时，梯子能处于平衡？</p>
+            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          </details>
+          <details data-block="example"><summary>例题 4-2-02</summary>
+            <p>解：梯子靠摩擦力才能保持平衡。A、B两处的摩擦力都达到最大值，梯子受力图为</p>
+            <p>结合(1)、(2)、(4)，易得</p>
+            <p>由(3)、(5)两式可得</p>
+            <p>结合摩擦角φm概念，即</p>
+            <p>因此，φ应满足的条件是：</p>
+            <p>由(6)式可解得</p>
+            <p>梯子AB 长为2a，重为P，其一端置于水平面上，另一端靠在光滑的铅垂墙上。设梯子与地板的静摩擦因数为fs , 求：(1) 已知梯子与水平线所成的倾角φ，为使梯子保持静止，问重为P1 的人活动范围多 大? (2) 倾角φ多大时，不论人在什么位置梯子都能处于平衡？</p>
+            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          </details>
+        </section>
+
+        <section id="fr-43" class="doc-section">
+          <h2>4.3 滚动摩阻的概念</h2>
+          <div data-block="formula">
+            \[
+            0\le M_f\le M_{\max}=\delta F_\mathrm N
+            \]
+          </div>
+          <p>\(\delta\) 为滚动摩阻系数，具有长度量纲。由于 \(\delta/r\) 通常远小于 \(f_s\)，使物体滚动比使它滑动省力得多。</p>
+          <h3>课件要点</h3>
+          <ul>
+            <li>一切物体的表面都具有不同程度的粗糙度，当一物体沿接触面相对于另一物体运动或有运动趋势时，由于接触面间的凹凸不平，就产生了阻碍相对运动或运动趋势的阻力，这种阻力称为摩擦力。</li>
+            <li>两物体间存在相对滑动运动或滑动趋势时，称为滑动摩擦；存在相对滚动运动或滚动趋势时，称为滚动摩擦。两物体相对保持静止，仅有相对运动趋势的摩擦，称为静摩擦；两物体间有相对运动时的摩擦，称为动摩擦。</li>
+            <li>本章主要介绍静滑动摩擦，且只讨论干摩擦（库伦摩擦）问题，研究包含静滑动摩擦的平衡问题；最后简单介绍滚动摩阻概念。</li>
+            <li>滚阻力偶和滚阻力偶矩</li>
+            <li>设一半径为r的滚子静止地放在水平面上，滚子重为P。在滚子的中心作用一较小的水平力Q。</li>
+            <li>滚子的受力图为</li>
+            <li>滚子与支承面，实际上不是刚体，在压力作用下，它们都会发生微小变形。</li>
+            <li>真实的反作用力是分布不均匀的分布力。设反作用力的合力为R，并作用于B点。滚子在力P , Q与R作用规则下处于平衡状态。</li>
+            <li>将力 R 沿水平与竖直两个方向分解，则水平分力即为摩擦力F，竖直分力即为法向反力N。</li>
+            <li>由于物体变形，力N向前偏移一微小距离e。</li>
+            <li>滚阻力偶产生的原因</li>
+            <li>滚动摩擦定律</li>
+            <li>滚阻力偶矩的最大值与法向反力成正比。</li>
+            <li>将力F与N向A点简化，得到作用于A点的力 N与F，另外还得到一附加力偶。其力偶矩为M = Ne，即阻止滚子滚动的滚阻力偶。力F平移产生的附加力偶很小，一般忽略。</li>
+          </ul>
+          <div class="chapter-next"><a href="chapter3-plane-general.html">回顾第 3 章</a><a href="chapter5-space.html#sp-chapter-intro">进入第 5 章：空间力系和重心</a><a href="#fr-chapter-intro">返回本章开头</a></div>
+        </section>
+      </article>

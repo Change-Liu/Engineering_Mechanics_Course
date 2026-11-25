@@ -1,0 +1,8 @@
+{
+  "name": "constraint-types",
+  "title": "常见约束与约束力",
+  "version": 1,
+  "entry": "index.html",
+  "needsMathJax": true,
+  "files": ["index.html", "script.js", "styles.css", "svg-tex.js"]
+}

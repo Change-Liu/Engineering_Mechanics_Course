@@ -1,0 +1,262 @@
+<!--page
+{
+  "title": "第 5 章 空间力系和重心 | 工程力学课程",
+  "bodyClass": "docs-body chapter-page university-course",
+  "brand": {
+    "href": "#sp-chapter-intro",
+    "ariaLabel": "返回第 5 章 空间力系和重心开头",
+    "title": "第 5 章 空间力系和重心"
+  },
+  "sidebarLabel": "课程目录",
+  "math": {
+    "tags": true,
+    "tagPrefix": "5."
+  },
+  "styles": [
+    "runtime:css/styles.css",
+    "runtime:css/theme-polish.css",
+    "runtime:css/course-design.css",
+    "runtime:css/lesson-extensions.css",
+    "runtime:css/embed.css"
+  ],
+  "headScripts": [],
+  "scripts": [
+    {
+      "src": "assets/js/course-graph-data.js",
+      "defer": false
+    },
+    {
+      "src": "runtime:js/course-graph.js",
+      "defer": false
+    },
+    {
+      "src": "assets/js/course-content.js",
+      "defer": false
+    },
+    {
+      "src": "runtime:js/app.js",
+      "defer": false
+    },
+    {
+      "src": "runtime:js/embed.js",
+      "defer": true
+    },
+    {
+      "src": "runtime:js/course-learning.js",
+      "defer": false
+    }
+  ],
+  "aiWelcome": "你好！我是工程力学课程 AI 助教，可以帮你解答本章的概念、受力分析和计算问题。"
+}
+-->
+      <article class="doc-article">
+        <section id="sp-chapter-intro" class="doc-section doc-hero">
+          <p class="chapter-label">第 5 章 · 空间力系和重心</p>
+        </section>
+        <div data-block="note"><p><strong>说明：</strong>本章暂按课件内容整理出框架：每节先给出重点公式，再列出课件要点、例题题目和思考题。插图、互动卡片和例题详解将在审阅后逐步补充。</p></div>
+        <section id="sp-51" class="doc-section">
+          <h2>5.1 空间汇交力系的合成与平衡</h2>
+          <div data-block="formula">
+            \[
+            F_x=F\sin\gamma\cos\varphi,\ F_y=F\sin\gamma\sin\varphi,\ F_z=F\cos\gamma;\qquad\text{平衡：}\ \sum F_x=\sum F_y=\sum F_z=0
+            \]
+          </div>
+          <h3>课件要点</h3>
+          <ul>
+            <li>空间力沿坐标轴的分解与投影</li>
+            <li>1. 直接投影法</li>
+            <li>2. 间接（二次）投影法</li>
+            <li>注意：力在轴上的投影是代数量，而力在平面上的投影是矢量。</li>
+            <li>当力F在坐标轴上的3个投影Fx、 Fy、 Fz确定后，力F的大小和方位也确定了，即</li>
+            <li>cosα、cosβ、cosγ称为力F的方向余弦。</li>
+            <li>1. 几何法：空间汇交力系的合力为各力的矢量和，即</li>
+            <li>合力FR通过它们的交点。</li>
+            <li>空间汇交力系的合成</li>
+            <li>2. 解析法：合力投影定理</li>
+            <li>合力在某一轴上的投影，等于力系中所有各力在同一轴上的投影的代数和。</li>
+            <li>从而合力的大小和方位也就确定了。</li>
+            <li>空间汇交力系平衡的必要与充分条件：力系的合力为零，即</li>
+            <li>可得空间汇交力系的平衡方程</li>
+            <li>空间汇交力系平衡的充分必要条件：力系中所有各力在三个坐标轴上投影的代数和分别为零。</li>
+            <li>空间汇交力系的平衡</li>
+            <li>重力为P的矩形板由绳索BA、CA、DA悬挂于水平位置，已知P=1kN，板的尺寸如图，试求各绳索的拉力。</li>
+          </ul>
+          <details data-block="example"><summary>例题 5-1-01</summary>
+            <p>解：以板BCD为研究对象，画受力图，然后列平衡方程</p>
+            <p>在计算3个未知力的方向余弦后，由以上三式解得</p>
+            <p>图示起重三脚架，重物重量为20kN，三杆各长为2.5m，AO=BO =CO=1.5m。杆的重量不计。求各杆的所受的力。</p>
+            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          </details>
+          <details data-block="example"><summary>例题 5-1-02</summary>
+            <p>解：销钉D的受力图为</p>
+            <p>其中角度θ求得后，由上3方程易解得</p>
+            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          </details>
+        </section>
+
+        <section id="sp-52" class="doc-section">
+          <h2>5.2 力对点之矩与力对轴之矩</h2>
+          <div data-block="formula">
+            \[
+            \boldsymbol M_O(\boldsymbol F)=\boldsymbol r\times\boldsymbol F,\qquad M_z(\boldsymbol F)=M_O(\boldsymbol F_{xy})=xF_y-yF_x,\qquad\left[\boldsymbol M_O(\boldsymbol F)\right]_z=M_z(\boldsymbol F)
+            \]
+          </div>
+          <p>力对轴之矩：力与轴平行或相交时为零。力对点之矩矢在通过该点的某轴上的投影，等于力对该轴之矩。</p>
+          <h3>课件要点</h3>
+          <ul>
+            <li>力对点的矩</li>
+            <li>力 对O点的矩矢量表示为</li>
+            <li>力矩的方位用右手螺旋法则：四个手指顺着力 使物体转动的方向，大拇指指向为 的方向。力矩是定位矢量。</li>
+            <li>力对于任一轴之矩，等于力在垂直于该轴平面上的投影对于轴与平面的交点之矩。</li>
+            <li>力与轴相交或与轴平行（力与轴在同一平面内），力对该轴的矩为零。</li>
+            <li>力对轴之矩</li>
+            <li>力矩关系定理：力对于任一点之矩矢在通过该点的任一轴上的投影等于力对于该轴之矩。</li>
+            <li>力对点的矩与力对轴的矩的关系</li>
+            <li>力 对O点的矩：</li>
+            <li>如图所示，试求: (1) 力 F 对点 B 之矩 ； (2) 对轴 AB 之矩 (3) 以及 对轴 BE 之矩 。</li>
+          </ul>
+          <details data-block="example"><summary>思考题 5-2-1</summary>
+            <p>(2) 将F分解为在平面ACBE 内和垂直于此平面的分量；</p>
+            <p>(3) 将力F分解为AC和BD方向。</p>
+            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          </details>
+        </section>
+
+        <section id="sp-53" class="doc-section">
+          <h2>5.3 空间力偶系的合成与平衡</h2>
+          <div data-block="formula">
+            \[
+            \boldsymbol M=\boldsymbol r_{BA}\times\boldsymbol F,\qquad \boldsymbol M=\sum\boldsymbol M_i,\qquad\text{平衡：}\ \sum\boldsymbol M_i=\boldsymbol 0
+            \]
+          </div>
+          <p>空间力偶矩是自由矢量，其作用效果取决于力偶矩的大小、力偶作用面的方位和转向。</p>
+          <h3>课件要点</h3>
+          <ul>
+            <li>⑶ 作用面：力偶作用面</li>
+            <li>⑴ 大小：力与力偶臂的乘积</li>
+            <li>⑵ 方向：转动方向</li>
+            <li>力偶矩矢的概念</li>
+            <li>力偶矩矢 是个自由矢量！</li>
+            <li>作用面平行的两个力偶，若其力偶矩大小相等，转向相同，则两力偶等效（即力偶矩矢完全相同）。</li>
+            <li>空间力偶的等效定理</li>
+            <li>空间力偶系可合成为一合力偶，则该合力偶矩矢等于力偶系中所有各力偶矩矢的矢量和。</li>
+            <li>空间力偶系平衡的充要条件：该力偶系中所有的各力偶矩矢的矢量和为零 。即</li>
+            <li>空间力偶系的合成</li>
+            <li>空间力偶系的平衡</li>
+          </ul>
+        </section>
+
+        <section id="sp-54" class="doc-section">
+          <h2>5.4 空间任意力系的简化·主矢与主矩</h2>
+          <div data-block="formula">
+            \[
+            \boldsymbol F_\mathrm R'=\sum\boldsymbol F_i,\qquad \boldsymbol M_O=\sum\boldsymbol M_O(\boldsymbol F_i)
+            \]
+          </div>
+          <h3>课件要点</h3>
+          <ul>
+            <li>力线平移定理: 作用于刚体上的任一力，可平移至刚体的任意一点, 但必须附加一力偶，其力偶矩矢等于力对于指定点之矩矢。</li>
+            <li>空间任意力系向一点的简化</li>
+            <li>空间任意力系向任一点简化的结果：一般可得到一个力和一个力偶，该力作用于简化中心，是力系各个力的矢量和，称为力系的主矢，该力偶的力偶矩矢等于力系所有力对于简化中心力矩的矢量和，称为力系的主矩。</li>
+            <li>空间任意力系最终的最简简化结果分析：</li>
+            <li>空间力系为平衡力系</li>
+            <li>一个合力偶，与简化中心无关</li>
+            <li>最后结果为一个合力</li>
+            <li>进一步简化为一个合力</li>
+            <li>进一步简化为力螺旋</li>
+            <li>空间任意力系简化结果分析：</li>
+            <li>若空间任意力系可以合成为一个合力时，则其合力对于任一点或轴之矩，等于力系中各力对于同一点或同一轴之矩的矢量和或代数和 。</li>
+            <li>空间力系的合力矩定理</li>
+            <li>前提或条件：</li>
+            <li>①空间铰链：</li>
+            <li>②径向轴承：</li>
+            <li>③径向止推轴承：</li>
+            <li>④空间固定端：</li>
+          </ul>
+        </section>
+
+        <section id="sp-55" class="doc-section">
+          <h2>5.5 空间任意力系的平衡</h2>
+          <div data-block="formula">
+            \[
+            \sum F_x=\sum F_y=\sum F_z=0,\qquad \sum M_x=\sum M_y=\sum M_z=0
+            \]
+          </div>
+          <p>空间任意力系有 6 个独立的平衡方程。</p>
+          <h3>课件要点</h3>
+          <ul>
+            <li>空间任意力系平衡的充分必要条件：该力系对任意一点的主矢和主矩分别为零。</li>
+            <li>在直角坐标系下, 空间任意力系平衡时有6个独立的方程：</li>
+            <li>即: 空间任意力系平衡时，力系中所有力在任意轴上投影的代数和为零，对任意轴的矩的代数和为零。</li>
+          </ul>
+        </section>
+
+        <section id="sp-56" class="doc-section">
+          <h2>5.6 重心和形心的坐标公式</h2>
+          <div data-block="formula">
+            \[
+            x_C=\frac{\sum P_ix_i}{\sum P_i},\qquad x_C=\frac{\int_Ax\,\mathrm dA}{A}=\frac{S_y}{A}\ (\text{平面图形形心})
+            \]
+          </div>
+          <p>匀质物体的重心与形心重合。\(S_y=\int_Ax\,\mathrm dA\) 为图形对 \(y\) 轴的静矩。</p>
+          <h3>课件要点</h3>
+          <ul>
+            <li>右图物体的重力为P。把物体看成由无数个微元体ci组成，每个微元体受到的重力为Pi。则， P是所有这些平行力Pi的合力。即有</li>
+            <li>重心坐标的一般公式</li>
+            <li>由合力矩定理，对 y 轴取矩，有</li>
+            <li>合力 P 的作用线通过物体的重心，因而</li>
+            <li>物体容重  是常量 （= g， 是密度， g是重力加速度），则</li>
+            <li>对于均质的物体，其重心与形心的位置是重合的。上式也是求物体形心位置的公式。</li>
+            <li>均质物体的重心坐标公式</li>
+            <li>此为曲面图形的形心公式。</li>
+            <li>对于均质等厚的曲面薄板，设板厚为 ，曲面面积为S。则有</li>
+            <li>均质等厚曲面板的重心</li>
+            <li>此亦为平面图形的形心公式。</li>
+            <li>对于均质等厚的薄板，设板厚为 ，则有</li>
+            <li>均质等厚薄板的重心和平面图形的形心</li>
+            <li>此亦为曲线图形的形心公式。</li>
+            <li>对于均质等面积的曲线，设其面积为A ，曲线长度为l。则有</li>
+            <li>均质等面积曲线的重心</li>
+          </ul>
+        </section>
+
+        <section id="sp-57" class="doc-section">
+          <h2>5.7 确定重心和形心位置的具体方法</h2>
+          <p>对称法（形心在对称轴、对称面上）、组合法（分割法；挖去部分按负面积计算）、积分法，以及悬挂法、称重法等实验方法。</p>
+          <h3>课件要点</h3>
+          <ul>
+            <li>主要有4种方法：</li>
+            <li>1. 对于均质物体，则有</li>
+            <li>2. 平面图形，则</li>
+            <li>求半径为R的半圆的形心位置。</li>
+            <li>解：建立如图所示坐标系，则</li>
+          </ul>
+          <details data-block="example"><summary>例题 5-7-01</summary>
+            <p>求半径为R，圆心角为2 的均质圆弧线的重心。</p>
+            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          </details>
+          <details data-block="example"><summary>例题 5-7-02</summary>
+            <p>当物体或平面图形由几个基本部分组成，而每个组成部分的重心或形心的位置又已知时，可分别利用它们已知的重心或形心来求整体的重心或形心位置。</p>
+            <p>平面图形的静矩（面积的一次矩）</p>
+            <p>注意：应用了平面图形形心的公式</p>
+            <p>则对右面的图形（A=A1+A2 ）</p>
+            <p>以薄板为例，两条铅垂线的交点即为重心C的位置。</p>
+            <p>对较笨重的物体，如汽车、飞机，由不同材料且几何形状复杂的组件构成，其重心测定常采用这种法。</p>
+            <p>解法1：将角钢分割成两个矩形，分别用1和2表示。各部分的面积和形心分别为</p>
+            <p>由组合法，得</p>
+            <p>用组合法求图示角钢图形的形心。</p>
+            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          </details>
+          <details data-block="example"><summary>例题 5-7-03</summary>
+            <p>解法2：将角钢看成一个大矩形减去一个小矩形，分别用1和2表示。各部分的面积和形心分别为</p>
+            <p>该法称为组合法中的负面积法。</p>
+            <p>求图示的机床质心位置（重2500N）。当机床水平放置时，A处称上读数为1750N；当 θ=20º 时，秤上的读数为1500N。</p>
+            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          </details>
+          <details data-block="example"><summary>思考题 5-7-1</summary>
+            <p>书面作业：p136</p>
+            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          </details>
+          <div class="chapter-next"><a href="chapter4-friction.html">回顾第 4 章</a><a href="chapter6-axial.html#ax-chapter-intro">进入第 6 章：拉伸和压缩</a><a href="#sp-chapter-intro">返回本章开头</a></div>
+        </section>
+      </article>

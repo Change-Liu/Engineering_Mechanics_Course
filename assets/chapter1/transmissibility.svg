@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 150" width="840" height="150" role="img" aria-label="力的可传性">
+  <title>力的可传性</title>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <g transform="translate(0 0)">
+  <rect x="55.0" y="55.0" width="95.0" height="34.0" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" />
+  <text x="59.0" y="112.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">A</text>
+  <text x="146.0" y="112.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">B</text>
+  <text x="211.0" y="80.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="22" fill="#2d7b70" text-anchor="middle" >=</text>
+  <rect x="265.0" y="55.0" width="95.0" height="34.0" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" />
+  <text x="269.0" y="112.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">A</text>
+  <text x="356.0" y="112.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">B</text>
+  <text x="421.0" y="80.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="22" fill="#2d7b70" text-anchor="middle" >=</text>
+  <rect x="475.0" y="55.0" width="95.0" height="34.0" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" />
+  <text x="479.0" y="112.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">A</text>
+  <text x="566.0" y="112.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">B</text>
+  <text x="631.0" y="80.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="22" fill="#2d7b70" text-anchor="middle" >=</text>
+  <rect x="685.0" y="55.0" width="95.0" height="34.0" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" />
+  <text x="689.0" y="112.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">A</text>
+  <text x="776.0" y="112.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">B</text>
+  <g opacity="1">
+  <line x1="13.0" y1="72.0" x2="44.0" y2="72.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M55.0 72.0L44.0 76.6L44.0 67.4Z" fill="#ad512c"/>
+  </g>
+  <text x="26.0" y="62.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan></text>
+  <g opacity="1">
+  <line x1="223.0" y1="72.0" x2="254.0" y2="72.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M265.0 72.0L254.0 76.6L254.0 67.4Z" fill="#ad512c"/>
+  </g>
+  <text x="236.0" y="62.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan></text>
+  <line x1="360.0" y1="72.0" x2="389.0" y2="72.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M400.0 72.0L389.0 76.6L389.0 67.4Z" fill="#ad512c"/>
+  <text x="388.0" y="62.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan></text>
+  <g opacity="1">
+  <line x1="360.0" y1="66.0" x2="331.0" y2="66.0" stroke="#2b7db5" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M320.0 66.0L331.0 61.4L331.0 70.6Z" fill="#2b7db5"/>
+  </g>
+  <text x="330.0" y="52.0" font-family="'Times New Roman',Times,serif" font-size="17" fill="#2b7db5" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan></text>
+  <g opacity="0.3">
+  <line x1="433.0" y1="72.0" x2="464.0" y2="72.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M475.0 72.0L464.0 76.6L464.0 67.4Z" fill="#ad512c"/>
+  </g>
+  <line x1="570.0" y1="72.0" x2="599.0" y2="72.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M610.0 72.0L599.0 76.6L599.0 67.4Z" fill="#ad512c"/>
+  <text x="598.0" y="62.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan></text>
+  <g opacity="0.3">
+  <line x1="570.0" y1="66.0" x2="541.0" y2="66.0" stroke="#2b7db5" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M530.0 66.0L541.0 61.4L541.0 70.6Z" fill="#2b7db5"/>
+  </g>
+  <line x1="442.0" y1="62.0" x2="464.0" y2="82.0" stroke="#c0392b" stroke-width="2" stroke-linecap="round" />
+  <line x1="442.0" y1="82.0" x2="464.0" y2="62.0" stroke="#c0392b" stroke-width="2" stroke-linecap="round" />
+  <line x1="540.0" y1="56.0" x2="560.0" y2="76.0" stroke="#c0392b" stroke-width="2" stroke-linecap="round" />
+  <line x1="540.0" y1="76.0" x2="560.0" y2="56.0" stroke="#c0392b" stroke-width="2" stroke-linecap="round" />
+  <line x1="780.0" y1="72.0" x2="809.0" y2="72.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M820.0 72.0L809.0 76.6L809.0 67.4Z" fill="#ad512c"/>
+  <text x="808.0" y="62.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan></text>
+  <text x="102.0" y="140.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5b6b70" text-anchor="middle" >原力系</text>
+  <text x="312.0" y="140.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5b6b70" text-anchor="middle" >在 B 加一对平衡力</text>
+  <text x="522.0" y="140.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5b6b70" text-anchor="middle" >减去另一对平衡力</text>
+  <text x="732.0" y="140.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5b6b70" text-anchor="middle" >力移到了 B 点</text>
+  </g>
+</svg>

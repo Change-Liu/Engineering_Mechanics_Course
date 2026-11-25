@@ -4,7 +4,7 @@
   "name": "工程力学",
   "nameEn": "Engineering Mechanics",
   "school": "西南交通大学力学与航空航天学院",
-  "runtime": "1.7",
+  "runtime": "2.1",
   "access": "enrolled",
   "brand": {
     "emblem": "assets/swjtu-emblem.png",
@@ -31,5 +31,6 @@
       "sectionUrl": "",
       "sectionLocalUrl": "http://127.0.0.1:8090/local/coursesite/discuss.php?course=mechanics&section={anchor}&title={title}"
     }
-  ]
+  ],
+  "graphData": "assets/js/course-graph-data.js"
 }

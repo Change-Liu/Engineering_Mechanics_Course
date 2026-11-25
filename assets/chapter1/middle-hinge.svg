@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 200" width="700" height="200" role="img" aria-label="中间铰链">
+  <title>中间铰链</title>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <g transform="translate(0 0)">
+  <path d="M40.0 75.0L180.0 75.0L180.0 65.0L40.0 65.0Z" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M180.0 75.0L300.0 75.0L300.0 65.0L180.0 65.0Z" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="180.0" cy="70.0" r="5" fill="#fff" stroke="#263b3a" stroke-width="2" />
+  <text x="40.0" y="100.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">A</text>
+  <text x="180.0" y="52.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">B</text>
+  <text x="300.0" y="100.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">C</text>
+  <text x="170.0" y="130.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5b6b70" text-anchor="middle" >构件 AB、BC 在 B 处铰接</text>
+  <path d="M330.0 105.0L440.0 105.0L440.0 95.0L330.0 95.0Z" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="440.0" cy="100.0" r="5" fill="#fff" stroke="#263b3a" stroke-width="2" />
+  <line x1="440.0" y1="100.0" x2="477.0" y2="100.0" stroke="#2b7db5" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M488.0 100.0L477.0 104.6L477.0 95.4Z" fill="#2b7db5"/>
+  <text x="490.0" y="122.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#2b7db5" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-size="13.6" dy="5.6" font-style="italic">Bx</tspan></text>
+  <line x1="440.0" y1="100.0" x2="440.0" y2="63.0" stroke="#2b7db5" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M440.0 52.0L444.6 63.0L435.4 63.0Z" fill="#2b7db5"/>
+  <text x="466.0" y="58.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#2b7db5" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-size="13.6" dy="5.6" font-style="italic">By</tspan></text>
+  <text x="330.0" y="128.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">A</text>
+  <text x="426.0" y="126.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">B</text>
+  <path d="M590.0 105.0L680.0 105.0L680.0 95.0L590.0 95.0Z" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="590.0" cy="100.0" r="5" fill="#fff" stroke="#263b3a" stroke-width="2" />
+  <line x1="590.0" y1="100.0" x2="553.0" y2="100.0" stroke="#2b7db5" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M542.0 100.0L553.0 95.4L553.0 104.6Z" fill="#2b7db5"/>
+  <text x="540.0" y="86.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#2b7db5" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-style="normal">′</tspan><tspan font-size="13.6" dy="5.6" font-style="italic">Bx</tspan></text>
+  <line x1="590.0" y1="100.0" x2="590.0" y2="137.0" stroke="#2b7db5" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M590.0 148.0L585.4 137.0L594.6 137.0Z" fill="#2b7db5"/>
+  <text x="618.0" y="146.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#2b7db5" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-style="normal">′</tspan><tspan font-size="13.6" dy="5.6" font-style="italic">By</tspan></text>
+  <text x="602.0" y="82.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">B</text>
+  <text x="680.0" y="82.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">C</text>
+  <text x="510.0" y="194.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5b6b70" text-anchor="middle" >拆开后：两侧的力互为作用与反作用</text>
+  </g>
+</svg>

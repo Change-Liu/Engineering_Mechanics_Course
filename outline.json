@@ -1,7 +1,14 @@
 {
   "schema": 1,
   "pages": [
-    {"file": "index.html", "nav": "课程简介"},
-    {"file": "chapter1-statics.html", "nav": "第 1 章 静力学基础"}
+    {"file": "index.html", "nav": "课程简介", "navIntro": {"id": "course-intro", "label": "工程力学"}},
+    {"file": "chapter1-statics.html", "nav": "第 1 章 静力学基础"},
+    {"file": "chapter2-plane-basic.html", "nav": "第 2 章 平面基本力系"},
+    {"file": "chapter3-plane-general.html", "nav": "第 3 章 平面任意力系"},
+    {"file": "chapter4-friction.html", "nav": "第 4 章 摩擦"},
+    {"file": "chapter5-space.html", "nav": "第 5 章 空间力系和重心"},
+    {"file": "chapter6-axial.html", "nav": "第 6 章 拉伸和压缩"},
+    {"file": "chapter7-torsion.html", "nav": "第 7 章 扭转"},
+    {"file": "chapter8-bending.html", "nav": "第 8 章 弯曲"}
   ]
 }

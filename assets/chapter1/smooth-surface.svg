@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-label="光滑面约束">
+  <title>光滑面约束</title>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <g transform="translate(0 0)">
+  <line x1="40.0" y1="190.0" x2="160.0" y2="190.0" stroke="#263b3a" stroke-width="2" stroke-linecap="round" />
+  <line x1="40.0" y1="190.0" x2="33.6" y2="198.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="49.0" y1="190.0" x2="42.6" y2="198.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="58.0" y1="190.0" x2="51.6" y2="198.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="67.0" y1="190.0" x2="60.6" y2="198.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="76.0" y1="190.0" x2="69.6" y2="198.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="85.0" y1="190.0" x2="78.6" y2="198.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="94.0" y1="190.0" x2="87.6" y2="198.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="103.0" y1="190.0" x2="96.6" y2="198.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="112.0" y1="190.0" x2="105.6" y2="198.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="121.0" y1="190.0" x2="114.6" y2="198.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="130.0" y1="190.0" x2="123.6" y2="198.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="139.0" y1="190.0" x2="132.6" y2="198.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="148.0" y1="190.0" x2="141.6" y2="198.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="157.0" y1="190.0" x2="150.6" y2="198.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <circle cx="100.0" cy="150.0" r="40" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" />
+  <line x1="100.0" y1="70.0" x2="100.0" y2="139.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M100.0 150.0L95.4 139.0L104.6 139.0Z" fill="#ad512c"/>
+  <text x="116.0" y="80.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">P</tspan></text>
+  <text x="100.0" y="228.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">A</text>
+  <circle cx="250.0" cy="150.0" r="40" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" />
+  <line x1="250.0" y1="70.0" x2="250.0" y2="139.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M250.0 150.0L245.4 139.0L254.6 139.0Z" fill="#ad512c"/>
+  <text x="266.0" y="80.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">P</tspan></text>
+  <line x1="250.0" y1="245.0" x2="250.0" y2="203.0" stroke="#2b7db5" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M250.0 192.0L254.6 203.0L245.4 203.0Z" fill="#2b7db5"/>
+  <text x="282.0" y="236.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#2b7db5" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-size="13.6" dy="5.6" font-style="normal">NA</tspan></text>
+  <text x="262.0" y="206.0" font-family="'Times New Roman',Times,serif" font-size="16" font-style="italic" fill="#263b3a" text-anchor="middle">A</text>
+  <text x="175.0" y="30.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5b6b70" text-anchor="middle" >光滑平面</text>
+  <path d="M380 120 Q 480 230 580 120" fill="none" stroke="#263b3a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <line x1="380.0" y1="120.0" x2="374.0" y2="129.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="395.4" y1="135.6" x2="389.4" y2="144.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="410.8" y1="148.6" x2="404.8" y2="157.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="426.2" y1="159.1" x2="420.2" y2="168.1" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="441.5" y1="166.9" x2="435.5" y2="175.9" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="456.9" y1="172.1" x2="450.9" y2="181.1" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="472.3" y1="174.7" x2="466.3" y2="183.7" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="487.7" y1="174.7" x2="481.7" y2="183.7" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="503.1" y1="172.1" x2="497.1" y2="181.1" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="518.5" y1="166.9" x2="512.5" y2="175.9" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="533.8" y1="159.1" x2="527.8" y2="168.1" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="549.2" y1="148.6" x2="543.2" y2="157.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="564.6" y1="135.6" x2="558.6" y2="144.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="580.0" y1="120.0" x2="574.0" y2="129.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <circle cx="480.0" cy="129.0" r="45" fill="#fde3c6" stroke="#9b4a2c" stroke-width="2" />
+  <circle cx="480.0" cy="129.0" r="3" fill="#263b3a" stroke="#263b3a" stroke-width="1" />
+  <line x1="480.0" y1="129.0" x2="480.0" y2="245.0" stroke="#8a989f" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <line x1="480.0" y1="240.0" x2="480.0" y2="188.0" stroke="#2b7db5" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M480.0 177.0L484.6 188.0L475.4 188.0Z" fill="#2b7db5"/>
+  <text x="512.0" y="236.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#2b7db5" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-size="13.6" dy="5.6" font-style="normal">N</tspan></text>
+  <text x="480.0" y="30.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5b6b70" text-anchor="middle" >光滑曲面：沿公法线指向物体</text>
+  </g>
+</svg>

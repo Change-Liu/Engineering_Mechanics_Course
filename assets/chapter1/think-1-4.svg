@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" width="400" height="330" role="img" aria-label="思考题 1-4 的结构">
+  <title>思考题 1-4 的结构</title>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <g transform="translate(0 0)">
+  <line x1="40.0" y1="30.0" x2="40.0" y2="280.0" stroke="#263b3a" stroke-width="2" stroke-linecap="round" />
+  <line x1="40.0" y1="30.0" x2="32.0" y2="23.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="39.0" x2="32.0" y2="32.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="48.0" x2="32.0" y2="41.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="57.0" x2="32.0" y2="50.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="66.0" x2="32.0" y2="59.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="75.0" x2="32.0" y2="68.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="84.0" x2="32.0" y2="77.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="93.0" x2="32.0" y2="86.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="102.0" x2="32.0" y2="95.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="111.0" x2="32.0" y2="104.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="120.0" x2="32.0" y2="113.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="129.0" x2="32.0" y2="122.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="138.0" x2="32.0" y2="131.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="147.0" x2="32.0" y2="140.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="156.0" x2="32.0" y2="149.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="165.0" x2="32.0" y2="158.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="174.0" x2="32.0" y2="167.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="183.0" x2="32.0" y2="176.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="192.0" x2="32.0" y2="185.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="201.0" x2="32.0" y2="194.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="210.0" x2="32.0" y2="203.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="219.0" x2="32.0" y2="212.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="228.0" x2="32.0" y2="221.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="237.0" x2="32.0" y2="230.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="246.0" x2="32.0" y2="239.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="255.0" x2="32.0" y2="248.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="264.0" x2="32.0" y2="257.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="273.0" x2="32.0" y2="266.6" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="40.0" y1="110.0" x2="70.0" y2="110.0" stroke="#263b3a" stroke-width="2" stroke-linecap="round" />
+  <line x1="70.0" y1="110.0" x2="300.0" y2="110.0" stroke="#2d7b70" stroke-width="16" stroke-linecap="round" />
+  <line x1="70.0" y1="110.0" x2="300.0" y2="110.0" stroke="#fff" stroke-width="12" stroke-linecap="round" />
+  <line x1="190.0" y1="40.0" x2="190.0" y2="210.0" stroke="#2d7b70" stroke-width="16" stroke-linecap="round" />
+  <line x1="190.0" y1="40.0" x2="190.0" y2="210.0" stroke="#fff" stroke-width="12" stroke-linecap="round" />
+  <line x1="190.0" y1="40.0" x2="300.0" y2="110.0" stroke="#2d7b70" stroke-width="16" stroke-linecap="round" />
+  <line x1="190.0" y1="40.0" x2="300.0" y2="110.0" stroke="#fff" stroke-width="12" stroke-linecap="round" />
+  <circle cx="190.0" cy="210.0" r="40" fill="#fff" stroke="#2d7b70" stroke-width="2.5" />
+  <line x1="40.0" y1="170.0" x2="190.0" y2="170.0" stroke="#263b3a" stroke-width="1.5" stroke-linecap="round" />
+  <line x1="230.0" y1="210.0" x2="230.0" y2="260.0" stroke="#263b3a" stroke-width="1.5" stroke-linecap="round" />
+  <rect x="214.0" y="260.0" width="32.0" height="26.0" fill="#d9e1e4" stroke="#263b3a" stroke-width="2" />
+  <line x1="230.0" y1="286.0" x2="230.0" y2="312.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M230.0 322.0L225.8 312.0L234.2 312.0Z" fill="#ad512c"/>
+  <text x="248.0" y="432.0" font-family="'Times New Roman',Times,serif" font-size="18" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">W</tspan></text>
+  <circle cx="70.0" cy="110.0" r="5" fill="#fff" stroke="#263b3a" stroke-width="2" />
+  <circle cx="190.0" cy="110.0" r="5" fill="#fff" stroke="#263b3a" stroke-width="2" />
+  <circle cx="300.0" cy="110.0" r="5" fill="#fff" stroke="#263b3a" stroke-width="2" />
+  <circle cx="190.0" cy="40.0" r="5" fill="#fff" stroke="#263b3a" stroke-width="2" />
+  <circle cx="190.0" cy="210.0" r="5" fill="#fff" stroke="#263b3a" stroke-width="2" />
+  <path d="M270 116L258 134L282 134Z" fill="#fff" stroke="#263b3a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="264.0" cy="138.0" r="4" fill="#fff" stroke="#263b3a" stroke-width="1.4" />
+  <circle cx="276.0" cy="138.0" r="4" fill="#fff" stroke="#263b3a" stroke-width="1.4" />
+  <line x1="248.0" y1="142.0" x2="292.0" y2="142.0" stroke="#263b3a" stroke-width="2" stroke-linecap="round" />
+  <line x1="248.0" y1="142.0" x2="241.6" y2="150.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="257.0" y1="142.0" x2="250.6" y2="150.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="266.0" y1="142.0" x2="259.6" y2="150.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="275.0" y1="142.0" x2="268.6" y2="150.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="284.0" y1="142.0" x2="277.6" y2="150.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <text x="70.0" y="96.0" font-family="'Times New Roman',Times,serif" font-size="18" font-style="italic" fill="#263b3a" text-anchor="middle">A</text>
+  <text x="174.0" y="100.0" font-family="'Times New Roman',Times,serif" font-size="18" font-style="italic" fill="#263b3a" text-anchor="middle">I</text>
+  <text x="318.0" y="116.0" font-family="'Times New Roman',Times,serif" font-size="18" font-style="italic" fill="#263b3a" text-anchor="middle">B</text>
+  <text x="172.0" y="38.0" font-family="'Times New Roman',Times,serif" font-size="18" font-style="italic" fill="#263b3a" text-anchor="middle">C</text>
+  <text x="200.0" y="242.0" font-family="'Times New Roman',Times,serif" font-size="18" font-style="italic" fill="#263b3a" text-anchor="middle">D</text>
+  <text x="58.0" y="194.0" font-family="'Times New Roman',Times,serif" font-size="18" font-style="italic" fill="#263b3a" text-anchor="middle">H</text>
+  <text x="292.0" y="132.0" font-family="'Times New Roman',Times,serif" font-size="18" font-style="italic" fill="#263b3a" text-anchor="middle">K</text>
+  <text x="136.0" y="232.0" font-family="'Times New Roman',Times,serif" font-size="18" font-style="italic" fill="#263b3a" text-anchor="middle">E</text>
+  </g>
+</svg>

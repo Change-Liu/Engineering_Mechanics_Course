@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" width="600" height="190" role="img" aria-label="等效力系">
+  <title>等效力系</title>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <g transform="translate(0 0)">
+  <ellipse cx="140" cy="95" rx="70" ry="22" fill="#e6ebe9" stroke="#9fb3ae" stroke-width="1.5"/>
+  <ellipse cx="430" cy="95" rx="70" ry="22" fill="#e6ebe9" stroke="#9fb3ae" stroke-width="1.5"/>
+  <line x1="120.0" y1="92.0" x2="78.6" y2="58.9" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M70.0 52.0L81.5 55.3L75.7 62.5Z" fill="#ad512c"/>
+  <text x="56.0" y="52.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-size="13.6" dy="5.6" font-style="italic">1</tspan></text>
+  <line x1="130.0" y1="100.0" x2="81.8" y2="124.9" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M72.0 130.0L79.6 120.8L83.9 129.0Z" fill="#ad512c"/>
+  <text x="56.0" y="146.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-size="13.6" dy="5.6" font-style="italic">2</tspan></text>
+  <line x1="165.0" y1="98.0" x2="196.6" y2="124.9" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M205.0 132.0L193.6 128.4L199.6 121.4Z" fill="#ad512c"/>
+  <text x="218.0" y="150.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-size="13.6" dy="5.6" font-style="italic">n</tspan></text>
+  <text x="180.0" y="70.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="16" fill="#8a989f" text-anchor="middle" >⋯</text>
+  <text x="285.0" y="104.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="34" fill="#2d7b70" text-anchor="middle" >≡</text>
+  <line x1="410.0" y1="92.0" x2="379.6" y2="60.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M372.0 52.0L382.9 56.8L376.2 63.2Z" fill="#ad512c"/>
+  <text x="356.0" y="50.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-style="normal">′</tspan><tspan font-size="13.6" dy="5.6" font-style="italic">1</tspan></text>
+  <line x1="440.0" y1="96.0" x2="480.4" y2="53.9" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M488.0 46.0L483.7 57.1L477.0 50.7Z" fill="#ad512c"/>
+  <text x="500.0" y="40.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-style="normal">′</tspan><tspan font-size="13.6" dy="5.6" font-style="italic">2</tspan></text>
+  <line x1="470.0" y1="95.0" x2="549.0" y2="95.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M560.0 95.0L549.0 99.6L549.0 90.4Z" fill="#ad512c"/>
+  <text x="574.0" y="112.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-style="normal">′</tspan><tspan font-size="13.6" dy="5.6" font-style="italic">m</tspan></text>
+  <text x="140.0" y="180.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5b6b70" text-anchor="middle" >力系 {F₁, F₂, …, Fₙ}</text>
+  <text x="450.0" y="180.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5b6b70" text-anchor="middle" >力系 {F₁′, F₂′, …, Fₘ′}</text>
+  </g>
+</svg>

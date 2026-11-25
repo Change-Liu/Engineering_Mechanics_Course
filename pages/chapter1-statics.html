@@ -3,7 +3,7 @@
   "title": "第 1 章 静力学基础 | 工程力学课程",
   "bodyClass": "docs-body chapter-page university-course",
   "brand": {
-    "href": "#chapter1-statics-intro",
+    "href": "#st-chapter-intro",
     "ariaLabel": "返回第 1 章 静力学基础开头",
     "title": "第 1 章 静力学基础"
   },
@@ -22,6 +22,14 @@
   "headScripts": [],
   "scripts": [
     {
+      "src": "assets/js/course-graph-data.js",
+      "defer": false
+    },
+    {
+      "src": "runtime:js/course-graph.js",
+      "defer": false
+    },
+    {
       "src": "assets/js/course-content.js",
       "defer": false
     },
@@ -38,357 +46,231 @@
       "defer": false
     }
   ],
-  "aiWelcome": "你好！我是工程力学课程 AI 助教，有什么问题可以问我。"
+  "aiWelcome": "你好！我是工程力学课程 AI 助教，可以帮你解答本章的概念、受力分析和计算问题。"
 }
 -->
       <article class="doc-article">
-        <section id="chapter1-statics-intro" class="doc-section doc-hero">
-          <p class="chapter-label">第 1 章 静力学基础</p>
+        <section id="st-chapter-intro" class="doc-section doc-hero">
+          <p class="chapter-label">第 1 章 · 静力学基础</p>
         </section>
 
-        <section id="statics-1-0" class="doc-section">
-          <h2>§1-0 前言</h2>
-<p>这一节，简单介绍一下工程力学的<strong>内容和任务</strong>，以及<strong>基本假设</strong>。</p><h3>✧工程力学的内容</h3><p>课程内容包含4部分：</p><ol><li>结构的受力分析（01-05章）；</li><li>杆件拉压、扭转和弯曲三种基本变形的内力分析、应力和变形计算（06-08章）；</li><li>应力状态分析和强度理论及压杆稳定（09-11章）；</li><li>物体运动规律（运动状态的描述、力与运动的关系）（12-18章）。</li></ol>
-<h3>✧工程力学的任务</h3>
-<p>(1) 保证工程结构足够的强度、刚度、稳定性，合理选择材料和构件尺寸，实现安全、实用、经济。</p>
-<p>(2) 通过对工程结构受力与变形的研究，为结构设计提供经济又安全的设计理论和计算方法。</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p4-1.png" alt="鸟巢设计的计算分析"><figcaption>鸟巢设计的计算分析</figcaption></figure>
-<h3>强度、刚度、稳定性</h3>
-<p><strong>强度：</strong>在载荷的作用下，保证每个构件和整体结构正常工作而所有构件的材料没有发生破坏。</p>
-<p><strong>强度指的是：</strong>材料抵抗破坏的能力。</p>
-<p><strong>刚度：</strong>在载荷的作用下，保证每个构件和整体结构正常工作而所有构件的变形在允许的范围内。</p>
-<p><strong>刚度指的是：</strong>构件抵抗变形的能力。</p>
-<p><strong>稳定性：</strong>在载荷的作用下，保证每个构件和整体结构正常工作而所有构件能保持原有的平衡。</p>
-<p><strong>稳定性指的是：</strong>构件保持原有平衡的能力。</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p5-1.png" alt="汽车停放于两端支承梁上的示意图（说明刚度问题）"><figcaption>汽车停放于两端支承梁上的示意图（说明刚度问题）</figcaption></figure>
-<h3>◇工程力学的基本假设（5个）</h3>
-<p>连续性、均匀性、各向同性、完全弹性、小变形。</p>
-<p><strong>① 连续性：</strong>物体内部无空隙，充满物质，变形前后均保持物理量，如密度、位移、应力等，是连续的，是位置（空间坐标）的连续函数。</p>
-<p><strong>② 均匀性：</strong>性质处处相同，与位置无关</p>
-<p>取任一微小部分研究得到的性质，适用于整个物体；实验中，大试件上得到的性质也适用于微小部分。</p>
-<p>密度、弹性模量、泊松比等材料参数，是常数。</p>
-<h3>◇工程力学的基本假设（5个）</h3>
-<p>连续性、均匀性、各向同性、完全弹性、小变形。</p>
-<p><strong>③ 各向同性：</strong>性质与方向无关，即各向同性材料</p>
-<p>包含两方面涵义：</p>
-<ol>
-<li>表征力学性质的物理量，如弹性模量、泊松比等，与方向没有关系；</li>
-<li>材料的力学本构关系也与方向没有关系。</li>
-</ol>
-<p>性质与方向相关的材料，如木材、复合材料等，称为各向异性材料。</p>
-<h3>工程力学的基本假设（5个）</h3>
-<p>连续性、均匀性、各向同性、完全弹性、小变形。</p>
-<p>④ <strong>完全弹性</strong>：外载去掉后，形状完全恢复，无残余变形，即<strong>弹性变形</strong></p>
-<p>自然界无完全弹性体，内力不超过某一限度时，<strong>接近于弹性体</strong>；</p>
-<p><strong>塑性变形</strong>：外部因素去掉后，变形不能完全恢复的部分，也称残余变形。</p>
-<h3>工程力学的基本假设（5个）</h3>
-<p>连续性、均匀性、各向同性、完全弹性、小变形。</p>
-<h3>⑤ 小变形：变形量大小与特征尺寸相比要小的多</h3>
-<p>作静力分析时：可按物体的原始尺寸进行计算；</p>
-<p>计算本身的位移、变形时：略去变形的高阶量，简化计算过程。</p>
+        <section id="st-tasks" class="doc-section">
+          <h2>1.1 工程力学的内容与任务</h2>
+          <h3>1 课程内容</h3>
+          <p>本课程包含四部分内容：</p>
+          <div data-block="table"><table class="lesson-table">
+            <thead><tr><th scope="col">部分</th><th scope="col">内容</th><th scope="col">章节</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">静力学</th><td>结构的受力分析：力系的简化与平衡</td><td>第 1–5 章</td></tr>
+              <tr><th scope="row">材料力学（基本变形）</th><td>杆件拉压、扭转和弯曲三种基本变形的内力、应力和变形计算</td><td>第 6–8 章</td></tr>
+              <tr><th scope="row">材料力学（综合）</th><td>应力状态分析、强度理论、压杆稳定</td><td>第 9–11 章</td></tr>
+              <tr><th scope="row">运动学与动力学</th><td>运动状态的描述、力与运动的关系</td><td>第 12–18 章</td></tr>
+            </tbody>
+          </table></div>
+          <h3>2 课程任务</h3>
+          <ol>
+            <li>保证工程结构有足够的<strong>强度、刚度和稳定性</strong>，合理选择材料和构件尺寸，做到安全、实用、经济；</li>
+            <li>研究工程结构的受力与变形，为结构设计提供既经济又安全的设计理论和计算方法。</li>
+          </ol>
+          <figure data-block="figure" style="max-width:640px;margin:20px auto;text-align:center"><img src="assets/photos/beijing-national-stadium.jpg" alt="国家体育场（鸟巢）外景" style="width:100%;height:auto"><figcaption>国家体育场（鸟巢）：交错的钢结构需要精确的受力分析<br><small style="color:#7a8a8f">图片：Wikimedia Commons，Beijing-National-Stadium-02，CC BY-SA 3.0</small></figcaption></figure>
+          <div data-block="table"><table class="lesson-table">
+            <thead><tr><th scope="col"></th><th scope="col">工程要求</th><th scope="col">含义</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">强度</th><td>载荷作用下，构件和结构的材料不发生破坏</td><td>材料抵抗<strong>破坏</strong>的能力</td></tr>
+              <tr><th scope="row">刚度</th><td>载荷作用下，构件和结构的变形在允许范围内</td><td>构件抵抗<strong>变形</strong>的能力</td></tr>
+              <tr><th scope="row">稳定性</th><td>载荷作用下，构件能保持原有的平衡形式</td><td>构件保持<strong>原有平衡</strong>的能力</td></tr>
+            </tbody>
+          </table></div>
+          <h3>3 基本假设</h3>
+          <p>工程力学研究变形固体时采用以下 5 个基本假设：</p>
+          <div data-block="table"><table class="lesson-table">
+            <thead><tr><th scope="col">假设</th><th scope="col">内容</th><th scope="col">作用</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">连续性</th><td>物体内部无空隙，变形前后都充满物质</td><td>密度、位移、应力等可写成坐标的连续函数</td></tr>
+              <tr><th scope="row">均匀性</th><td>各处力学性质相同，与位置无关</td><td>小试件测得的材料参数（弹性模量、泊松比等）适用于整个物体</td></tr>
+              <tr><th scope="row">各向同性</th><td>各方向力学性质相同，本构关系与方向无关</td><td>材料参数与方向无关；木材、复合材料等则是各向异性材料</td></tr>
+              <tr><th scope="row">完全弹性</th><td>卸载后变形完全恢复，无残余变形</td><td>内力不超过一定限度时成立；不能恢复的部分称为塑性变形</td></tr>
+              <tr><th scope="row">小变形</th><td>变形量远小于构件的特征尺寸</td><td>静力分析可按原始尺寸计算；计算变形时可略去高阶小量</td></tr>
+            </tbody>
+          </table></div>
         </section>
 
-        <section id="statics-1-1" class="doc-section">
-          <h2>§1-1 静力学的基本概念</h2>
-<h3>◇静力学</h3>
-<p>物体在力系（一组力）的作用下保持平衡时，这些力应该满足的<strong>平衡规律</strong>的科学。</p>
-<h3>◇静力学内容与思路</h3>
-<p>力系 → 力系的<strong>简化</strong> → 力系的<strong>平衡规律</strong>。</p>
-<h3>1.1.1 关于力的概念</h3>
-<p>力是物体间的<strong>相互机械作用</strong>，这种作用使物体的运动状态发生变化，同时使物体发生变形。前者称为<strong>力的运动效应（外效应）</strong>；后者称为<strong>力的变形效应（内效应）</strong>。</p>
-<p><strong>注：静力学研究对象为刚体，所以没有变形效应！</strong></p>
-<h3>✧力的三要素</h3>
-<p>力对物体作用的效应，决定于力的大小、方向（包括方位和指向）和作用点；这三个要素称为力的三要素。</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p12-1.png" alt="力的三要素（作用效应）"><figcaption>力的三要素（作用效应）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p12-2.png" alt="力的矢量表示（定位矢量）"><figcaption>力的矢量表示（定位矢量）</figcaption></figure>
-<h3>◇等效力系</h3>
-<p>(1)力系：作用在物体上的若干个力总称为力系，以 \( (F_1, F_2, \ldots, F_n) \) 表示。</p>
-<p>(2)等效力系：作用于物体上的一个力系可用另一个力系代替，而不改变原力系对物体作用的外效应（运动效应），以 \( (F_1, F_2, \ldots, F_n) \sim (F_1', F_2', \ldots, F_m') \) 表示，图形表示如下。</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p13-1.png" alt="等效力系的图形表示：左侧物体受力 \(F_1, F_2, F_n\) 作用，右侧物体受力 \(F_1&#039;, F_2&#039;, F_m&#039;\) 作用，两者以“～”相连示意等效力系"><figcaption>等效力系的图形表示：左侧物体受力 \(F_1, F_2, F_n\) 作用，右侧物体受力 \(F_1&#039;, F_2&#039;, F_m&#039;\) 作用，两者以“～”相连示意等效力系</figcaption></figure>
-<h3>◇等效力系</h3>
-<p>(3)<strong>合力</strong>：若一个力（\(F_R\)）与一个力系（\(F_1, F_2, \ldots, F_n\)）等效，则称\(F_R\)为此力系的<strong>合力</strong>；反过来，力系中每个力称为合力\(F_R\)的分力。此外，有如下数学表达式成立</p>
-\[ F_R = F_1 + F_2 + \cdots + F_n = \sum_{i=1}^{n} F_i \]
-<h3>1.1.2 关于刚体的概念</h3>
-<p>物体在力的作用下，任意点位置的改变，称之为<strong>位移</strong>(Displacement)，物体任意两点间距离的改变，导致物体发生<strong>变形</strong>(Deformation)。物体在受力后其变形可以忽略时，将其抽象为<strong>刚体</strong>。</p>
-<h3>1.1.3 关于平衡的概念</h3>
-<h3>◇ 平衡</h3>
-<p>物体相对于地面保持静止或作匀速直线运动的状态。</p>
-<h3>◇ 平衡条件和平衡力系</h3>
-<p>要使物体处于平衡状态，作用于物体上的力系必须满足一定的条件，这些条件称为力系的平衡条件；作用于物体上正好使之保持平衡的力系则称为平衡力系。</p>
-<p>◇ 静力学 —— 研究物体在力系作用下平衡规律的科学。</p>
-<p>◇ 刚体静力学 —— 研究刚体在力系作用下平衡规律的科学。</p>
-<h3>1.1.4 刚体静力学研究的基本问题</h3>
-<ul>
-<li>（1）<strong>受力分析</strong>——分析作用在物体上的各种力，弄清研究对象的受力情况。</li>
-<li>（2）<strong>平衡条件</strong>——建立物体处于平衡状态时，作用在物体上的力系满足的条件（即<strong>列平衡方程</strong>）。</li>
-<li>（3）<strong>求解问题</strong>——利用平衡条件求解未知力，以解决工程中的相关问题。</li>
-</ul>
+        <section id="st-concepts" class="doc-section">
+          <h2>1.2 静力学的基本概念</h2>
+          <p><strong>静力学</strong>研究物体在力系作用下保持平衡时，这些力应满足的规律。研究思路是：力系 → 力系的简化 → 力系的平衡规律。</p>
+          <h3>1 力</h3>
+          <p>力是物体间的相互机械作用。它使物体的运动状态发生变化（<strong>外效应</strong>，运动效应），同时使物体发生变形（<strong>内效应</strong>，变形效应）。静力学的研究对象是刚体，只考虑外效应。</p>
+          <p>力对物体的作用效应取决于力的<strong>大小、方向（方位和指向）和作用点</strong>，称为<strong>力的三要素</strong>。因此力是矢量，且是作用在一定点上的<strong>定位矢量</strong>，记为 \(\boldsymbol F\)。</p>
+          <figure data-block="figure" style="max-width:620px;margin:20px auto;text-align:center"><img src="assets/chapter1/force-point.svg?v=20261121b" alt="左：大小方向相同、作用点不同的两个力；右：力的矢量表示" style="width:100%;height:auto"><figcaption>左：作用点不同，效应不同；右：力的矢量表示</figcaption></figure>
+          <h3>2 刚体</h3>
+          <p>物体受力后各点位置的改变称为<strong>位移</strong>；任意两点间距离的改变表明物体发生了<strong>变形</strong>。受力后变形可以忽略的物体抽象为<strong>刚体</strong>，即任意两点间距离始终不变的物体。</p>
+          <h3>3 力系、等效力系与合力</h3>
+          <ul>
+            <li><strong>力系：</strong>作用在物体上的一组力，记为 \((\boldsymbol F_1,\boldsymbol F_2,\cdots,\boldsymbol F_n)\)。</li>
+            <li><strong>等效力系：</strong>两个力系对同一物体的外效应相同，可以互相代替，记为 \((\boldsymbol F_1,\cdots,\boldsymbol F_n)\sim(\boldsymbol F_1',\cdots,\boldsymbol F_m')\)。</li>
+            <li><strong>合力：</strong>与一个力系等效的一个力 \(\boldsymbol F_\mathrm R\) 称为该力系的合力，力系中各力称为它的分力。</li>
+          </ul>
+          <figure data-block="figure" style="max-width:600px;margin:20px auto;text-align:center"><img src="assets/chapter1/equivalent-systems.svg?v=20261121b" alt="两个等效力系" style="width:100%;height:auto"><figcaption>等效力系</figcaption></figure>
+          <h3>4 平衡</h3>
+          <p>物体相对于地面保持静止或作匀速直线运动的状态称为<strong>平衡</strong>。使物体保持平衡时力系应满足的条件称为<strong>平衡条件</strong>；正好使物体保持平衡的力系称为<strong>平衡力系</strong>。研究刚体在力系作用下平衡规律的学科称为<strong>刚体静力学</strong>。</p>
+          <h3>5 刚体静力学研究的基本问题</h3>
+          <ol>
+            <li><strong>受力分析：</strong>分析作用在物体上的各种力，弄清研究对象的受力情况；</li>
+            <li><strong>平衡条件：</strong>建立物体平衡时力系应满足的条件，即列平衡方程；</li>
+            <li><strong>求解问题：</strong>利用平衡条件求未知力，解决工程问题。</li>
+          </ol>
         </section>
 
-        <section id="statics-1-2" class="doc-section">
-          <h2>§1-2 静力学公理</h2>
-<p>静力学公理，是人类在生产实践中对平衡、力等现象所遵循客观规律认知的总结；是研究力系简化和平衡条件的基础。</p>
-<h3>◇五个公理</h3>
-<ul>
-<li>(1) 二力平衡公理</li>
-<li>(2) 加减平衡力系公理</li>
-<li>(3) 力的平行四边形法则</li>
-<li>(4) 作用与反作用定律</li>
-<li>(5) 刚化公理</li>
-</ul>
-<h3>◇公理1 二力平衡公理</h3>
-<p>作用于刚体上的两个力，使刚体处于平衡状态的充分与必要条件是：这两个力等值、反向、共线。</p>
-\[ F_1 = F_2 \quad (\text{说明：等式表示大小相等}) \]
-<h3>◇二力构件：只受两个力作用而处于平衡的物体</h3>
-<ul>
-<li>二力构件中两个力的作用线是两个作用点的连线，且只有大小一个未知量！</li>
-</ul>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p18-1.png" alt="两种受力物体上的二力平衡示意：矩形杆与椭圆形物体，两端分别作用等值、反向、共线的力 \(F_1\)、\(F_2\)"><figcaption>两种受力物体上的二力平衡示意：矩形杆与椭圆形物体，两端分别作用等值、反向、共线的力 \(F_1\)、\(F_2\)</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p18-2.png" alt="二力构件受力图：两力沿两个作用点的连线作用"><figcaption>二力构件受力图：两力沿两个作用点的连线作用</figcaption></figure>
-<h3>◇公理2 加减平衡力系公理</h3>
-<p>在作用于刚体上的力系中，加上或减去任一平衡力系，并不改变原力系对刚体的效应。</p>
-<p>\((F_1,F_3)\) 是一平衡力系，因此</p>
-\[(F_1,F_2,F_3,F_4)\sim(F_2,F_4)\]
-<h3>◇力的可传性原理</h3>
-<p>作用于刚体上的力，可沿其作用线任意移动而不改变它对刚体的作用效应。</p>
-<p><strong>▶ 该公理和原理不适用于变形固体！</strong></p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p19-1.png" alt="矩形刚体受到 \(F_1\)、\(F_2\)、\(F_3\)、\(F_4\) 四个力作用，其中 \((F_1,F_3)\) 是一平衡力系"><figcaption>矩形刚体受到 \(F_1\)、\(F_2\)、\(F_3\)、\(F_4\) 四个力作用，其中 \((F_1,F_3)\) 是一平衡力系</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p19-2.png" alt="力的可传性原理示意图：力 \(F\) 沿其作用线从 A 端移到 B 端，对刚体的作用效应不变"><figcaption>力的可传性原理示意图：力 \(F\) 沿其作用线从 A 端移到 B 端，对刚体的作用效应不变</figcaption></figure>
-<h3>◇公理3 力的平行四边形法则</h3>
-<p>作用于物体上同一点的两个力，其<strong>合力</strong>也作用在该点上，合力的大小和方向则由以这<strong>两个力为边所构成的平行四边形的对角线</strong>来表示，而这两个力称为合力的<strong>分力</strong>。</p>
-\[F_{\mathrm{R}}=F_{1}+F_{2}\]
-<h3>◇力合成的三角形法则</h3>
-<p>▸ \(F_{\mathrm{R}}=F_{1}+F_{2}\)，\(F_{\mathrm{R}}\neq F'_{1}+F_{2}\)</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p20-1.png" alt="力的平行四边形法则：以 F₁、F₂ 为邻边作平行四边形，对角线为合力 F_R（作用点 O）"><figcaption>力的平行四边形法则：以 F₁、F₂ 为邻边作平行四边形，对角线为合力 F_R（作用点 O）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p20-2.png" alt="力合成的三角形法则：F₁ 与 F₂ 首尾相接，合力 F_R 由起点 O 指向末端；虚线表示改变分力顺序时 F′₁ 的位置，F_R ≠ F′₁ + F₂"><figcaption>力合成的三角形法则：F₁ 与 F₂ 首尾相接，合力 F_R 由起点 O 指向末端；虚线表示改变分力顺序时 F′₁ 的位置，F_R ≠ F′₁ + F₂</figcaption></figure>
-<h3>✧公理3 力的平行四边形法则</h3>
-<p><strong>说明：</strong></p>
-<ol>
-<li>是最简单力系简化的法则，是复杂力系简化的基础</li>
-<li>三角形法则在复杂力系简化中比较方便</li>
-<li>是力的分解依据</li>
-</ol>
-<p>力的分解</p>
-<p>\[F = F_{\xi} + F_{\eta} = F'_{\xi} + F_{\xi}\]</p>
-<p>\[F_{\xi} \neq F'_{\xi}, \quad F_{\eta} \neq F_{\xi}\]</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p21-1.png" alt="力的平行四边形法则（\(F_1\)、\(F_2\) 合成 \(F_R\)）"><figcaption>力的平行四边形法则（\(F_1\)、\(F_2\) 合成 \(F_R\)）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p21-2.png" alt="力的三角形法则（\(F_1\)、\(F_2\) 与 \(F_R\)）"><figcaption>力的三角形法则（\(F_1\)、\(F_2\) 与 \(F_R\)）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p21-3.png" alt="力的分解（沿 \(\xi\)、\(\eta\) 两方向分解）"><figcaption>力的分解（沿 \(\xi\)、\(\eta\) 两方向分解）</figcaption></figure>
-<h3>◇ 公理4　作用与反作用定律</h3>
-<p>两物体间相互作用的力，总是<strong>大小相等，指向相反，且沿同一直线</strong>。</p>
-<p>\[ F_A = F_B \]</p>
-<p>\[ F_T = F'_T \]</p>
-<p>▷ 作用与反作用力一般用同一符号表示，这样就只有一个未知量（即大小）。</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p22-1.png" alt="作用与反作用定律示意图：A、B两物体间的相互作用力（F_AB、F_A、F_B）；悬挂物体上的受力与绳子对物体的作用力（F_T、F&#039;_T、P）"><figcaption>作用与反作用定律示意图：A、B两物体间的相互作用力（F_AB、F_A、F_B）；悬挂物体上的受力与绳子对物体的作用力（F_T、F&#039;_T、P）</figcaption></figure>
-<h3>◇公理5 刚化原理</h3>
-<p>将处于平衡状态的变形体，刚化为刚体，则其平衡状态不会改变。</p>
-<p>▶ 刚体平衡条件是变形体平衡的必要条件，而非充分条件。</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p23-1.png" alt="示意图：变形体平衡与刚体平衡的关系（刚化原理；由变形体平衡指向刚体平衡，反向箭头断开）"><figcaption>示意图：变形体平衡与刚体平衡的关系（刚化原理；由变形体平衡指向刚体平衡，反向箭头断开）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p23-2.png" alt="示意图：弹簧（变形体）与杆（刚体）的平衡／不平衡对比，含“平衡”“不平衡”标注及虚线箭头"><figcaption>示意图：弹簧（变形体）与杆（刚体）的平衡／不平衡对比，含“平衡”“不平衡”标注及虚线箭头</figcaption></figure>
+        <section id="st-axioms" class="doc-section">
+          <h2>1.3 静力学公理</h2>
+          <p>静力学公理是人类对力和平衡现象客观规律的总结，是研究力系简化和平衡条件的基础。</p>
+          <h3>1 二力平衡公理</h3>
+          <div data-block="note"><p>作用于刚体上的两个力，使刚体平衡的<strong>充分必要条件</strong>是：这两个力<strong>等值、反向、共线</strong>，即 \(\boldsymbol F_1=-\boldsymbol F_2\)。</p></div>
+          <p>只受两个力作用而平衡的构件称为<strong>二力构件</strong>（二力杆）。二力构件上两个力的作用线必沿两作用点的连线，只有大小一个未知量。</p>
+          <figure data-block="figure" style="max-width:520px;margin:20px auto;text-align:center"><img src="assets/chapter1/two-force-member.svg?v=20261121b" alt="曲杆两端受力平衡，两力沿两端点连线" style="width:100%;height:auto"><figcaption>二力构件：两个力沿作用点的连线，与构件形状无关</figcaption></figure>
+          <p>对变形体，二力平衡条件只是必要条件。例如绳索受两个等值反向的拉力能平衡，受压力却不能平衡。</p>
+          <h3>2 加减平衡力系公理</h3>
+          <div data-block="note"><p>在作用于刚体的力系中，加上或减去任一平衡力系，不改变原力系对刚体的作用效应。</p></div>
+          <p><strong>推论（力的可传性）：</strong>作用于刚体上的力，可以沿其作用线移到刚体内任一点，而不改变它对刚体的作用效应。因此对刚体而言，力是<strong>滑动矢量</strong>，力的三要素变为：大小、方向和作用线。</p>
+          <figure data-block="figure" style="max-width:780px;margin:20px auto;text-align:center"><img src="assets/chapter1/transmissibility.svg?v=20261121b" alt="力沿作用线从 A 移到 B 的过程" style="width:100%;height:auto"><figcaption>力的可传性：先加一对平衡力，再减去另一对平衡力</figcaption></figure>
+          <p>这一公理和推论只适用于刚体，不适用于变形体：同一根杆，两端受拉与两端受压，杆的变形完全不同。</p>
+          <h3>3 力的平行四边形法则</h3>
+          <div data-block="note"><p>作用于物体上同一点的两个力，可以合成为作用在该点的一个合力，合力的大小和方向由以这两个力为邻边的平行四边形的对角线确定：\(\boldsymbol F_\mathrm R=\boldsymbol F_1+\boldsymbol F_2\)。</p></div>
+          <p>把平行四边形的一半画出来，即把 \(\boldsymbol F_2\) 平移到 \(\boldsymbol F_1\) 的末端，首尾相连，就是<strong>力的三角形法则</strong>。三角形法则只确定合力的大小和方向，合力的作用点仍在原汇交点。</p>
+          <ul>
+            <li>平行四边形法则是最简单的力系简化法则，是复杂力系简化的基础；</li>
+            <li>三角形法则在多个力依次合成时更方便（第 2 章的力多边形）；</li>
+            <li>它也是<strong>力的分解</strong>的依据。同一个力沿不同方向分解，得到的分力不同。</li>
+          </ul>
+          <iframe data-block="card" src="assets/interactive/force-parallelogram/index.html?v=20261121" title="力的合成与分解互动卡片" loading="lazy"></iframe>
+          <p><strong>推论（三力平衡汇交定理）</strong>将在第 2 章讨论。</p>
+          <h3>4 作用与反作用定律</h3>
+          <div data-block="note"><p>两物体间的相互作用力总是同时存在，<strong>大小相等、方向相反、沿同一直线</strong>，分别作用在这两个物体上。</p></div>
+          <figure data-block="figure" style="max-width:640px;margin:20px auto;text-align:center"><img src="assets/chapter1/action-reaction.svg?v=20261121b" alt="物体 A、B 之间以及绳与小球之间的作用力与反作用力" style="width:100%;height:auto"><figcaption>作用力与反作用力</figcaption></figure>
+          <p>作用力与反作用力分别作用在两个物体上，<strong>不是平衡力</strong>。画受力图时，二者常用同一字母表示（如 \(\boldsymbol F_\mathrm T\) 与 \(\boldsymbol F_\mathrm T'\)），只有一个未知量（大小），方向必须相反。</p>
+          <h3>5 刚化原理</h3>
+          <div data-block="note"><p>处于平衡状态的变形体，若将其刚化为刚体，其平衡状态保持不变。</p></div>
+          <p>刚化原理说明：<strong>刚体的平衡条件是变形体平衡的必要条件，而不是充分条件</strong>。因此可以把刚体静力学的结论用于变形体，但满足刚体平衡条件的变形体不一定平衡（如受压的绳索）。</p>
+          <figure data-block="figure" style="max-width:640px;margin:20px auto;text-align:center"><img src="assets/chapter1/rigidization.svg?v=20261121b" alt="绳受拉与受压时的刚化原理" style="width:100%;height:auto"><figcaption>刚化原理：变形体平衡 ⇒ 刚体平衡，反之不一定</figcaption></figure>
         </section>
 
-        <section id="statics-1-3" class="doc-section">
-          <h2>§1-3 约束和约束力</h2>
-<h3>1.3.1 约束的概念</h3>
-<h3>◇ 自由体与非自由体</h3>
-<p>在空间能向一切方向自由运动的物体，为<strong>自由体</strong>。当物体受到了其他物体的限制，因而不能沿某些方向运动时，这种物体为<strong>非自由体</strong>。</p>
-<h3>◇ 约束</h3>
-<p>限制非自由体运动的物体是该非自由体的<strong>约束</strong>。</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p24-1.png" alt="轨道是列车的约束"><figcaption>轨道是列车的约束</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p24-2.png" alt="约束与被约束物体示意图（竖直约束上悬挂被约束物体，受重力 \(P\) 作用）"><figcaption>约束与被约束物体示意图（竖直约束上悬挂被约束物体，受重力 \(P\) 作用）</figcaption></figure>
-<h3>✧约束力</h3>
-<p>约束施加于被约束物体上的力，如下图中的力 \(F_{\mathrm{T}}\)。</p>
-<p>▸约束力的方向，与约束所能限制的运动或运动趋势方向相反，如上图中的力 \(F_{\mathrm{T}}\) 的方向。</p>
-<p>?问题：三维空间，刚体有几个自由度？</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p25-1.png" alt="约束力示意图：悬挂球体所受约束力 \(F_{\mathrm{T}}\) 与重力 \(P\)"><figcaption>约束力示意图：悬挂球体所受约束力 \(F_{\mathrm{T}}\) 与重力 \(P\)</figcaption></figure>
-<h3>1.3.2 工程中常见的约束</h3>
-<h3>(1) 柔体约束（柔索）</h3>
-<p>柔体约束的特点：只能提供拉力</p>
-<p>拉力作用点：在接触点处或假想截面处</p>
-<p>力的方向：总是沿着绳子的方向而背离物体</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p26-1.png" alt="图：柔索悬挂物体示意图（悬点 A，物体重力 \(P\)，绳的拉力 \(F_T\) 沿绳背离物体向上）"><figcaption>图：柔索悬挂物体示意图（悬点 A，物体重力 \(P\)，绳的拉力 \(F_T\) 沿绳背离物体向上）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p26-2.png" alt="图：带传动的两轮示意图（拉力 \(F_{T1}\)、\(F&#039;_{T1}\)、\(F_{T2}\)、\(F&#039;_{T2}\) 沿带方向）"><figcaption>图：带传动的两轮示意图（拉力 \(F_{T1}\)、\(F&#039;_{T1}\)、\(F_{T2}\)、\(F&#039;_{T2}\) 沿带方向）</figcaption></figure>
-<h3>1.3.2 工程中常见的约束</h3>
-<h3>(2)光滑面约束</h3>
-<ul>
-<li>光滑面约束的特点：只能提供压力</li>
-<li>压力作用点：在接触点处</li>
-<li>力的方向：沿着接触处的公法线方向指向被约束物体</li>
-</ul>
-<p>注：所有的接触为光滑接触，除非注明考虑摩擦！</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p27-1.png" alt="光滑面约束的约束力方向示意图：主动力 \(P\) 与接触点 A 处的法向约束力 \(F_{NA}\)"><figcaption>光滑面约束的约束力方向示意图：主动力 \(P\) 与接触点 A 处的法向约束力 \(F_{NA}\)</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p27-2.png" alt="光滑接触面约束实例（平面与曲面支承）"><figcaption>光滑接触面约束实例（平面与曲面支承）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p27-3.png" alt="圆球置于曲面上的法向约束力 \(F_N\)"><figcaption>圆球置于曲面上的法向约束力 \(F_N\)</figcaption></figure>
-<h3>1.3.2 工程中常见的约束</h3>
-<h3>(3) 光滑铰链(圆柱形)约束</h3>
-<ol>
-<li>固定铰约束</li>
-<li>中间铰约束</li>
-<li>活动铰约束</li>
-</ol>
-<h3>✧ 固定铰约束</h3>
-<p>？水平向右的力 \(F_{Ax}\)，可以画成向左吗？</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p28-1.png" alt="固定铰支座实拍图（标注 \(F_x\)、\(F_y\)）"><figcaption>固定铰支座实拍图（标注 \(F_x\)、\(F_y\)）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p28-2.png" alt="固定铰链简图（支座、销钉、物体）"><figcaption>固定铰链简图（支座、销钉、物体）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p28-3.png" alt="固定铰约束的计算简图与受力分析图（A 处反力 \(F_{Ax}\)、\(F_{Ay}\) 及合力 \(F_A\)）"><figcaption>固定铰约束的计算简图与受力分析图（A 处反力 \(F_{Ax}\)、\(F_{Ay}\) 及合力 \(F_A\)）</figcaption></figure>
-<h3>1.3.2 工程中常见的约束</h3>
-<p>(3)光滑铰链(圆柱形)约束</p>
-<p>◇中间铰约束</p>
-<h3>计算简图</h3>
-<h3>受力分析图</h3>
-<p>▶注意：受力图中作用与反作用力的方向必须相反！</p>
-<p>?问题：这样的“作用与反作用”分析合理吗？</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p29-1.png" alt="翻盖手机"><figcaption>翻盖手机</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p29-2.png" alt="中间铰约束示意图及计算简图；标注\(A\)、\(B\)、\(C\)"><figcaption>中间铰约束示意图及计算简图；标注\(A\)、\(B\)、\(C\)</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p29-3.png" alt="机械装置（铰链约束应用示例）"><figcaption>机械装置（铰链约束应用示例）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p29-4.png" alt="受力分析图；左段\(B\)点受向左的\(F_{Bx}\)、向下的\(F_{By}\)，右段\(B\)点受向右的\(F_{Bx}\)、向上的\(F_{By}\)"><figcaption>受力分析图；左段\(B\)点受向左的\(F_{Bx}\)、向下的\(F_{By}\)，右段\(B\)点受向右的\(F_{Bx}\)、向上的\(F_{By}\)</figcaption></figure>
-<h3>1.3.2 工程中常见的约束</h3>
-<p>(3)光滑铰链(圆柱形)约束</p>
-<p>◇ 活动铰约束</p>
-<p>计算简图（3种形式等价）</p>
-<p>受力分析图：约束力 \(F_{By}\) 沿竖直方向</p>
-<p>? 问题：中间计算简图的约束如何理解？</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p30-1.png" alt="活动铰（辊轴）支座的实物模型"><figcaption>活动铰（辊轴）支座的实物模型</figcaption></figure>
-<h3>1.3.2 工程中常见的约束</h3>
-<h3>(3)光滑铰链(圆柱形)约束</h3>
-<h3>◇拓展：球铰链（三维空间）</h3>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p31-1.png" alt="球铰链实物图（原图无图注）"><figcaption>球铰链实物图（原图无图注）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p31-2.png" alt="计算简图"><figcaption>计算简图</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p31-3.png" alt="受力分析图（\(F_{Ax}\)、\(F_{Ay}\)、\(F_{Az}\)）"><figcaption>受力分析图（\(F_{Ax}\)、\(F_{Ay}\)、\(F_{Az}\)）</figcaption></figure>
-<h3>1.3.2 工程中常见的约束</h3>
-<h3>(4) 轴承约束</h3>
-<h3>◇ 滑动轴承</h3>
-<p>计算简图</p>
-<p>受力分析图</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p32-1.png" alt="滑动轴承计算简图（轴端标有 A）"><figcaption>滑动轴承计算简图（轴端标有 A）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p32-2.png" alt="滑动轴承受力分析图（y、x、z 轴及 F&lt;sub&gt;Ay&lt;/sub&gt;、F&lt;sub&gt;Az&lt;/sub&gt;）"><figcaption>滑动轴承受力分析图（y、x、z 轴及 F&lt;sub&gt;Ay&lt;/sub&gt;、F&lt;sub&gt;Az&lt;/sub&gt;）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p32-3.png" alt="滑动轴承实物照片"><figcaption>滑动轴承实物照片</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p32-4.png" alt="滑动轴承支座结构简图"><figcaption>滑动轴承支座结构简图</figcaption></figure>
-<h3>1.3.2 工程中常见的约束</h3>
-<h3>(4) 轴承约束</h3>
-<p><strong>❖ 止推轴承</strong></p>
-<ul>
-<li>计算简图</li>
-<li>受力分析图</li>
-</ul>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p33-1.png" alt="止推轴承立体示意图"><figcaption>止推轴承立体示意图</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p33-2.png" alt="计算简图"><figcaption>计算简图</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p33-3.png" alt="受力分析图（空间直角坐标系 x、y、z 轴及约束力 \(F_{Ax}\)、\(F_{Ay}\)、\(F_{Az}\)）"><figcaption>受力分析图（空间直角坐标系 x、y、z 轴及约束力 \(F_{Ax}\)、\(F_{Ay}\)、\(F_{Az}\)）</figcaption></figure>
-<h3>1.3.2 工程中常见的约束</h3>
-<h3>(5) 固定端约束</h3>
-<p>计算简图</p>
-<p>受力分析图</p>
-<p>图中标注：\(M_A\)，\(A\)，\(F_{Ax}\)，\(F_{Ay}\)。</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p34-1.png" alt="固定端约束计算简图"><figcaption>固定端约束计算简图</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p34-2.png" alt="固定端约束受力分析图"><figcaption>固定端约束受力分析图</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p34-3.png" alt="固定端约束实例：电线杆"><figcaption>固定端约束实例：电线杆</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p34-4.png" alt="固定端约束实例：阳台/悬臂结构"><figcaption>固定端约束实例：阳台/悬臂结构</figcaption></figure>
-<h3>1.3.2 工程中常见的约束</h3>
-<h3>✧约束小结</h3>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p35-1.png" alt="约束小结：柔体、光滑支撑、活动铰（1个未知量）；固定铰（2个未知量）；固定端（3个未知量）"><figcaption>约束小结：柔体、光滑支撑、活动铰（1个未知量）；固定铰（2个未知量）；固定端（3个未知量）</figcaption></figure>
-<h3>思考题1-3-1</h3><p>(1)机器人的哪些关节是铰链接？</p><p>(2)手关节可简化成什么铰链接？</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p36-1.png" alt="机器人示意图"><figcaption>机器人示意图</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p36-2.png" alt="手部骨骼示意图"><figcaption>手部骨骼示意图</figcaption></figure>
-<h3>思考题1-3-2</h3>
-<p>若不计各杆的重量，指出图中的二力构件。</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p37-1.png" alt="(a)"><figcaption>(a)</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p37-2.png" alt="(b)"><figcaption>(b)</figcaption></figure>
+        <section id="st-constraints" class="doc-section">
+          <h2>1.4 约束和约束力</h2>
+          <h3>1 约束的概念</h3>
+          <p>在空间能向一切方向自由运动的物体称为<strong>自由体</strong>；受到其他物体限制、某些方向不能运动的物体称为<strong>非自由体</strong>。限制非自由体运动的其他物体称为该物体的<strong>约束</strong>。</p>
+          <p>约束对被约束物体的作用力称为<strong>约束力</strong>（约束反力）。约束力的方向与约束所能限制的运动或运动趋势的方向<strong>相反</strong>。与约束力相对，使物体运动或有运动趋势的力（如重力、外载荷）称为<strong>主动力</strong>。</p>
+          <figure data-block="figure" style="max-width:420px;margin:20px auto;text-align:center"><img src="assets/chapter1/rope-ball.svg?v=20261121b" alt="吊绳悬挂小球及其受力图" style="width:100%;height:auto"><figcaption>绳对小球的约束力 \(\boldsymbol F_\mathrm T\)</figcaption></figure>
+          <details data-block="example"><summary>思考：三维空间中，一个刚体有几个自由度？</summary><p>6 个：沿 \(x,y,z\) 三个方向的移动和绕三个轴的转动。平面内运动的刚体有 3 个自由度（两个移动、一个转动）。约束就是限制其中的某些自由度，每限制一个自由度，就对应一个约束力（或约束力偶）分量。</p></details>
+          <h3>2 工程中常见的约束</h3>
+          <h4>(1) 柔体约束（柔索）</h4>
+          <p>绳索、链条、皮带等。柔索<strong>只能提供拉力</strong>，作用在接触点（或假想截面）处，方向沿柔索<strong>背离</strong>被约束物体，常记为 \(\boldsymbol F_\mathrm T\)。</p>
+          <figure data-block="figure" style="max-width:620px;margin:20px auto;text-align:center"><img src="assets/chapter1/belt-pulleys.svg?v=20261121b" alt="皮带对两轮的拉力" style="width:100%;height:auto"><figcaption>皮带对轮的拉力沿皮带方向，背离轮子</figcaption></figure>
+          <h4>(2) 光滑面约束</h4>
+          <p>两物体光滑接触（不计摩擦）。光滑面<strong>只能提供压力</strong>，作用在接触点，方向沿接触处的<strong>公法线指向</strong>被约束物体，常记为 \(\boldsymbol F_\mathrm N\)。若无特别说明，所有接触都按光滑接触处理。</p>
+          <figure data-block="figure" style="max-width:640px;margin:20px auto;text-align:center"><img src="assets/chapter1/smooth-surface.svg?v=20261121b" alt="光滑平面与光滑曲面的约束力" style="width:100%;height:auto"><figcaption>光滑面约束力沿公法线指向物体</figcaption></figure>
+          <h4>(3) 光滑铰链约束</h4>
+          <p>两个构件钻孔后用圆柱形销钉连接。销钉与孔之间是光滑面接触，但接触点位置随载荷变化而未知，所以约束力的<strong>方向未知</strong>，通常用两个正交分力 \(\boldsymbol F_{Ax},\boldsymbol F_{Ay}\) 表示，指向可以先假设，由计算结果的正负判断真实指向。</p>
+          <figure data-block="figure" style="max-width:700px;margin:20px auto;text-align:center"><img src="assets/chapter1/pin-support.svg?v=20261121b" alt="固定铰链支座的构造、计算简图与受力图" style="width:100%;height:auto"><figcaption>固定铰链支座：构造、计算简图与受力图</figcaption></figure>
+          <ul>
+            <li><strong>固定铰支座：</strong>构件与固定支座用销钉连接，约束力为 \(\boldsymbol F_{Ax},\boldsymbol F_{Ay}\)，2 个未知量。</li>
+            <li><strong>中间铰（连接铰）：</strong>两个构件用销钉相连。拆开后，两构件在铰处受力<strong>互为作用与反作用</strong>，方向必须相反，如 \(\boldsymbol F_{Bx}\) 与 \(\boldsymbol F_{Bx}'\)。</li>
+            <li><strong>活动铰支座（辊轴支座）：</strong>支座下装有辊轴，可沿支承面移动，只能限制垂直于支承面的运动，约束力垂直于支承面，1 个未知量。</li>
+            <li><strong>球铰链（空间）：</strong>球与球窝连接，约束力为 \(\boldsymbol F_{Ax},\boldsymbol F_{Ay},\boldsymbol F_{Az}\)，3 个未知量。</li>
+          </ul>
+          <figure data-block="figure" style="max-width:640px;margin:20px auto;text-align:center"><img src="assets/chapter1/middle-hinge.svg?v=20261121b" alt="中间铰拆开后两侧的力" style="width:100%;height:auto"><figcaption>中间铰：拆开后两侧的力方向相反</figcaption></figure>
+          <h4>(4) 轴承约束</h4>
+          <p><strong>向心轴承（滑动轴承）</strong>限制轴的径向移动，约束力为垂直于轴线的两个分力（如 \(\boldsymbol F_{Ay},\boldsymbol F_{Az}\)）；<strong>止推轴承</strong>还限制轴向移动，约束力有三个分量 \(\boldsymbol F_{Ax},\boldsymbol F_{Ay},\boldsymbol F_{Az}\)。</p>
+          <figure data-block="figure" style="max-width:620px;margin:20px auto;text-align:center"><img src="assets/chapter1/bearings.svg?v=20261121b" alt="向心轴承与止推轴承的约束力" style="width:100%;height:auto"><figcaption>左：向心轴承（2 个分力）；右：止推轴承（3 个分力）</figcaption></figure>
+          <h4>(5) 固定端约束</h4>
+          <p>构件的一端牢固地固定（如插入墙中的悬臂梁、埋入地基的电线杆），既不能移动也不能转动。平面问题中约束力为 \(\boldsymbol F_{Ax},\boldsymbol F_{Ay}\) 和一个约束力偶 \(M_A\)，3 个未知量。</p>
+          <figure data-block="figure" style="max-width:620px;margin:20px auto;text-align:center"><img src="assets/chapter1/fixed-end.svg?v=20261121b" alt="固定端约束的计算简图与受力图" style="width:100%;height:auto"><figcaption>固定端约束：两个分力和一个约束力偶</figcaption></figure>
+          <h3>3 约束小结</h3>
+          <div data-block="table"><table class="lesson-table">
+            <thead><tr><th scope="col">约束类型</th><th scope="col">约束力</th><th scope="col">未知量</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">柔索</th><td>拉力，沿柔索背离物体</td><td>1</td></tr>
+              <tr><th scope="row">光滑面</th><td>压力，沿公法线指向物体</td><td>1</td></tr>
+              <tr><th scope="row">活动铰支座</th><td>垂直于支承面</td><td>1</td></tr>
+              <tr><th scope="row">二力杆</th><td>沿两铰连线</td><td>1</td></tr>
+              <tr><th scope="row">固定铰支座、中间铰</th><td>两个正交分力 \(F_x,F_y\)</td><td>2</td></tr>
+              <tr><th scope="row">固定端</th><td>\(F_x,F_y\) 和约束力偶 \(M\)</td><td>3</td></tr>
+            </tbody>
+          </table></div>
+          <iframe data-block="card" src="assets/interactive/constraint-types/index.html?v=20261121" title="常见约束与约束力互动卡片" loading="lazy"></iframe>
+          <details data-block="example"><summary>思考题 1-1：机器人的哪些关节是铰链接？手的关节可简化为什么铰链？</summary>
+            <figure data-block="figure" style="max-width:600px;margin:12px auto;text-align:center"><img src="assets/photos/atrias-biped.jpg" alt="双足步行机器人" style="max-width:38%;height:auto;display:inline-block;vertical-align:middle;margin:0 6px"><img src="assets/photos/hand-xray-1896.jpg" alt="手部 X 光片" style="max-width:36%;height:auto;display:inline-block;vertical-align:middle;margin:0 6px"><figcaption>左：双足机器人 ATRIAS；右：手部 X 光片<br><small style="color:#7a8a8f">图片：Wikimedia Commons，ATRIAS Biped（CC BY-SA 3.0）；Röntgen 1896 年手部 X 光片（公有领域）</small></figcaption></figure>
+            <p>提示：只能绕一个轴转动的关节（如指间关节、膝关节）可简化为圆柱铰链；能绕多个轴转动的关节（如肩关节、髋关节）可简化为球铰链。</p>
+          </details>
+          <details data-block="example"><summary>思考题 1-2：不计各杆重量，指出图中的二力构件</summary>
+            <figure data-block="figure" style="max-width:660px;margin:12px auto;text-align:center"><img src="assets/chapter1/think-1-2.svg?v=20261121b" alt="思考题 1-2 的两个支架结构" style="width:100%;height:auto"></figure>
+            <p>提示：两端用铰链连接、中间不受力、自重不计的构件是二力构件，与它是直杆还是曲杆无关。图 (a) 中曲杆 \(CD\) 是二力构件，横梁 \(AB\) 在 \(B\) 端受重物作用，不是二力构件。</p>
+          </details>
         </section>
 
-        <section id="statics-1-4" class="doc-section">
-          <h2>§1-4 物体受力分析和受力图</h2>
-<p>对物体进行<strong>受力分析</strong>是静力学计算（求解约束力）中最重要的一步，也是动力学计算（求解物体受力与运动状态变化间的关系）中的重要环节。</p>
-<p>◆受力分析方法：<strong>明确哪个物体为研究对象</strong>，将物体从约束中隔离出来，将约束对它的作用代以相应的约束力，即取<strong>隔离体</strong>，然后画<strong>受力图</strong>。</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p38-1.png" alt="由折杆 ABC、圆柱体 O 等组成的结构 ⇒ 隔离体 ⇒ 受力图（受力图中标有 \(P_1\)、\(F_{NE}\)、\(F_{ND}\)、\(F_{NF}\)）"><figcaption>由折杆 ABC、圆柱体 O 等组成的结构 ⇒ 隔离体 ⇒ 受力图（受力图中标有 \(P_1\)、\(F_{NE}\)、\(F_{ND}\)、\(F_{NF}\)）</figcaption></figure>
-<h3>画受力图的步骤</h3>
-<ol>
-<li>明确研究对象，并将研究对象从周围的约束中分离出来，单独画出其简图</li>
-<li>画出其所受的主动力，必须明确每个力是哪个施力物体施加的</li>
-<li>在所有约束处，根据约束类型画上对应的约束力</li>
-</ol>
-<h3>◇画受力图的注意事项</h3><ul><li>(1) 约束力一定要反映约束的性质，尤其注意约束力的数目和方向</li><li>(2) 表示约束力的符号最好与约束处位置相关</li><li>(3) 注意作用力与反作用力（符号一致，方向相反）</li><li>(4) 研究对象包含组件间的内力不能出现</li><li>(5) 有时候需要正确判断是否为二力构件，并正确画出所受的力（方向相反，一个未知量）</li></ul>
-<h3>例题1-4-01</h3>
-<p>如下图所示梁 \(AB\)，分析其受力情况并作出它的受力图。</p>
-<p>解：梁 \(AB\) 的受力图为</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p41-1.png" alt="梁 AB 的受力简图：A 端为固定铰支座，B 端为搁置在 30° 斜面上的支承，梁上作用力 \(F\)，跨度为 \(l\)"><figcaption>梁 AB 的受力简图：A 端为固定铰支座，B 端为搁置在 30° 斜面上的支承，梁上作用力 \(F\)，跨度为 \(l\)</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p41-2.png" alt="梁 AB 的受力图：A 端有约束力 \(F_{Ax}\)、\(F_{Ay}\)，B 端有沿 30° 方向的约束力 \(F_B\)，梁上作用主动力 \(F\)"><figcaption>梁 AB 的受力图：A 端有约束力 \(F_{Ax}\)、\(F_{Ay}\)，B 端有沿 30° 方向的约束力 \(F_B\)，梁上作用主动力 \(F\)</figcaption></figure>
-<h3>例题1-4-02</h3>
-<p>用力 \(F\) 拉动碾子以轧平路面，重为 \(P\) 的碾子受到一石块的阻碍，如图所示。试画出碾子的受力图。</p>
-<p>解：碾子的受力图为</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p42-1.png" alt="左图：碾子的受力图"><figcaption>左图：碾子的受力图</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p42-2.png" alt="右图：碾子受石块阻碍示意图"><figcaption>右图：碾子受石块阻碍示意图</figcaption></figure>
-<h3>例题1-4-03</h3>
-<p>在所示的平面系统中，匀质球 \(A\) 重 \(P_1\)，借本身重量和摩擦不计的理想滑轮 \(C\) 和柔绳维持在仰角是 \(\theta\) 的光滑斜面上，绳的一端挂着重 \(P_2\) 的物块 \(B\)。试分析物块 \(B\)、球 \(A\) 的受力情况，并分别画出平衡时他们的受力图。</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p43-1.png" alt="平面系统示意图：匀质球 A 置于倾角为 θ 的光滑斜面上，绳自球上 E 点绕过理想滑轮 C，另一端竖直悬挂物块 B"><figcaption>平面系统示意图：匀质球 A 置于倾角为 θ 的光滑斜面上，绳自球上 E 点绕过理想滑轮 C，另一端竖直悬挂物块 B</figcaption></figure>
-<h3>例题1-4-03</h3>
-<p>解：(1)物块<em>B</em>的受力图为</p>
-<p>(2)球<em>A</em>的受力图为</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p44-1.png" alt="题图：球A置于斜面上，由绳索经滑轮C悬挂物块B（原系统示意图）"><figcaption>题图：球A置于斜面上，由绳索经滑轮C悬挂物块B（原系统示意图）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p44-2.png" alt="物块B的受力图（受拉力\(F_D\)与重力\(P_2\)）"><figcaption>物块B的受力图（受拉力\(F_D\)与重力\(P_2\)）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p44-3.png" alt="球A的受力图（受拉力\(F_E\)、支持力\(F_K\)与重力\(P_1\)）"><figcaption>球A的受力图（受拉力\(F_E\)、支持力\(F_K\)与重力\(P_1\)）</figcaption></figure>
-<h3>例题1-4-04</h3>
-<p>图示的等腰三角形构架 \(ABC\) 的顶点 \(A\)、\(B\)、\(C\) 都用铰链连接，底边 \(AC\) 固定，而 \(AB\) 边的中点 \(D\) 作用有平行于固定边 \(AC\) 的力 \(F\)。不计各杆自重，试画出杆 \(AB\) 和 \(BC\) 的受力图。</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p45-1.png" alt="等腰三角形构架ABC受力示意图：A、B、C为铰链，底边AC固定，AB中点D处受水平力F"><figcaption>等腰三角形构架ABC受力示意图：A、B、C为铰链，底边AC固定，AB中点D处受水平力F</figcaption></figure>
-<h3>例题1-4-04</h3>
-<p>解：(1) \(AB\)杆的受力图为</p>
-<p>或</p>
-<p>（应用\(BC\)为二力杆）</p>
-<p>(2) \(BC\)杆的受力图为</p>
-<p>或</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p46-1.png" alt="结构示意图（\(A,B,C,D,F\)）"><figcaption>结构示意图（\(A,B,C,D,F\)）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p46-2.png" alt="\(AB\)杆受力图：左图 \(F_{Ax},F_{Ay},F,F_{By},F_{Bx}\)；或右图 \(F_{Ax},F_{Ay},F,F_{BC}\)（应用\(BC\)为二力杆）"><figcaption>\(AB\)杆受力图：左图 \(F_{Ax},F_{Ay},F,F_{By},F_{Bx}\)；或右图 \(F_{Ax},F_{Ay},F,F_{BC}\)（应用\(BC\)为二力杆）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p46-3.png" alt="\(BC\)杆受力图：左图 \(F_{Bx},F_{By},F_{Cx},F_{Cy}\)；或右图 \(F_{BC}\)"><figcaption>\(BC\)杆受力图：左图 \(F_{Bx},F_{By},F_{Cx},F_{Cy}\)；或右图 \(F_{BC}\)</figcaption></figure>
-<h3>例题1-4-05</h3>
-<p>如图所示，梯子的两部分 \(AB\) 和 \(AC\) 在 \(A\) 点铰接，又在 \(D\)、\(E\) 两点用水平绳连接。梯子放在光滑水平面上，若其自重不计，但在 \(AB\) 的中点 \(H\) 处作用一铅直载荷 \(F\)。试分别画出梯子的 \(AB\)、\(AC\) 部分以及整个系统的受力图。</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p47-1.png" alt="梯子受力分析示意图：A点铰接，D、E两点用水平绳连接，AB中点H处作用铅直载荷F"><figcaption>梯子受力分析示意图：A点铰接，D、E两点用水平绳连接，AB中点H处作用铅直载荷F</figcaption></figure>
-<h3>例题1-4-05</h3>
-<p>解：(1) \(AB\) 杆的受力图为</p>
-<p>(2) \(AC\) 杆的受力图为</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p48-1.png" alt="整体结构示意图：A 为顶点，两杆 AB、AC 下端分别支承于 B、C，D、E 之间以水平连杆 DE 相连，AB 杆上 H 点作用竖向力 F"><figcaption>整体结构示意图：A 为顶点，两杆 AB、AC 下端分别支承于 B、C，D、E 之间以水平连杆 DE 相连，AB 杆上 H 点作用竖向力 F</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p48-2.png" alt="(1) AB 杆受力图：A 端有 \(F_{Ax}\)、\(F_{Ay}\)，H 点受竖向力 F，D 点受水平力 \(F_{DE}\)（向右），B 端受 \(F_B\)（竖直向上）"><figcaption>(1) AB 杆受力图：A 端有 \(F_{Ax}\)、\(F_{Ay}\)，H 点受竖向力 F，D 点受水平力 \(F_{DE}\)（向右），B 端受 \(F_B\)（竖直向上）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p48-3.png" alt="(2) AC 杆受力图：A 端有 \(F_{Ax}\)（向左）、\(F_{Ay}\)（向下），E 点受 \(F_{DE}\)（向左），C 端受 \(F_C\)（竖直向上）"><figcaption>(2) AC 杆受力图：A 端有 \(F_{Ax}\)（向左）、\(F_{Ay}\)（向下），E 点受 \(F_{DE}\)（向左），C 端受 \(F_C\)（竖直向上）</figcaption></figure>
-<h3>例题1-4-05</h3>
-<p>(3) 整体的受力图为</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p49-1.png" alt="原结构图"><figcaption>原结构图</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p49-2.png" alt="整体受力图"><figcaption>整体受力图</figcaption></figure>
-<h3>例题1-4-06</h3>
-<p>如图所示，重物重为 \(P\)，用钢丝绳挂在支架的滑轮 \(B\) 上，钢丝绳的另一端绕在铰车 \(D\) 上。杆 \(AB\) 与 \(BC\) 铰接，并以铰链 \(A\)、\(C\) 与墙连接。如两杆与滑轮的自重不计并忽略摩擦和滑轮的大小，试画出杆 \(AB\) 和 \(BC\) 以及滑轮 \(B\) 的受力图。</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p50-1.png" alt="支架结构与滑轮、绳索布置示意图（含铰点 A、B、C、D，角度 60°、30° 及重物 P）"><figcaption>支架结构与滑轮、绳索布置示意图（含铰点 A、B、C、D，角度 60°、30° 及重物 P）</figcaption></figure>
-<h3>例题1-4-06</h3>
-<p>解：(1)\(AB\)杆的受力图为</p>
-<p>(2)\(BC\)杆的受力图为</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p51-1.png" alt="AB杆受力图（\(F_{AB}\)）"><figcaption>AB杆受力图（\(F_{AB}\)）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p51-2.png" alt="BC杆受力图（\(F_{BC}\)）"><figcaption>BC杆受力图（\(F_{BC}\)）</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p51-3.png" alt="结构简图（\(A\)、\(B\)、\(C\)、\(D\)，\(P\)，\(60^\circ\)，\(30^\circ\)）"><figcaption>结构简图（\(A\)、\(B\)、\(C\)、\(D\)，\(P\)，\(60^\circ\)，\(30^\circ\)）</figcaption></figure>
-<h3>例题1-4-06</h3>
-<p>(3)滑轮B的受力图为</p>
-<p>\(F_1=F_2=P\)</p>
-<p><strong>注：</strong>这是滑轮和销钉整体为研究对象时的受力图。若仅仅包含滑轮，则为</p>
-<p>\(F_1=F_2=P\)</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p52-1.png" alt="滑轮B（滑轮与销钉整体）受力图"><figcaption>滑轮B（滑轮与销钉整体）受力图</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p52-2.png" alt="整体结构示意图"><figcaption>整体结构示意图</figcaption></figure>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p52-3.png" alt="仅滑轮B的受力图"><figcaption>仅滑轮B的受力图</figcaption></figure>
-<h3>思考题1-4-1</h3>
-<p>下图所示结构中各杆重力均不计，所有接触处均为光滑接触。试画出：\(AO\)、\(AB\)和\(CD\)构件的受力图。</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p53-1.png" alt="结构示意图"><figcaption>结构示意图</figcaption></figure>
-<h3>思考题1-4-2</h3>
-<p>下图所示结构中各杆重力均不计，所有接触处均为光滑接触。试画出：\(AB\)、\(BC\)、\(CD\)以及滑轮\(D\)的受力图。</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p54-1.png" alt="结构受力分析示意图：竖直墙面（左侧带斜线）上铰支点A与固定点H，水平杆AB经中间铰I与竖杆CD相连，C为顶端铰点，CB为斜杆，B端由滚轴支座K支承；竖杆下端D处为滑轮，绳绕滑轮经E点，下端悬挂重物W。"><figcaption>结构受力分析示意图：竖直墙面（左侧带斜线）上铰支点A与固定点H，水平杆AB经中间铰I与竖杆CD相连，C为顶端铰点，CB为斜杆，B端由滚轴支座K支承；竖杆下端D处为滑轮，绳绕滑轮经E点，下端悬挂重物W。</figcaption></figure>
+        <section id="st-fbd" class="doc-section">
+          <h2>1.5 物体的受力分析和受力图</h2>
+          <p>受力分析是静力学计算（求约束力）中最重要的一步，也是动力学计算的重要环节。方法是：明确研究对象，把它从周围约束中<strong>隔离</strong>出来（取隔离体），用相应的约束力代替约束对它的作用，再画出全部受力，得到<strong>受力图</strong>。</p>
+          <figure data-block="figure" style="max-width:720px;margin:20px auto;text-align:center"><img src="assets/chapter1/fbd-steps.svg?v=20261121b" alt="由折杆 ABC 与圆柱 O 组成的结构，取圆柱为隔离体并画受力图" style="width:100%;height:auto"><figcaption>结构 → 隔离体 → 受力图</figcaption></figure>
+          <h3>1 画受力图的步骤</h3>
+          <ol>
+            <li>明确研究对象，把它从周围约束中分离出来，单独画出简图；</li>
+            <li>画出全部<strong>主动力</strong>，并明确每个力是哪个物体施加的；</li>
+            <li>在所有解除约束的地方，按<strong>约束类型</strong>画出相应的约束力。</li>
+          </ol>
+          <h3>2 注意事项</h3>
+          <ol>
+            <li>约束力必须反映约束的性质，特别注意约束力的<strong>数目和方向</strong>；</li>
+            <li>约束力的符号最好与约束所在位置相关，如 \(F_{Ax}\)、\(F_{NB}\)；</li>
+            <li>作用力与反作用力<strong>符号一致、方向相反</strong>；</li>
+            <li>以几个物体组成的系统为研究对象时，系统内部物体之间的作用力（内力）<strong>不画</strong>；</li>
+            <li>先判断有无<strong>二力构件</strong>，二力构件的两个力沿两作用点连线、方向相反，只有一个未知量。</li>
+          </ol>
+          <h3>3 例题</h3>
+          <details data-block="example"><summary>例 1-1　简支梁 AB 的受力图</summary>
+            <p>梁 \(AB\) 的 \(A\) 端为固定铰支座，\(B\) 端为放在 \(30^\circ\) 斜面上的活动铰支座，梁上作用斜向力 \(\boldsymbol F\)，自重不计。画出梁的受力图。</p>
+            <figure data-block="figure" style="max-width:720px;margin:12px auto;text-align:center"><img src="assets/chapter1/ex1-1.svg?v=20261121b" alt="例 1-1 结构与受力图" style="width:100%;height:auto"></figure>
+            <p><strong>解：</strong>取梁 \(AB\) 为研究对象。主动力为 \(\boldsymbol F\)；固定铰 \(A\) 处的约束力用两个分力 \(\boldsymbol F_{Ax},\boldsymbol F_{Ay}\) 表示；活动铰 \(B\) 的约束力 \(\boldsymbol F_B\) 垂直于斜面支承面。</p>
+          </details>
+          <details data-block="example"><summary>例 1-2　受石块阻碍的碾子</summary>
+            <p>用力 \(\boldsymbol F\) 拉动碾子轧平路面，重为 \(P\) 的碾子受到石块 \(A\) 的阻碍。画出碾子的受力图。</p>
+            <figure data-block="figure" style="max-width:660px;margin:12px auto;text-align:center"><img src="assets/chapter1/ex1-2.svg?v=20261121b" alt="例 1-2 碾子与受力图" style="width:100%;height:auto"></figure>
+            <p><strong>解：</strong>主动力为拉力 \(\boldsymbol F\) 和重力 \(\boldsymbol P\)。碾子与石块 \(A\)、地面 \(B\) 都是光滑接触，约束力沿公法线指向碾子，即都通过碾子的中心：\(\boldsymbol F_{NA}\) 沿 \(A\) 点与圆心的连线，\(\boldsymbol F_{NB}\) 竖直向上。碾子刚要越过石块时，\(F_{NB}=0\)。</p>
+          </details>
+          <details data-block="example"><summary>例 1-3　斜面上的球与悬挂物块</summary>
+            <p>匀质球 \(A\) 重 \(P_1\)，借助理想滑轮 \(C\) 和柔绳维持在倾角为 \(\theta\) 的光滑斜面上，绳的另一端挂着重 \(P_2\) 的物块 \(B\)。分别画出物块 \(B\) 和球 \(A\) 的受力图。</p>
+            <figure data-block="figure" style="max-width:730px;margin:12px auto;text-align:center"><img src="assets/chapter1/ex1-3.svg?v=20261121b" alt="例 1-3 结构及物块 B、球 A 受力图" style="width:100%;height:auto"></figure>
+            <p><strong>解：</strong>（1）物块 \(B\)：重力 \(\boldsymbol P_2\)，绳 \(D\) 处的拉力 \(\boldsymbol F_D\) 竖直向上。（2）球 \(A\)：重力 \(\boldsymbol P_1\)，绳 \(E\) 处的拉力 \(\boldsymbol F_E\) 沿绳背离球，斜面 \(K\) 处的光滑面约束力 \(\boldsymbol F_K\) 垂直于斜面指向球心。理想滑轮两侧绳的拉力相等，\(F_E=F_D\)。</p>
+          </details>
+          <details data-block="example"><summary>例 1-4　三角形构架（利用二力杆）</summary>
+            <p>等腰三角形构架 \(ABC\) 的顶点 \(A,B,C\) 都用铰链连接，底边 \(AC\) 固定，\(AB\) 边中点 \(D\) 作用有平行于 \(AC\) 的力 \(\boldsymbol F\)。不计各杆自重，画出杆 \(AB\) 和 \(BC\) 的受力图。</p>
+            <figure data-block="figure" style="max-width:800px;margin:12px auto;text-align:center"><img src="assets/chapter1/ex1-4.svg?v=20261121b" alt="例 1-4 结构及 BC、AB 受力图" style="width:100%;height:auto"></figure>
+            <p><strong>解：</strong>杆 \(BC\) 两端铰接、中间不受力，是<strong>二力杆</strong>，\(B,C\) 两端的力沿 \(BC\) 连线、等值反向。杆 \(AB\)：主动力 \(\boldsymbol F\)；\(A\) 处固定铰约束力 \(\boldsymbol F_{Ax},\boldsymbol F_{Ay}\)；\(B\) 处受 \(BC\) 杆的作用力 \(\boldsymbol F_B'\)，沿 \(BC\) 方向，与 \(BC\) 杆在 \(B\) 端受的力互为反作用力。不利用二力杆时，\(B\) 处也可画成两个分力，但未知量多一个。</p>
+          </details>
+          <details data-block="example"><summary>例 1-5　人字梯（单个物体与物体系统）</summary>
+            <p>梯子的 \(AB\)、\(AC\) 两部分在 \(A\) 点铰接，又在 \(D,E\) 两点用水平绳连接，放在光滑水平面上。自重不计，\(AB\) 中点 \(H\) 作用铅直载荷 \(\boldsymbol F\)。分别画出 \(AB\)、\(AC\) 和整个系统的受力图。</p>
+            <figure data-block="figure" style="max-width:860px;margin:12px auto;text-align:center"><img src="assets/chapter1/ex1-5.svg?v=20261121b" alt="例 1-5 人字梯及各部分受力图" style="width:100%;height:auto"></figure>
+            <p><strong>解：</strong>（1）\(AB\)：载荷 \(\boldsymbol F\)；铰 \(A\) 处 \(\boldsymbol F_{Ax},\boldsymbol F_{Ay}\)；绳 \(D\) 处拉力 \(\boldsymbol F_{DE}\) 沿绳指向 \(E\)；光滑地面 \(B\) 处 \(\boldsymbol F_B\) 竖直向上。（2）\(AC\)：铰 \(A\) 处的力与 \(AB\) 在 \(A\) 处所受的力互为作用与反作用，\(\boldsymbol F_{Ax}',\boldsymbol F_{Ay}'\) 方向相反；绳 \(E\) 处拉力 \(\boldsymbol F_{ED}\) 指向 \(D\)；地面 \(C\) 处 \(\boldsymbol F_C\) 竖直向上。（3）整体：只画外力 \(\boldsymbol F,\boldsymbol F_B,\boldsymbol F_C\)，铰 \(A\) 和绳 \(DE\) 的力是内力，不画。</p>
+          </details>
+          <details data-block="example"><summary>例 1-6　支架与滑轮</summary>
+            <p>重物重 \(P\)，用钢丝绳挂在支架的滑轮 \(B\) 上，钢丝绳另一端绕在绞车 \(D\) 上。杆 \(AB\) 与 \(BC\) 铰接，并以铰链 \(A,C\) 与墙连接。不计两杆和滑轮自重、摩擦及滑轮大小，画出杆 \(AB\)、\(BC\) 和滑轮 \(B\) 的受力图。</p>
+            <figure data-block="figure" style="max-width:830px;margin:12px auto;text-align:center"><img src="assets/chapter1/ex1-6.svg?v=20261121b" alt="例 1-6 支架及 AB、BC、滑轮受力图" style="width:100%;height:auto"></figure>
+            <p><strong>解：</strong>杆 \(AB\)、\(BC\) 都只在两端受铰链力，都是二力杆，受力沿杆轴线（设 \(AB\) 受拉、\(BC\) 受压）。滑轮 \(B\)（连同销钉）受四个力：两段钢丝绳的拉力 \(\boldsymbol F_1,\boldsymbol F_2\)，不计摩擦时 \(F_1=F_2=P\)；以及两杆对销钉的作用力 \(\boldsymbol F_{AB}',\boldsymbol F_B'\)，分别与两杆所受的力互为反作用。若只取滑轮而不含销钉，则滑轮受两段绳拉力和销钉对它的作用力。</p>
+          </details>
+          <details data-block="example"><summary>思考题 1-3、1-4</summary>
+            <p>下列结构中各杆重力均不计，所有接触处均为光滑接触。画出指定构件的受力图：（1）图左：\(AO\)、\(AB\) 和 \(CD\)；（2）图右：\(AB\)、\(BC\)、\(CD\) 及滑轮 \(D\)。</p>
+            <figure data-block="figure" style="max-width:720px;margin:12px auto;text-align:center"><img src="assets/chapter1/think-1-3.svg?v=20261121b" alt="思考题 1-3 的结构" style="max-width:48%;height:auto;display:inline-block;vertical-align:middle;margin:0 6px"><img src="assets/chapter1/think-1-4.svg?v=20261121b" alt="思考题 1-4 的结构" style="max-width:48%;height:auto;display:inline-block;vertical-align:middle;margin:0 6px"></figure>
+          </details>
         </section>
 
-        <section id="statics-9" class="doc-section">
-          <h2>作业：p33</h2>
-<ul>
-<li>1-1: (e), (h)</li>
-<li>1-2: (b)</li>
-<li>1-3: (a), (c)</li>
-<li>1-4: (d)</li>
-</ul>
-        </section>
-
-        <section id="statics-10" class="doc-section">
-          <h2>结束！</h2>
-<p>结束！</p>
-<figure data-block="figure"><img src="assets/imported/import-42b14be24d81f364-p56-1.png" alt="背景插图：西南交通大学校门与行驶中的高速列车"><figcaption>背景插图：西南交通大学校门与行驶中的高速列车</figcaption></figure>
+        <section id="st-summary" class="doc-section">
+          <h2>1.6 本章小结</h2>
+          <ul>
+            <li><strong>基本概念：</strong>力（三要素）、刚体、力系、等效力系、合力、平衡。</li>
+            <li><strong>五个公理：</strong>二力平衡、加减平衡力系（力的可传性）、平行四边形法则、作用与反作用、刚化原理；前两者只适用于刚体。</li>
+            <li><strong>约束：</strong>约束力方向与约束限制的运动方向相反；柔索、光滑面、活动铰各 1 个未知量，固定铰 2 个，固定端 3 个。</li>
+            <li><strong>受力图：</strong>取隔离体 → 画主动力 → 按约束类型画约束力；注意二力杆、作用与反作用、系统内力不画。</li>
+          </ul>
+          <div data-block="note"><p><strong>课后作业：</strong>教材第 33 页，1-1 (e)(h)，1-2 (b)，1-3 (a)(c)，1-4 (d)。</p></div>
+          <div class="chapter-next"><a href="index.html#course-intro">回顾：课程简介</a><a href="chapter2-plane-basic.html#pb-chapter-intro">进入第 2 章：平面基本力系</a><a href="#st-chapter-intro">返回本章开头</a></div>
         </section>
       </article>

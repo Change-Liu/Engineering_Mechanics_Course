@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 250" width="620" height="250" role="img" aria-label="力的作用点与力的矢量表示">
+  <title>力的作用点与力的矢量表示</title>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <g transform="translate(0 0)">
+  <line x1="40.0" y1="200.0" x2="280.0" y2="200.0" stroke="#263b3a" stroke-width="2" stroke-linecap="round" />
+  <line x1="40.0" y1="200.0" x2="33.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="49.0" y1="200.0" x2="42.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="58.0" y1="200.0" x2="51.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="67.0" y1="200.0" x2="60.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="76.0" y1="200.0" x2="69.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="85.0" y1="200.0" x2="78.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="94.0" y1="200.0" x2="87.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="103.0" y1="200.0" x2="96.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="112.0" y1="200.0" x2="105.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="121.0" y1="200.0" x2="114.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="130.0" y1="200.0" x2="123.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="139.0" y1="200.0" x2="132.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="148.0" y1="200.0" x2="141.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="157.0" y1="200.0" x2="150.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="166.0" y1="200.0" x2="159.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="175.0" y1="200.0" x2="168.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="184.0" y1="200.0" x2="177.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="193.0" y1="200.0" x2="186.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="202.0" y1="200.0" x2="195.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="211.0" y1="200.0" x2="204.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="220.0" y1="200.0" x2="213.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="229.0" y1="200.0" x2="222.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="238.0" y1="200.0" x2="231.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="247.0" y1="200.0" x2="240.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="256.0" y1="200.0" x2="249.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="265.0" y1="200.0" x2="258.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="274.0" y1="200.0" x2="267.6" y2="208.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <rect x="130.0" y="90.0" width="110.0" height="110.0" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" />
+  <text x="122.0" y="82.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">C</text>
+  <text x="118.0" y="194.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">A</text>
+  <line x1="50.0" y1="98.0" x2="117.0" y2="98.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M128.0 98.0L117.0 102.6L117.0 93.4Z" fill="#ad512c"/>
+  <line x1="50" y1="98" x2="117" y2="98" stroke="#fff" stroke-width="3" stroke-dasharray="7 6"/>
+  <line x1="50.0" y1="172.0" x2="117.0" y2="172.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M128.0 172.0L117.0 176.6L117.0 167.4Z" fill="#ad512c"/>
+  <text x="60.0" y="88.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan></text>
+  <text x="60.0" y="162.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan></text>
+  <text x="160.0" y="240.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5b6b70" text-anchor="middle" >大小、方向相同，作用点不同</text>
+  <ellipse cx="460" cy="130" rx="125" ry="58" fill="#f3f7f6" stroke="#9fb3ae" stroke-width="1.5"/>
+  <line x1="325.0" y1="175.0" x2="600.0" y2="80.0" stroke="#8a989f" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <line x1="395.0" y1="152.0" x2="506.8" y2="113.6" stroke="#ad512c" stroke-width="3.4" stroke-linecap="round" />
+  <path d="M520.0 109.0L508.7 119.1L504.8 108.0Z" fill="#ad512c"/>
+  <circle cx="395.0" cy="152.0" r="4.5" fill="#263b3a" stroke="#263b3a" stroke-width="1" />
+  <text x="392.0" y="178.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">A</text>
+  <text x="532.0" y="100.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">B</text>
+  <text x="455.0" y="120.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan></text>
+  <text x="598.0" y="72.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13" fill="#8a989f" text-anchor="end" >作用线</text>
+  <text x="460.0" y="240.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5b6b70" text-anchor="middle" >力的矢量表示：起点 A 为作用点</text>
+  </g>
+</svg>

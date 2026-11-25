@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>常见约束与约束力</title>
+<link rel="stylesheet" href="styles.css?v=20261121">
+<script>window.MathJax = { loader: { load: ['[tex]/boldsymbol'] }, tex: { inlineMath: [['\\(', '\\)']], packages: { '[+]': ['boldsymbol'] } }, svg: { fontCache: 'local' } };</script>
+<script defer src="../../../runtime/1.8/mathjax/tex-svg.js"></script>
+<script defer src="svg-tex.js?v=20261121"></script>
+<script defer src="script.js?v=20261121"></script></head><body>
+<section class="c4-card" data-card aria-label="常见约束与约束力互动卡片">
+  <div class="c4-seg" role="group" aria-label="约束类型">
+    <button type="button" data-type="rope" class="is-active">柔索</button>
+    <button type="button" data-type="smooth">光滑面</button>
+    <button type="button" data-type="pin">固定铰支座</button>
+    <button type="button" data-type="roller">活动铰支座</button>
+    <button type="button" data-type="hinge">中间铰</button>
+    <button type="button" data-type="link">二力杆</button>
+    <button type="button" data-type="fixed">固定端</button>
+  </div>
+  <div class="c4-figure"><svg viewBox="0 0 600 280" role="img" aria-label="左：计算简图；右：受力图" data-svg></svg></div>
+  <dl class="c4-readouts">
+    <div><dt>未知量个数</dt><dd data-o="n"></dd></div>
+    <div><dt>限制的运动</dt><dd data-o="limit"></dd></div>
+    <div><dt>约束力</dt><dd data-o="force"></dd></div>
+  </dl>
+  <p class="c4-note" data-note></p>
+</section>
+<script>
+/* 向课程页面报告卡片内容高度，消除卡片下方空白（见 互动卡片制作规范.md） */
+(() => {
+  let last = 0, queued = false;
+  const measure = () => {
+    queued = false;
+    const body = document.body;
+    const bottoms = [...body.children]
+      .filter(el => el.tagName !== 'SCRIPT' && getComputedStyle(el).position !== 'fixed')
+      .map(el => el.getBoundingClientRect().bottom + window.scrollY);
+    const height = Math.ceil(Math.max(0, ...bottoms) + parseFloat(getComputedStyle(body).marginBottom || 0) + 4);
+    if (Math.abs(height - last) > 2) {
+      last = height;
+      parent.postMessage({ type: 'course-interactive-height', height }, '*');
+    }
+  };
+  const schedule = () => { if (!queued) { queued = true; requestAnimationFrame(measure); } };
+  addEventListener('message', event => { if (event.data?.type === 'course-interactive-measure') { last = 0; schedule(); } });
+  addEventListener('load', schedule);
+  if (window.ResizeObserver) new ResizeObserver(schedule).observe(document.body);
+  schedule();
+})();
+</script>
+</body></html>
+

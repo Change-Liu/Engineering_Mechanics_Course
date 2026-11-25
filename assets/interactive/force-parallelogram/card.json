@@ -1,0 +1,8 @@
+{
+  "name": "force-parallelogram",
+  "title": "力的合成与分解",
+  "version": 1,
+  "entry": "index.html",
+  "needsMathJax": true,
+  "files": ["index.html", "script.js", "styles.css", "svg-tex.js"]
+}

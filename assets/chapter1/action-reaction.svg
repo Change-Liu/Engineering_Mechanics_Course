@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" role="img" aria-label="作用力与反作用力">
+  <title>作用力与反作用力</title>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <g transform="translate(0 0)">
+  <path d="M44 120 c 18 -6 34 6 30 26 c -2 18 -24 28 -40 20 c -18 -8 -20 -38 10 -46 z" fill="#cdeef0" stroke="#2d7b70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M74 78 c 16 -12 40 -4 42 16 c 2 20 -20 32 -38 24 c -16 -6 -18 -32 -4 -40 z" fill="#f7efc6" stroke="#a88f2a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="56.0" y="150.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">A</text>
+  <text x="96.0" y="106.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">B</text>
+  <text x="160.0" y="128.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="26" fill="#8a989f" text-anchor="middle" >→</text>
+  <path d="M214 170 c 18 -6 34 6 30 26 c -2 18 -24 28 -40 20 c -18 -8 -20 -38 10 -46 z" fill="#cdeef0" stroke="#2d7b70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M292 74 c 16 -12 40 -4 42 16 c 2 20 -20 32 -38 24 c -16 -6 -18 -32 -4 -40 z" fill="#f7efc6" stroke="#a88f2a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="226.0" y="200.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">A</text>
+  <text x="314.0" y="102.0" font-family="'Times New Roman',Times,serif" font-size="19" font-style="italic" fill="#263b3a" text-anchor="middle">B</text>
+  <line x1="232.0" y1="160.0" x2="300.0" y2="80.0" stroke="#8a989f" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <line x1="256.0" y1="132.0" x2="282.9" y2="100.4" stroke="#2b7db5" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M290.0 92.0L286.4 103.4L279.4 97.4Z" fill="#2b7db5"/>
+  <text x="258.0" y="104.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#2b7db5" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan></text>
+  <line x1="268.0" y1="118.0" x2="241.1" y2="149.6" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M234.0 158.0L237.6 146.6L244.6 152.6Z" fill="#ad512c"/>
+  <text x="278.0" y="160.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-style="normal">′</tspan></text>
+  <text x="180.0" y="248.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5b6b70" text-anchor="middle" >F 与 F′ 等值、反向、共线，分别作用在 B 和 A 上</text>
+  <line x1="490.0" y1="40.0" x2="430.0" y2="40.0" stroke="#263b3a" stroke-width="2" stroke-linecap="round" />
+  <line x1="490.0" y1="40.0" x2="496.4" y2="32.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="481.0" y1="40.0" x2="487.4" y2="32.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="472.0" y1="40.0" x2="478.4" y2="32.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="463.0" y1="40.0" x2="469.4" y2="32.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="454.0" y1="40.0" x2="460.4" y2="32.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="445.0" y1="40.0" x2="451.4" y2="32.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="436.0" y1="40.0" x2="442.4" y2="32.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="460.0" y1="40.0" x2="460.0" y2="120.0" stroke="#263b3a" stroke-width="2.5" stroke-linecap="round" />
+  <circle cx="460.0" cy="145.0" r="25" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" />
+  <line x1="460.0" y1="145.0" x2="460.0" y2="194.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M460.0 205.0L455.4 194.0L464.6 194.0Z" fill="#ad512c"/>
+  <text x="476.0" y="206.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">P</tspan></text>
+  <line x1="600.0" y1="40.0" x2="540.0" y2="40.0" stroke="#263b3a" stroke-width="2" stroke-linecap="round" />
+  <line x1="600.0" y1="40.0" x2="606.4" y2="32.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="591.0" y1="40.0" x2="597.4" y2="32.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="582.0" y1="40.0" x2="588.4" y2="32.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="573.0" y1="40.0" x2="579.4" y2="32.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="564.0" y1="40.0" x2="570.4" y2="32.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="555.0" y1="40.0" x2="561.4" y2="32.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="546.0" y1="40.0" x2="552.4" y2="32.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="570.0" y1="40.0" x2="570.0" y2="92.0" stroke="#263b3a" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="570.0" y1="70.0" x2="570.0" y2="91.0" stroke="#2b7db5" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M570.0 100.0L566.2 91.0L573.8 91.0Z" fill="#2b7db5"/>
+  <text x="592.0" y="92.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#2b7db5" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-style="normal">′</tspan><tspan font-size="13.6" dy="5.6" font-style="normal">T</tspan></text>
+  <circle cx="570.0" cy="160.0" r="25" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" />
+  <line x1="570.0" y1="135.0" x2="570.0" y2="113.0" stroke="#2b7db5" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M570.0 104.0L573.8 113.0L566.2 113.0Z" fill="#2b7db5"/>
+  <text x="548.0" y="126.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#2b7db5" text-anchor="end"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-size="13.6" dy="5.6" font-style="normal">T</tspan></text>
+  <line x1="570.0" y1="160.0" x2="570.0" y2="211.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M570.0 222.0L565.4 211.0L574.6 211.0Z" fill="#ad512c"/>
+  <text x="586.0" y="222.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">P</tspan></text>
+  <text x="520.0" y="248.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5b6b70" text-anchor="middle" >绳对球、球对绳的拉力</text>
+  </g>
+</svg>

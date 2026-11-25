@@ -7,3 +7,6 @@ __pycache__/
 # 本机设置（预览的访问保护等），不提交
 site.local.json
 tmp/
+
+# 待删除的临时文件
+_to_delete/

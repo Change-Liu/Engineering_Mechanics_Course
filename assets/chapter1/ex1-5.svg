@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 310" width="980" height="310" role="img" aria-label="例 1-5 人字梯">
+  <title>例 1-5 人字梯</title>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <g transform="translate(0 0)">
+  <line x1="30.0" y1="236.0" x2="260.0" y2="236.0" stroke="#263b3a" stroke-width="2" stroke-linecap="round" />
+  <line x1="30.0" y1="236.0" x2="23.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="39.0" y1="236.0" x2="32.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="48.0" y1="236.0" x2="41.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="57.0" y1="236.0" x2="50.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="66.0" y1="236.0" x2="59.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="75.0" y1="236.0" x2="68.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="84.0" y1="236.0" x2="77.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="93.0" y1="236.0" x2="86.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="102.0" y1="236.0" x2="95.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="111.0" y1="236.0" x2="104.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="120.0" y1="236.0" x2="113.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="129.0" y1="236.0" x2="122.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="138.0" y1="236.0" x2="131.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="147.0" y1="236.0" x2="140.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="156.0" y1="236.0" x2="149.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="165.0" y1="236.0" x2="158.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="174.0" y1="236.0" x2="167.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="183.0" y1="236.0" x2="176.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="192.0" y1="236.0" x2="185.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="201.0" y1="236.0" x2="194.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="210.0" y1="236.0" x2="203.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="219.0" y1="236.0" x2="212.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="228.0" y1="236.0" x2="221.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="237.0" y1="236.0" x2="230.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="246.0" y1="236.0" x2="239.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="255.0" y1="236.0" x2="248.6" y2="244.0" stroke="#263b3a" stroke-width="1.1" stroke-linecap="round" />
+  <path d="M135.9 38.3L55.9 228.3L64.1 231.7L144.1 41.7Z" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M135.9 41.7L215.9 231.7L224.1 228.3L144.1 38.3Z" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <line x1="84.0" y1="173.0" x2="196.0" y2="173.0" stroke="#263b3a" stroke-width="2" stroke-linecap="round" />
+  <circle cx="140.0" cy="40.0" r="5" fill="#fff" stroke="#263b3a" stroke-width="2" />
+  <line x1="100.0" y1="79.0" x2="100.0" y2="121.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M100.0 132.0L95.4 121.0L104.6 121.0Z" fill="#ad512c"/>
+  <text x="84.0" y="95.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan></text>
+  <text x="140.0" y="28.0" font-family="'Times New Roman',Times,serif" font-size="17" font-style="italic" fill="#263b3a" text-anchor="middle">A</text>
+  <text x="46.0" y="234.0" font-family="'Times New Roman',Times,serif" font-size="17" font-style="italic" fill="#263b3a" text-anchor="middle">B</text>
+  <text x="234.0" y="234.0" font-family="'Times New Roman',Times,serif" font-size="17" font-style="italic" fill="#263b3a" text-anchor="middle">C</text>
+  <text x="68.0" y="175.0" font-family="'Times New Roman',Times,serif" font-size="17" font-style="italic" fill="#263b3a" text-anchor="middle">D</text>
+  <text x="212.0" y="175.0" font-family="'Times New Roman',Times,serif" font-size="17" font-style="italic" fill="#263b3a" text-anchor="middle">E</text>
+  <text x="114.0" y="145.0" font-family="'Times New Roman',Times,serif" font-size="17" font-style="italic" fill="#263b3a" text-anchor="middle">H</text>
+  <text x="140.0" y="302.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5b6b70" text-anchor="middle" >结构</text>
+  <path d="M405.9 38.3L325.9 228.3L334.1 231.7L414.1 41.7Z" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="410.0" cy="40.0" r="5" fill="#fff" stroke="#263b3a" stroke-width="2" />
+  <line x1="370.0" y1="79.0" x2="370.0" y2="121.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M370.0 132.0L365.4 121.0L374.6 121.0Z" fill="#ad512c"/>
+  <text x="354.0" y="95.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan></text>
+  <line x1="410.0" y1="40.0" x2="445.0" y2="40.0" stroke="#2b7db5" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M456.0 40.0L445.0 44.6L445.0 35.4Z" fill="#2b7db5"/>
+  <text x="460.0" y="62.0" font-family="'Times New Roman',Times,serif" font-size="18" fill="#2b7db5" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-size="12.2" dy="5.0" font-style="italic">Ax</tspan></text>
+  <line x1="410.0" y1="40.0" x2="410.0" y2="17.0" stroke="#2b7db5" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M410.0 6.0L414.6 17.0L405.4 17.0Z" fill="#2b7db5"/>
+  <text x="386.0" y="22.0" font-family="'Times New Roman',Times,serif" font-size="18" fill="#2b7db5" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-size="12.2" dy="5.0" font-style="italic">Ay</tspan></text>
+  <line x1="354.0" y1="173.0" x2="399.0" y2="173.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M410.0 173.0L399.0 177.6L399.0 168.4Z" fill="#ad512c"/>
+  <text x="404.0" y="197.0" font-family="'Times New Roman',Times,serif" font-size="18" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-size="12.2" dy="5.0" font-style="italic">DE</tspan></text>
+  <line x1="330.0" y1="278.0" x2="330.0" y2="244.0" stroke="#2b7db5" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M330.0 233.0L334.6 244.0L325.4 244.0Z" fill="#2b7db5"/>
+  <text x="352.0" y="276.0" font-family="'Times New Roman',Times,serif" font-size="18" fill="#2b7db5" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-size="12.2" dy="5.0" font-style="italic">B</tspan></text>
+  <text x="416.0" y="30.0" font-family="'Times New Roman',Times,serif" font-size="16" font-style="italic" fill="#263b3a" text-anchor="middle">A</text>
+  <text x="316.0" y="234.0" font-family="'Times New Roman',Times,serif" font-size="16" font-style="italic" fill="#263b3a" text-anchor="middle">B</text>
+  <text x="340.0" y="175.0" font-family="'Times New Roman',Times,serif" font-size="16" font-style="italic" fill="#263b3a" text-anchor="middle">D</text>
+  <text x="384.0" y="145.0" font-family="'Times New Roman',Times,serif" font-size="16" font-style="italic" fill="#263b3a" text-anchor="middle">H</text>
+  <text x="380.0" y="302.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5b6b70" text-anchor="middle" >梯子 AB</text>
+  <path d="M585.9 41.7L665.9 231.7L674.1 228.3L594.1 38.3Z" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="590.0" cy="40.0" r="5" fill="#fff" stroke="#263b3a" stroke-width="2" />
+  <line x1="590.0" y1="40.0" x2="555.0" y2="40.0" stroke="#2b7db5" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M544.0 40.0L555.0 35.4L555.0 44.6Z" fill="#2b7db5"/>
+  <text x="538.0" y="32.0" font-family="'Times New Roman',Times,serif" font-size="18" fill="#2b7db5" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-style="normal">′</tspan><tspan font-size="12.2" dy="5.0" font-style="italic">Ax</tspan></text>
+  <line x1="590.0" y1="40.0" x2="590.0" y2="63.0" stroke="#2b7db5" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M590.0 74.0L585.4 63.0L594.6 63.0Z" fill="#2b7db5"/>
+  <text x="562.0" y="80.0" font-family="'Times New Roman',Times,serif" font-size="18" fill="#2b7db5" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-style="normal">′</tspan><tspan font-size="12.2" dy="5.0" font-style="italic">Ay</tspan></text>
+  <line x1="646.0" y1="173.0" x2="601.0" y2="173.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M590.0 173.0L601.0 168.4L601.0 177.6Z" fill="#ad512c"/>
+  <text x="594.0" y="163.0" font-family="'Times New Roman',Times,serif" font-size="18" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-size="12.2" dy="5.0" font-style="italic">ED</tspan></text>
+  <line x1="670.0" y1="278.0" x2="670.0" y2="244.0" stroke="#2b7db5" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M670.0 233.0L674.6 244.0L665.4 244.0Z" fill="#2b7db5"/>
+  <text x="692.0" y="276.0" font-family="'Times New Roman',Times,serif" font-size="18" fill="#2b7db5" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-size="12.2" dy="5.0" font-style="italic">C</tspan></text>
+  <text x="602.0" y="32.0" font-family="'Times New Roman',Times,serif" font-size="16" font-style="italic" fill="#263b3a" text-anchor="middle">A</text>
+  <text x="684.0" y="234.0" font-family="'Times New Roman',Times,serif" font-size="16" font-style="italic" fill="#263b3a" text-anchor="middle">C</text>
+  <text x="660.0" y="175.0" font-family="'Times New Roman',Times,serif" font-size="16" font-style="italic" fill="#263b3a" text-anchor="middle">E</text>
+  <text x="630.0" y="302.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5b6b70" text-anchor="middle" >梯子 AC</text>
+  <path d="M855.9 38.3L775.9 228.3L784.1 231.7L864.1 41.7Z" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M855.9 41.7L935.9 231.7L944.1 228.3L864.1 38.3Z" fill="#c4e6df" stroke="#2d7b70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <line x1="804.0" y1="173.0" x2="916.0" y2="173.0" stroke="#263b3a" stroke-width="2" stroke-linecap="round" />
+  <circle cx="860.0" cy="40.0" r="5" fill="#fff" stroke="#263b3a" stroke-width="2" />
+  <line x1="820.0" y1="79.0" x2="820.0" y2="121.0" stroke="#ad512c" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M820.0 132.0L815.4 121.0L824.6 121.0Z" fill="#ad512c"/>
+  <text x="804.0" y="95.0" font-family="'Times New Roman',Times,serif" font-size="20" fill="#ad512c" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan></text>
+  <line x1="780.0" y1="278.0" x2="780.0" y2="244.0" stroke="#2b7db5" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M780.0 233.0L784.6 244.0L775.4 244.0Z" fill="#2b7db5"/>
+  <text x="802.0" y="276.0" font-family="'Times New Roman',Times,serif" font-size="18" fill="#2b7db5" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-size="12.2" dy="5.0" font-style="italic">B</tspan></text>
+  <line x1="940.0" y1="278.0" x2="940.0" y2="244.0" stroke="#2b7db5" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M940.0 233.0L944.6 244.0L935.4 244.0Z" fill="#2b7db5"/>
+  <text x="962.0" y="276.0" font-family="'Times New Roman',Times,serif" font-size="18" fill="#2b7db5" text-anchor="middle"><tspan font-weight="bold" font-style="italic">F</tspan><tspan font-size="12.2" dy="5.0" font-style="italic">C</tspan></text>
+  <text x="766.0" y="234.0" font-family="'Times New Roman',Times,serif" font-size="16" font-style="italic" fill="#263b3a" text-anchor="middle">B</text>
+  <text x="954.0" y="224.0" font-family="'Times New Roman',Times,serif" font-size="16" font-style="italic" fill="#263b3a" text-anchor="middle">C</text>
+  <text x="860.0" y="28.0" font-family="'Times New Roman',Times,serif" font-size="16" font-style="italic" fill="#263b3a" text-anchor="middle">A</text>
+  <text x="860.0" y="302.0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5b6b70" text-anchor="middle" >整体（内力不画）</text>
+  </g>
+</svg>
