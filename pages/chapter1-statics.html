@@ -101,7 +101,7 @@
           <p><small>教材对照：§1-1，印刷第 15–18 页。</small></p>
           <p><strong>静力学</strong>研究物体在力系作用下保持平衡时，这些力应满足的规律。研究思路是：力系 → 力系的简化 → 力系的平衡规律。</p>
           <h3>1 力</h3>
-          <p>力来自物体之间的相互作用。同一个力既可能改变物体的运动状态（<strong>外效应</strong>），也可能使物体变形（<strong>内效应</strong>）。比如推一个放在粗糙地面上的箱子，力的大小和方向不变，从推箱底改成推箱顶，箱子就更容易倾倒。判断两个力系是否等效时，本篇比较的是它们对同一刚体的外效应。</p>
+          <p>力能改变物体的运动（<strong>外效应</strong>），也能使物体变形（<strong>内效应</strong>）。同样的力推箱顶比推箱底更容易使箱子倾倒。刚体静力学比较力系是否等效时，只看它们对同一刚体的外效应。</p>
           <p>力对物体的作用效应取决于力的<strong>大小、方向（方位和指向）和作用点</strong>，称为<strong>力的三要素</strong>。因此力是矢量，且是作用在一定点上的<strong>定位矢量</strong>，记为 \(\boldsymbol F\)。</p>
           <figure data-block="figure" style="max-width:620px;margin:20px auto;text-align:center"><img src="assets/chapter1/force-point.svg?v=20261121b" alt="左：大小方向相同、作用点不同的两个力；右：力的矢量表示" style="width:100%;height:auto"><figcaption>左：作用点不同，效应不同；右：力的矢量表示</figcaption></figure>
           <h3>2 刚体</h3>
@@ -114,7 +114,7 @@
           </ul>
           <figure data-block="figure" style="max-width:600px;margin:20px auto;text-align:center"><img src="assets/chapter1/equivalent-systems.svg?v=20261121b" alt="两个等效力系" style="width:100%;height:auto"><figcaption>等效力系</figcaption></figure>
           <h3>4 平衡</h3>
-          <p>物体相对于地面保持静止或作匀速直线运动的状态称为<strong>平衡</strong>。使物体保持平衡时力系应满足的条件称为<strong>平衡条件</strong>；正好使物体保持平衡的力系称为<strong>平衡力系</strong>。研究刚体在力系作用下平衡规律的学科称为<strong>刚体静力学</strong>。</p>
+          <p>物体相对于地面静止或作匀速直线运动，称为<strong>平衡</strong>。维持平衡的力系叫<strong>平衡力系</strong>。<strong>刚体静力学</strong>研究这类力系必须满足的平衡条件。</p>
           <h3>5 刚体静力学研究的基本问题</h3>
           <ol>
             <li><strong>受力分析：</strong>分析作用在物体上的各种力，弄清研究对象的受力情况；</li>
@@ -165,7 +165,7 @@
           <p><small>教材对照：§1-3，印刷第 22–29 页。</small></p>
           <h3>1 约束的概念</h3>
           <p>在空间能向一切方向自由运动的物体称为<strong>自由体</strong>；受到其他物体限制、某些方向不能运动的物体称为<strong>非自由体</strong>。限制非自由体运动的其他物体称为该物体的<strong>约束</strong>。</p>
-          <p>约束对被约束物体的作用力称为<strong>约束力</strong>（约束反力）。判断反力时，先找约束限制的运动方向，再看反力的指向能否由约束本身确定。光滑接触只能推，柔索只能拉；固定铰可以在平面内向不同方向施力，通常先假定两个分力的指向，再由结果的正负修正。与约束力相对，使物体运动或有运动趋势的力（如重力、外载荷）称为<strong>主动力</strong>。</p>
+          <p>约束对被约束物体的作用力称为<strong>约束力</strong>（约束反力）。先找约束限制的运动方向，再判断反力指向。光滑接触只能推，柔索只能拉；固定铰可以在平面内向不同方向施力，通常先假定两个分力的指向，再由结果的正负修正。重力、外加载荷等不由约束产生的力，称为<strong>主动力</strong>。</p>
           <figure data-block="figure" style="max-width:420px;margin:20px auto;text-align:center"><img src="assets/chapter1/rope-ball.svg?v=20261121b" alt="吊绳悬挂小球及其受力图" style="width:100%;height:auto"><figcaption>绳对小球的约束力 \(\boldsymbol F_\mathrm T\)</figcaption></figure>
           <details data-block="example"><summary>思考：三维空间中，一个刚体有几个自由度？</summary><p>6 个：沿 \(x,y,z\) 三个方向的移动和绕三个轴的转动。平面内运动的刚体有 3 个自由度（两个移动、一个转动）。约束就是限制其中的某些自由度，每限制一个自由度，就对应一个约束力（或约束力偶）分量。</p></details>
           <h3>2 工程中常见的约束</h3>
@@ -173,10 +173,10 @@
           <p>绳索、链条、皮带等。柔索<strong>只能提供拉力</strong>，作用在接触点（或假想截面）处，方向沿柔索<strong>背离</strong>被约束物体，常记为 \(\boldsymbol F_\mathrm T\)。</p>
           <figure data-block="figure" style="max-width:620px;margin:20px auto;text-align:center"><img src="assets/chapter1/belt-pulleys.svg?v=20261121b" alt="皮带对两轮的拉力" style="width:100%;height:auto"><figcaption>皮带对轮的拉力沿皮带方向，背离轮子</figcaption></figure>
           <h4>(2) 光滑面约束</h4>
-          <p>两物体光滑接触（不计摩擦）。光滑面<strong>只能提供压力</strong>，作用在接触点，方向沿接触处的<strong>公法线指向</strong>被约束物体，常记为 \(\boldsymbol F_\mathrm N\)。本章例题若未特别说明，按光滑接触处理；实际接触能否忽略摩擦，要根据题目条件判断。</p>
+          <p>不计摩擦时，光滑接触面<strong>只能提供压力</strong>，作用在接触点，方向沿接触处的<strong>公法线指向</strong>被约束物体，常记为 \(\boldsymbol F_\mathrm N\)。本章例题若未特别说明，按光滑接触处理；实际问题则按题设判断。</p>
           <figure data-block="figure" style="max-width:640px;margin:20px auto;text-align:center"><img src="assets/chapter1/smooth-surface.svg?v=20261121b" alt="光滑平面与光滑曲面的约束力" style="width:100%;height:auto"><figcaption>光滑面约束力沿公法线指向物体</figcaption></figure>
           <h4>(3) 光滑铰链约束</h4>
-          <p>两个构件钻孔后用圆柱形销钉连接。销钉与孔之间是光滑面接触，但接触点位置随载荷变化而未知，所以约束力的<strong>方向未知</strong>，通常用两个正交分力 \(\boldsymbol F_{Ax},\boldsymbol F_{Ay}\) 表示，指向可以先假设，由计算结果的正负判断真实指向。</p>
+          <p>销钉与孔壁的接触位置随载荷而变，反力<strong>方向未知</strong>，用两个正交分力 \(\boldsymbol F_{Ax},\boldsymbol F_{Ay}\) 表示，指向可以先假设，由计算结果的正负判断真实指向。</p>
           <figure data-block="figure" style="max-width:700px;margin:20px auto;text-align:center"><img src="assets/chapter1/pin-support.svg?v=20261121b" alt="固定铰链支座的构造、计算简图与受力图" style="width:100%;height:auto"><figcaption>固定铰链支座：构造、计算简图与受力图</figcaption></figure>
           <ul>
             <li><strong>固定铰支座：</strong>构件与固定支座用销钉连接，约束力为 \(\boldsymbol F_{Ax},\boldsymbol F_{Ay}\)，2 个未知量。</li>
@@ -204,7 +204,7 @@
             </tbody>
           </table></div>
           <h4>同一根梁，换一种支座会多出几个未知量？</h4>
-          <p>在图中依次切换活动铰、固定铰和固定端。每次先问哪种移动或转动被限制，再对照图中的反力箭头。</p>
+          <p>在图中依次切换活动铰、固定铰和固定端。判断限制了哪些移动和转动，再核对反力箭头。</p>
           <iframe data-block="card" data-interactive-card="constraint-types" src="assets/interactive/constraint-types/index.html?v=20261217-math" title="常见约束与约束力互动卡片" loading="lazy"></iframe>
           <p>固定铰和固定端都限制平面内的两个平移。差别在于固定铰允许转动，固定端不允许，所以固定端的受力图还要画一个反力偶。</p>
           <details data-block="example"><summary>思考题 1-1：机器人的哪些关节是铰链接？手的关节可简化为什么铰链？</summary>
@@ -220,7 +220,7 @@
         <section id="st-fbd" class="doc-section">
           <h2>1.5 物体的受力分析和受力图</h2>
           <p><small>教材对照：§1-4，印刷第 30–32 页。可对照第 31 页的中间铰例题，比较单杆与整体的受力图。</small></p>
-          <p>受力分析是静力学计算（求约束力）中最重要的一步，也是动力学计算的重要环节。方法是：先根据待求量选物体或物体系，再把它从周围约束中单独取出来。教材把取出的研究对象叫作<strong>分离体</strong>，下文也称隔离体。只在分离体上画它<strong>受到的外力</strong>，包括主动力和约束反力；不画周围的约束本身，也不画它施加给别的物体的力。</p>
+          <p>按待求量选择物体或物体系，把它从周围的约束中取出。教材称这个研究对象为<strong>分离体</strong>，下文也称隔离体。只在分离体上画它<strong>受到的外力</strong>，包括主动力和约束反力；不画周围的约束本身，也不画它施加给别的物体的力。</p>
           <figure data-block="figure" style="max-width:720px;margin:20px auto;text-align:center"><img src="assets/chapter1/fbd-steps.svg?v=20261121b" alt="由折杆 ABC 与圆柱 O 组成的结构，取圆柱为隔离体并画受力图" style="width:100%;height:auto"><figcaption>从左到右：先在结构中找出圆柱，再单独画圆柱，最后把与杆、地面的接触换成相应的约束力。</figcaption></figure>
           <h3>1 画受力图的步骤</h3>
           <ol>

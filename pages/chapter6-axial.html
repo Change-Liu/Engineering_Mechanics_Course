@@ -57,16 +57,16 @@
           <div data-block="note"><p><strong>从一根吊杆开始。</strong>起重机缓慢吊起一件重物。吊杆会不会拉断？吊钩会往下走多少？前一个问题要比较应力和材料强度，后一个问题要把各段伸长相加。两问都从同一件事开始：想象把吊杆切开，找出截面上传递的力。</p></div>
         <section id="ax-61" class="doc-section">
           <h2>6.1 轴力和轴力图</h2>
-          <p>杆的主要外力沿轴线作用时，杆会伸长或缩短。把杆沿垂直于轴线的平面截开，去掉一侧。为了让保留的这一侧仍然平衡，必须在切口处补上另一侧原来施加的力。这个沿轴线的内力叫<strong>轴力</strong>，记为 \(F_\mathrm{N}\)。</p>
+          <p><strong>轴力</strong> \(F_\mathrm{N}\) 是横截面上沿杆轴传递的内力。垂直于轴线切开杆，在保留段的切口画出轴力，再用平衡方程求它。</p>
           <h3>第 1 步：选取一段杆，画出切口上的正轴力</h3>
-          <p>若取左段，把切口上的轴力先画向右；若取右段，就画向左。两支箭头都离开本段切口，表示同一个正轴力。列 \(\sum F_x=0\) 后，结果为正表示受拉，为负表示受压。不要按箭头朝左还是朝右判正负。</p>
+          <p>把正轴力画成拉着保留段：取左段时切口箭头向右，取右段时向左。由 \(\sum F_x=0\) 求得正值表示受拉，负值表示受压。</p>
           <h3>第 2 步：从截面平衡得到各段轴力</h3>
-          <p>左端 A 固定，B 在杆中部，右端 C 受向右的 20 kN 拉力。B 处另受一个向左的力 \(P\)。分别取两个切口右侧的杆段。切在 BC 时，B 处的力不在保留段上；切在 AB 时，B、C 两处的力都在。</p>
+          <p>A 端固定，C 端受向右的 20 kN 拉力，B 点受向左的力 \(P\)。取切口右侧列平衡：切在 BC 只计 C 端力，切在 AB 还要计 B 点力。</p>
           <div data-block="formula">\[ F_{\mathrm N,BC}=20\ \mathrm{kN},\qquad F_{\mathrm N,AB}=20\ \mathrm{kN}-P . \]</div>
           <h3>第 3 步：把分段结果画成轴力图</h3>
-          <p><strong>动手试一试。</strong>将 \(P\) 从 30 kN 拖到 20 kN，再到 10 kN。先预测哪一段会过零，再对照下方与杆件位置对齐的轴力图。图中横轴是沿杆的位置，竖向高度表示轴力，不是杆的实际变形。</p>
+          <p><strong>动手试一试。</strong>把 \(P\) 从 30 kN 降到 20 kN，再降到 10 kN，预测哪一段的轴力会变号。图的横轴表示沿杆的位置，纵轴表示轴力，不是位移。</p>
           <iframe data-block="card" src="assets/interactive/axial-section/index.html" title="改变中间集中力，观察轴力的正负和突变" loading="lazy"></iframe>
-          <p><strong>从图中读出规律。</strong>AB 段由受压变为不传递轴力，再变为受拉；BC 段始终传递 C 端的 20 kN。两段的差值就是 B 点集中力造成的跃变。轴力图的跳跃不是材料断开，而是截面两侧纳入平衡的外力不同。</p>
+          <p><strong>从图中读出规律。</strong>AB 段由受压变为零轴力，再变为受拉；BC 段始终受拉 20 kN。B 点轴力跳变，是因为跨过 B 后，截面平衡式不再计入 \(P\)。</p>
           <details data-block="example"><summary>例 6-1　当 B 处向左的力为 30 kN 时，哪一段受压？</summary>
             <p><strong>先切 BC。</strong>取切口右边的部分，只剩 C 端外力。向右取正，\(20-F_{\mathrm N,BC}=0\)，所以 BC 段受拉，轴力为 20 kN。</p>
             <p><strong>再切 AB。</strong>右边的部分现在包括 B 和 C。平衡式变为 \(20-30-F_{\mathrm N,AB}=0\)，故 AB 段轴力为 −10 kN，即受压。</p>
@@ -78,11 +78,11 @@
         </section>
         <section id="ax-62" class="doc-section">
           <h2>6.2 横截面上的应力</h2>
-          <p>同样承受 20 kN，细杆比粗杆更容易拉坏。轴力只告诉我们整块截面一共传了多少力。要描述其中某一点，就在该点周围取一小块面积 \(\Delta A\)，用这块面积上传递的法向力 \(\Delta F_\mathrm N\) 除以 \(\Delta A\)。面积缩向该点时，比值的极限才是该点的正应力 \(\sigma\)；若取沿切面传力的分量，则得到切应力 \(\tau\)。</p>
+          <p>轴力是整块截面的法向合力；正应力是某一点的法向传力密度。取该点附近的小面积 \(\Delta A\)，令面积缩向该点，\(\Delta F_\mathrm N/\Delta A\) 的极限就是正应力 \(\sigma\)。若用沿切面的力分量，就得到切应力 \(\tau\)。</p>
           <h3>1　什么时候能用轴力除以面积？</h3>
-          <p>一般只能由平衡确定 \(F_\mathrm{N}=\int_A \sigma\,\mathrm dA\)。对于均匀、等截面直杆，轴向力通过截面形心，且截面远离加载点和几何突变处时，可以采用<strong>平面假设</strong>：横截面变形后仍为平面，而且仍垂直于杆轴。两截面之间的平行纤维因此具有相同的纵向应变；同一种材料在相同应变下有相同应力，于是平衡式中的应力才能从积分号里提出。</p>
+          <p>平衡给出 \(F_\mathrm{N}=\int_A \sigma\,\mathrm dA\)，但不知道应力是否均匀。均匀等截面直杆在形心受轴向载荷时，远离加载点和截面突变处，可用<strong>平面假设</strong>：横截面变形后仍是垂直于杆轴的平面。各条纵向纤维应变相同，材料也相同，故横截面上应力均匀。</p>
           <div data-block="formula">\[ \sigma=\frac{F_\mathrm{N}}{A},\qquad 1\ \mathrm{N/mm^2}=1\ \mathrm{MPa} \]</div>
-          <p>拉应力记正，压应力记负。改变杆端力的分布方式但保持合力和合力矩不变，差别通常集中在端部附近，这是圣维南原理的一个应用。孔边、缺口和台阶的局部应力可能明显高于按名义截面算出的应力，称为<strong>应力集中</strong>。教材用应力集中因数 \(\alpha=\sigma_{\max}/\sigma_0\) 区分峰值应力和名义应力（第 145 页）。</p>
+          <p>拉应力为正，压应力为负。杆端载荷的合力与合力矩不变时，分布方式的影响主要限于端部附近（圣维南原理）。孔边、缺口和台阶易发生<strong>应力集中</strong>；峰值与名义应力的比值为 \(\alpha=\sigma_{\max}/\sigma_0\)（教材第 145 页）。</p>
           <details data-block="example"><summary>例 6-2　轴力较大的截面，应力一定更大吗？</summary>
             <p>两段杆的轴力和面积分别为 \(30\ \mathrm{kN},600\ \mathrm{mm^2}\) 与 \(20\ \mathrm{kN},250\ \mathrm{mm^2}\)。忽略过渡处的应力集中。</p>
             <p>第一段应力 \(30000/600=50\ \mathrm{MPa}\)，第二段为 \(20000/250=80\ \mathrm{MPa}\)。后者轴力较小，却因面积更小而应力更大。一定要将<strong>同一截面</strong>的力与面积配对。</p>
@@ -90,7 +90,7 @@
         </section>
         <section id="ax-63" class="doc-section">
           <h2>6.3 拉压杆的强度计算</h2>
-          <p>先明确“不许发生什么”。对典型塑性材料，通常以屈服为限，防止工作中留下明显的永久变形；对典型脆性材料，常以破坏为限，而且拉、压强度要分别判断。这里用 \(\sigma_u\) 统记所选的极限应力，不把它直接当成日常工作上限。用安全因数 \(n\) 留出余量，得到许用应力。对拉压许用应力相同的材料，各危险截面应满足</p>
+          <p>塑性材料通常以屈服为限，脆性材料通常以破坏为限。将所选极限应力 \(\sigma_u\) 除以安全因数 \(n\)，得到许用应力。拉、压许用应力相同时，各截面满足</p>
           <div data-block="formula">\[ [\sigma]=\frac{\sigma_u}{n},\qquad \max_i\frac{\lvert F_{\mathrm N,i}\rvert}{A_i}\leq[\sigma]. \]</div>
           <p>已知载荷与尺寸，代入上式就是<strong>校核强度</strong>。已知载荷，反解所需最小面积就是<strong>设计截面</strong>。已知截面，先写出各段轴力与外载的关系，再取各段允许外载中的最小值，就是<strong>确定许可载荷</strong>。</p>
           <details data-block="example"><summary>例 6-3　拉杆承受 36 kN，许用应力为 120 MPa，直径该取多大？</summary>
@@ -101,9 +101,9 @@
         </section>
         <section id="ax-64" class="doc-section">
           <h2>6.4 斜截面上的应力</h2>
-          <p>同一根拉杆，沿横截面切开时只看到正应力；斜着切开，沿轴的同一合力就有了一部分沿着切面。设 \(\alpha\) 为<strong>斜截面的法线</strong>与杆轴的夹角，\(\alpha=0\) 对应横截面。教材图 6-12（第 149 页）先将轴力除以斜面面积，再分解应力。因为斜面在横截面上的投影是 \(A\)，斜面面积为 \(A/\cos\alpha\)；所以斜面上沿杆轴的应力为 \(\sigma\cos\alpha\)。再沿法线、切线各投影一次，得到下式。这里先写切应力大小，方向由图上的分力判断。</p>
+          <p>斜截面上，轴力沿截面法线和切线都有分量。设法线与杆轴的夹角为 \(\alpha\)（横截面对应 \(\alpha=0\)）。按教材图 6-12（第 149 页），先将轴力除以斜面面积 \(A/\cos\alpha\)，得到沿杆轴的应力 \(\sigma\cos\alpha\)，再向法线、切线投影。</p>
           <div data-block="formula">\[ \sigma_\alpha=\sigma\cos^2\alpha,\qquad \lvert\tau_\alpha\rvert=\frac{\lvert\sigma\rvert}{2}\lvert\sin 2\alpha\rvert \]</div>
-          <p>一个余弦来自力的投影，另一个来自面积换算。切应力方向可由沿切面分力判断。过同一点的两垂直面上，垂直于交线的切应力分量大小相等、同时指向或背离交线，否则微元上的力矩不能平衡。</p>
+          <p>切应力方向看切向分力。为满足微元的力矩平衡，互相垂直的两面上，垂直于交线的切应力分量大小相等，同指向或同背离交线。</p>
           <figure data-block="figure" style="max-width:660px;margin:20px auto;text-align:center"><img src="assets/chapter6/stress-circle.svg" alt="单轴拉伸的应力圆，零度与九十度对应直径两端，四十五度截面对应圆顶" style="width:100%;height:auto"><figcaption>单轴拉伸时的应力圆。图中取使上半圆切应力为正的方向，实际截面转 45°，圆上转 90°。</figcaption></figure>
           <details data-block="example"><summary>例 6-4　横截面拉应力为 80 MPa，哪一个面最容易发生剪切滑移？</summary>
             <p>若只比较切应力大小，则当 \(\alpha=45^\circ\) 时，\(\sin 2\alpha=1\)，切应力大小达到 40 MPa；该面还有 40 MPa 的正应力，并非纯剪切。</p>
@@ -112,7 +112,7 @@
         </section>
         <section id="ax-65" class="doc-section">
           <h2>6.5 拉（压）杆的变形与位移</h2>
-          <p>在长度为 \(l\) 的一段杆上标两个点。两点间距离的增量是这段杆的<strong>伸长量</strong>；其中一个点相对地面移动多少是<strong>位移</strong>。杆整体平移时，每个点都有位移，伸长量却为零。</p>
+          <p><strong>伸长量</strong>是两点间距的变化；<strong>位移</strong>是某一点相对原位置的移动。杆整体平移时，有位移但没有伸长。</p>
           <h3>1　从应力算到伸长</h3>
           <p>均匀变形时，纵向应变为 \(\varepsilon=\Delta l/l\)。在线弹性、单向受力下，胡克定律给出 \(\sigma=E\varepsilon\)，\(E\) 是弹性模量。代入轴向正应力公式即得</p>
           <div data-block="formula">\[ \Delta l=\frac{F_\mathrm{N}l}{EA},\qquad \varepsilon_{\perp}=-\nu\varepsilon . \]</div>
@@ -129,7 +129,7 @@
         </section>
         <section id="ax-66" class="doc-section">
           <h2>6.6 拉（压）杆内的应变能</h2>
-          <p>把拉杆当作弹簧。缓慢加载时，拉力从 0 线性增至 \(F\)，沿位移的平均力只有 \(F/2\)。忽略动能和耗散，力与位移曲线下的三角形面积就是杆内储存的弹性应变能。</p>
+          <p>在线弹性范围内缓慢加载，力随伸长从零线性增至 \(F\)。忽略动能和耗散，外力做功全部储为应变能，等于力–位移图下的三角形面积。</p>
           <div data-block="formula">\[ U=\frac12F\Delta l=\frac{F_\mathrm{N}^2l}{2EA},\qquad u_e=\frac{\sigma^2}{2E} \]</div>
           <p>这里第一式用于一端固定、另一端受轴向集中力的等截面杆。\(u_e\) 是单位体积的能量。若内力分段变化，逐段算能量再相加；拉伸或压缩都储能，不会因轴力异号抵消。</p>
           <details data-block="example"><summary>例 6-6　例 6-5 中总伸长只有 0.125 mm，能否直接乘 C 端力的一半？</summary>
@@ -158,7 +158,7 @@
           <h2>6.8 简单的拉、压超静定问题</h2>
           <p>一根杆两端固定，即使只在中间施加一个轴向力，也有两个未知轴向反力，而轴向平衡只有一个方程。这种仅靠平衡无法确定全部未知力的问题叫<strong>超静定问题</strong>。</p>
           <h3>从支座允许的位移补出方程</h3>
-          <p>平衡只管力怎样抵消，不管杆端能不能移动。教材把补充的几何约束称为<strong>变形协调条件</strong>。解题时先写平衡，再写各点允许的位移，最后用力与变形的关系把位移条件换成含未知力的方程。若两端固定且支座不沉降，各段总伸长必须为零，但每段不一定为零。若有均匀温升 \(\Delta T\)，还要计入自由热伸长。对均匀等截面杆，有</p>
+          <p><strong>变形协调条件</strong>来自支座或连接对位移的限制。先列平衡，再写位移约束，最后用力与变形的关系消去位移。无支座沉降的两端固定杆，各段有符号伸长之和为零，单段不一定为零。均匀等截面杆有温度变化时，还要计入自由热伸长：</p>
           <div data-block="formula">\[ \Delta l=\frac{F_\mathrm{N}l}{EA}+\alpha_l\Delta T\,l . \]</div>
           <p>若杆能够自由伸长，轴力为零；若两端完全不动，则 \(\sigma=-E\alpha_l\Delta T\)。同样，若装配时把偏短的杆强行拉到规定长度，即使没有外部工作载荷，也已有装配拉应力。</p>
           <details data-block="example"><summary>例 6-8　预留 2 mm 的缝，升温后会顶住墙吗？</summary>
@@ -169,7 +169,7 @@
         </section>
         <section id="ax-69" class="doc-section">
           <h2>6.9 拉（压）杆接头的计算</h2>
-          <p>用一枚销钉把中板夹在两块外板之间。中板往一边拉，两块外板往另一边拉。想象可能怎样破坏：销钉可能沿板间接缝被剪断，孔壁可能被压坏，板也可能从孔所在的薄弱截面被拉断。这三种情况用的面积不同。</p>
+          <p>双剪销接头要分别检查三处：销钉是否沿两板的接缝剪断、孔壁是否压坏、板是否在孔所在的净截面上被拉断。三项校核用的面积不同。</p>
           <figure data-block="figure" style="max-width:660px;margin:20px auto;text-align:center"><img src="assets/chapter6/pin-joint.svg" alt="双剪连接剖面，中央板向右受力，两外板各向左受一半力，销钉有两个剪切面" style="width:100%;height:auto"><figcaption>两条虚线分别表示一个剪切面；挤压校核则沿每块板的厚度分开计算。</figcaption></figure>
           <p>设销直径为 \(d\)，有 \(m\) 个均匀分担载荷的剪切面。销的平均切应力和单块板与销之间的名义挤压应力为</p>
           <div data-block="formula">\[ \tau=\frac{F}{m\pi d^2/4},\qquad \sigma_{bs}=\frac{F_{\mathrm{板}}}{dt}. \]</div>

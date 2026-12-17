@@ -57,18 +57,18 @@
           <div data-block="note"><p><strong>同一块木板，为什么立着放比平着放更难压弯？</strong>把木板的两端架起来，在中间放一件重物。翻转木板并没有改变支座反力和内力图，却改变了截面材料到中性轴的距离。本章从一根简支梁出发，把这一差别分别算成应力与挠度。</p></div>
         <section id="be-81" class="doc-section">
           <h2>8.1 剪力和弯矩·剪力图和弯矩图</h2>
-          <p>梁主要承受横向载荷或纵向平面内的力偶。若这些载荷和支座反力都位于同一个纵向对称面内，变形后的轴线也在这个平面内，称为<strong>平面弯曲</strong>。</p>
+          <p>当横向载荷、力偶及支座反力都在梁的同一纵向对称面内，梁轴线也在该平面内弯曲，称为<strong>平面弯曲</strong>。</p>
           <h3>第 1 步：从整根梁的平衡求支座反力</h3>
           <p>一根长 \(L\) 的简支梁左端为铰支座 A，右端为滚动支座 B。向下的集中力 \(F\) 距 A 为 \(a\)，距 B 为 \(b=L-a\)。对 A 取矩，右支座反力为 \(R_B=Fa/L\)；再用竖向平衡得到 \(R_A=Fb/L\)。力越靠近哪一端，哪一端承担得越多。</p>
           <h3>第 2 步：沿梁切开，确定内力符号</h3>
-          <p>在距 A 为 \(x\) 的位置切开，取左段。切口处不仅要有竖向内力来平衡外力，还要有内力偶来平衡外力矩。它们分别是<strong>剪力</strong> \(F_S\) 与<strong>弯矩</strong> \(M\)。本章规定使微段左上右下错动的剪力为正，使梁上侧受压、下侧受拉的弯矩为正。因此在<strong>左段的右切口</strong>上，正剪力向下，正弯矩逆时针。</p>
+          <p>距 A 为 \(x\) 处切开，取左段。切口的竖向内力是<strong>剪力</strong> \(F_S\)，内力偶矩是<strong>弯矩</strong> \(M\)。正剪力使微段左上右下错动，正弯矩使上缘受压、下缘受拉。据此在<strong>左段的右切口</strong>，正剪力向下，正弯矩逆时针。</p>
           <h3>第 3 步：集中力两侧分别列平衡式</h3>
-          <p>切口还在集中力左边时，左段只有 \(R_A\)；越过集中力后，左段还包括向下的 \(F\)。依次由竖向平衡、对切口取矩得</p>
+          <p>切在荷载左侧，左段只受 \(R_A\)；切在荷载右侧，还要计入向下的 \(F\)。分别列竖向平衡和对切口的力矩平衡：</p>
           <div data-block="formula">\[ F_S=\begin{cases}R_A,&amp;0&lt;x&lt;a,\\ R_A-F,&amp;a&lt;x&lt;L,\end{cases} \]</div>
           <div data-block="formula">\[ M=\begin{cases}R_Ax,&amp;0\leq x\leq a,\\ R_Ax-F(x-a),&amp;a\leq x\leq L.\end{cases} \]</div>
-          <p><strong>动手试一试。</strong>先把荷载放在距 A 端 2 m 的跨中，再向左移到 1 m。先预测哪端反力增大，再看三张图中同一条荷载位置线。剪力图在这条线上怎么变？弯矩图上最大值的位置是否也跟着移动？</p>
+          <p><strong>动手试一试。</strong>从跨中（距 A 端 2 m）把荷载移到距 A 端 1 m。先猜哪端反力增大，再沿图中的荷载位置线看：剪力怎样跳变？弯矩最大值在哪？</p>
           <iframe data-block="card" src="assets/interactive/beam-load-position/index.html" title="移动简支梁集中力，联动观察支座反力、剪力图和弯矩图" loading="lazy"></iframe>
-          <p><strong>从图中读出规律。</strong>移到 1 m 后，左端反力由 6 kN 增为 9 kN。剪力图的跳点跟着荷载移动，跳幅始终等于 12 kN；弯矩在该点连续，其数值先增后减。<strong>对照教材的画法。</strong>本站把互动中的正弯矩画在基线上方，教材图 8-10 把正弯矩画在基线下方。两者都将使梁上侧受压、下侧受拉的弯矩记为正，只是图的纵坐标方向不同。比较时读代数值和正负号，不要只看曲线画在上面还是下面。最大弯矩从跨中的 12 kN·m 降为 9 kN·m，因为较大的反力乘上了较短的力臂。</p>
+          <p><strong>从图中读出规律。</strong>荷载移到 1 m 后，左端反力从 6 kN 增至 9 kN。剪力跳点随荷载移动，跳幅仍为 12 kN；弯矩连续，最大值由 12 kN·m 降至 9 kN·m，因为左端力臂缩短。<br><strong>读图约定。</strong>本站的正弯矩画在基线上方，教材图 8-10 画在下方。两者都以上缘受压、下缘受拉为正，比较时看代数值。</p>
           <details data-block="example"><summary>例 8-1　4 m 的简支梁，12 kN 的力距左端 1 m</summary>
             <p>代入 \(a=1\ \mathrm m,\ b=3\ \mathrm m\)，得 \(R_A=9\ \mathrm{kN},\ R_B=3\ \mathrm{kN}\)。荷载左侧剪力为 +9 kN，右侧剪力为 −3 kN。</p>
             <p>荷载点弯矩从左边算是 \(9\times1=9\ \mathrm{kN\,m}\)，从右边算是 \(3\times3=9\ \mathrm{kN\,m}\)。剪力在此处跳跃，而弯矩连续。两端没有外加力偶，弯矩应回到零。</p>
@@ -76,9 +76,9 @@
         </section>
         <section id="be-82" class="doc-section">
           <h2>8.2 剪力图和弯矩图的进一步研究</h2>
-          <p>每遇到集中力、集中力偶或分布载荷起止点都要分段，但不必每段都从头列方程。在没有集中力和集中力偶的光滑区间，取长 \(\mathrm dx\) 的微段，竖向平衡与力矩平衡分别给出</p>
+          <p>在集中力、集中力偶及分布载荷的起止点分段。在不含集中力或力偶的区间内，对长度为 \(\mathrm dx\) 的微段列竖向平衡和力矩平衡：</p>
           <div data-block="formula">\[ \frac{\mathrm dF_S}{\mathrm dx}=q(x),\qquad \frac{\mathrm dM}{\mathrm dx}=F_S(x). \]</div>
-          <p>这里分布载荷集度 \(q(x)\) 取<strong>向上为正</strong>。因此载荷图的有符号面积等于剪力增量，剪力图的有符号面积等于弯矩增量。没有分布载荷时，剪力恒定，弯矩是一条直线；向下均布载荷作用下，剪力线性下降，弯矩的二阶导数为负；按本站的正值朝上画法，弯矩图是开口向下的抛物线。</p>
+          <p>分布载荷集度 \(q(x)\) <strong>向上为正</strong>。载荷图的有符号面积给出剪力增量，剪力图的有符号面积给出弯矩增量。无分布载荷时，剪力恒定、弯矩线性；向下均布载荷时，剪力线性下降，弯矩呈二次曲线，按本站画法开口向下。</p>
           <h3>在特殊位置逐一检查</h3>
           <p>从左往右，向下的集中力使剪力图向下跳，弯矩图出现折角。单独的集中力偶不改变剪力，但会使弯矩图跳跃；若外力偶逆时针为正，则 \(M(x^+)-M(x^-)=-M_e\)。仅分布载荷起止的位置，两图都连续。</p>
           <details data-block="example"><summary>例 8-2　全跨向下均布载荷，最大弯矩怎样从图上读出？</summary>
@@ -89,14 +89,14 @@
         </section>
         <section id="be-83" class="doc-section">
           <h2>8.3 弯曲正应力</h2>
-          <p>两端支承的梁在跨中向下弯时，上层纤维缩短，下层纤维伸长，中间有一层纵向长度不变，叫<strong>中性层</strong>。它与横截面的交线叫<strong>中性轴</strong>。纯弯曲段只有弯矩而没有剪力，横力弯曲段则常同时传递两者。</p>
+          <p>梁跨中向下弯时，上层纤维缩短、下层伸长。长度不变的一层叫<strong>中性层</strong>，它与横截面的交线叫<strong>中性轴</strong>。纯弯曲只有弯矩，横力弯曲通常兼有弯矩与剪力。</p>
           <h3>第 1 步：用弯曲后的弧长求正应变</h3>
           <figure data-block="figure" style="max-width:660px;margin:20px auto;text-align:center"><img src="assets/chapter8/bending-fibers.svg" alt="正弯矩下，弯曲段各层纤维跨过相同圆心角；距圆心由近到远依次为受压纤维、中性层与受拉纤维" style="width:100%;height:auto"><figcaption>沿两条灰色截面线看：三条弧对应同一个圆心角 \(\mathrm d\theta\)。蓝色中性层的半径为 \(\rho\)，红色纤维再向外量 \(y\)，所以它的弧长比中性层多 \(y\,\mathrm d\theta\)。</figcaption></figure>
-          <p>教材图 8-15（第 220 页）先看梁侧面的网格线：弯曲后，原来的横线仍是直线，且与变弯的纵线保持垂直。这启发了纯弯曲的<strong>平面假设</strong>：变形前的平横截面变形后仍保持平面，并垂直于变形后的轴线。以图中的正弯矩为例，从中性轴向下量 \(y\) 为正。把弧长增量除以中性层的弧长 \(\rho\,\mathrm d\theta\)，得 \(\varepsilon_x=y/\rho\)。</p>
+          <p>教材图 8-15（第 220 页）中，梁侧面的横线在弯曲后仍是直线，且垂直于弯后的纵线。据此采用<strong>平面假设</strong>：横截面弯后仍为平面，并垂直于变形后的轴线。图中 \(y\) 从中性轴向下为正；弧长增量 \(y\,\mathrm d\theta\) 除以原长 \(\rho\,\mathrm d\theta\)，得 \(\varepsilon_x=y/\rho\)。</p>
           <h3>第 2 步：用材料关系求正应力，并确定中性轴</h3>
           <p>对均匀线弹性材料，若拉压弹性模量相同，则 \(\sigma_x=E y/\rho\)。纯弯曲截面没有合轴力，即 \((E/\rho)\int_A y\,\mathrm dA=0\)。因此截面对中性轴的面积一阶矩为零，中性轴通过形心。</p>
           <h3>第 3 步：由截面力矩平衡求应力分布</h3>
-          <p>一个小面元上的正应力合力为 \(\sigma_x\,\mathrm dA\)，对中性轴的力臂为 \(y\)。总力矩为 \(M=\int_A y\sigma_x\,\mathrm dA\)。令 \(I_z=\int_A y^2\,\mathrm dA\)，整理得下式。图中的 \(1/\rho\) 对应正弯矩；用于正、负弯矩时，等式左侧理解为带符号的曲率。</p>
+          <p>小面元的正应力合力为 \(\sigma_x\,\mathrm dA\)，力臂为 \(y\)。截面的合力矩为 \(M=\int_A y\sigma_x\,\mathrm dA\)。记 \(I_z=\int_A y^2\,\mathrm dA\)，并用 \(1/\rho\) 表示带符号的曲率，可得</p>
           <div data-block="formula">\[ \frac1\rho=\frac{M}{EI_z},\qquad \sigma_x=\frac{My}{I_z},\qquad W_z=\frac{I_z}{\lvert y\rvert_{\max}} . \]</div>
           <p>这说明弯曲正应力沿高度线性变化，中性轴处为零。正弯矩作用下，下缘 \(y&gt;0\) 受拉，上缘 \(y&lt;0\) 受压。对细长梁，远离局部加载区时，横力弯曲也常用这一正应力公式。后文挠度用向上为正的 \(w\)，与此处向下为正的截面坐标 \(y\) 分开。</p>
           <h3>应用：截面方向为什么重要？</h3>
@@ -108,7 +108,7 @@
         </section>
         <section id="be-84" class="doc-section">
           <h2>8.4 惯性矩的平行移轴公式</h2>
-          <p>算 T 形截面时，可以把它拆成两个矩形。但每个矩形的公式 \(bh^3/12\) 是对它<strong>自己的形心轴</strong>而言，不能把不同轴的惯性矩直接相加。</p>
+          <p>T 形截面可拆成两个矩形。\(bh^3/12\) 是各矩形绕<strong>各自形心轴</strong>的惯性矩，移到同一条轴后才能相加。</p>
           <div data-block="formula">\[ I_z=I_{z_C}+Aa^2,\qquad y_C=\frac{\sum A_i y_i}{\sum A_i}. \]</div>
           <p>其中 \(a\) 是两条平行轴之间的垂直距离。把 \((y'+a)^2\) 积分展开，中间项 \(2a\int_A y'\,\mathrm dA\) 因为 \(y'\) 从形心量起而为零。这也说明同一方向的平行轴中，形心轴对应的惯性矩最小。惯性半径 \(i_z=\sqrt{I_z/A}\)，单位是长度。</p>
           <figure data-block="figure" style="max-width:660px;margin:20px auto;text-align:center"><img src="assets/chapter8/tee-centroid.svg" alt="T 形截面翼缘和腹板的形心分别距顶面 10 和 60 毫米，整体形心距顶面 35 毫米" style="width:100%;height:auto"><figcaption>先把两个形心位置换算到同一基准。两块面积相同，整体形心正好在二者中间。</figcaption></figure>
@@ -120,7 +120,7 @@
         </section>
         <section id="be-85" class="doc-section">
           <h2>8.5 弯曲切应力</h2>
-          <p>把一摞未粘合的薄木条压弯，各层会相互滑动。把它们粘成一个整体，胶层就必须阻止这种滑动。相邻截面的弯矩不同，因而同一层的纵向合力沿梁发生变化，靠层间切应力传递这个差值。由切应力互等定理，可得到横截面上的切应力。</p>
+          <p>未粘合的薄木条弯曲时会相互滑动，粘合后靠层间切应力约束滑动。同一层在相邻截面上的纵向合力因弯矩不同而改变，差值由层间剪力承担。再用切应力互等定理求横截面上的切应力。</p>
           <div data-block="formula">\[ \lvert\tau\rvert=\frac{\lvert F_S\rvert\,\lvert S_z^*\rvert}{I_z b},\qquad S_z^*=\int_{A^*} y\,\mathrm dA . \]</div>
           <p>\(I_z\) 要用<strong>整个截面</strong>计算；\(S_z^*\) 只取所求高度以上或以下的<strong>一块面积</strong>对中性轴的一阶矩；\(b\) 是这个高度上的局部宽度。窄矩形梁通常按宽度方向均匀分布近似。对工字梁，竖向剪力主要由腹板承担。</p>
           <figure data-block="figure" style="max-width:660px;margin:20px auto;text-align:center"><img src="assets/chapter8/stress-distributions.svg" alt="矩形截面弯曲正应力沿高度线性变化，切应力沿高度呈抛物线" style="width:100%;height:auto"><figcaption>同一矩形截面上，边缘正应力幅值最大，切应力却在中性轴处最大。图示为正弯矩与非零剪力。</figcaption></figure>
@@ -168,9 +168,9 @@
         </section>
         <section id="be-89" class="doc-section">
           <h2>8.9 超静定梁</h2>
-          <p>在悬臂梁自由端 B 下方增加一个滚动支座，B 能转动，但不能再向下移动。多出的竖向反力无法仅靠静力平衡求出。与第 6 章相同，缺的方程来自<strong>变形协调</strong>。</p>
+          <p>在悬臂梁自由端 B 加滚动支座后，B 端仍能转动，但不能再向下移动。静力平衡不足以求出新增反力，要补上<strong>变形协调条件</strong>。</p>
           <h3>去掉一个支座，把它的作用换成一个未知力</h3>
-          <p>先去掉 B 支座，保留固定端 A。在 B 端施加一个待求的向上反力 \(R_B\)。把真实载荷和 \(R_B\) 分别引起的端部挠度相加，要求它们恰好抵消。这一步恢复了原支座“不许竖向移动”的条件。</p>
+          <p>去掉 B 支座，加上待求的向上反力 \(R_B\)，保留固定端 A。若 B 支座不沉降，就令真实载荷和 \(R_B\) 引起的 B 端挠度之和为零。</p>
           <details data-block="example"><summary>例 8-9　左端固定、右端简支的梁承受全跨向下均布载荷</summary>
             <p>梁长 \(L\)，抗弯刚度 \(EI_z\) 恒定，向下均布载荷大小为 \(q_0\)。解除 B 支座后，任意截面弯矩为 \(-q_0(L-x)^2/2\)。按例 8-7 积分两次，利用固定端条件，得到 B 端挠度 \(-q_0L^4/(8EI_z)\)。</p>
             <p>向上反力 \(R_B\) 单独作用时，例 8-7 给出 \(+R_BL^3/(3EI_z)\)。所以 \(-q_0L^4/(8EI_z)+R_BL^3/(3EI_z)=0\)，解得 \(R_B=3q_0L/8\)。</p>

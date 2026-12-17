@@ -57,10 +57,10 @@
           <div data-block="note"><p><strong>为什么传动轴常做成空心？</strong>先判断轴的哪一段在传递扭矩，再看截面上的哪部分材料出力最多。最后要回答两个不同的问题：轴会不会坏？两端会不会转过太大的相对角度？</p></div>
         <section id="to-71" class="doc-section">
           <h2>7.1 扭矩和扭矩图</h2>
-          <p>在螺丝刀柄上施加一个力偶，刀头受到反向的阻力偶。两端力偶平衡，并不表示中间没有内力。沿横截面截开，保留的一段需要一个内力偶来维持平衡，它的矩就是<strong>扭矩</strong> \(T\)。</p>
-          <p>用右手四指顺着截面内力偶的转向弯曲。若拇指指向保留段切口的外法线，扭矩为正，反之为负。这里的“向外”随所取杆段变化，不能把“向右”一律当成正扭矩。截面两侧内力偶互为作用与反作用，外法线也相反，因此算出的扭矩符号应相同。</p>
+          <p>螺丝刀的手柄和刀头受到方向相反的力偶。沿横截面切开，保留段仍需一个内力偶来平衡外力偶。该内力偶的矩是<strong>扭矩</strong> \(T\)。</p>
+          <p>右手四指沿截面内力偶转向弯曲，拇指指向保留段切口的外法线时，扭矩为正，反之为负。换取另一侧时，内力偶和外法线都反向，故扭矩符号不变。</p>
           <h3>从功率和转速求外力偶矩</h3>
-          <p>每转一圈，恒定力偶矩的做功为 \(2\pi M_e\)。轴每分钟转 \(n\) 圈，则 \(P=M_e\omega\)，其中 \(\omega=2\pi n/60\)。按下列单位代入可求力偶矩大小，转向另作判断：</p>
+          <p>恒定力偶矩 \(M_e\) 每转一圈做功 \(2\pi M_e\)。轴速为 \(n\) 圈每分钟时，\(\omega=2\pi n/60\)，功率 \(P=M_e\omega\)。用下式求力偶矩的大小，正负由转向判断。</p>
           <div data-block="formula">\[ M_e\;(\mathrm{N\,m})\simeq9550\,\frac{P\;(\mathrm{kW})}{n\;(\mathrm{r/min})}. \]</div>
           <details data-block="example"><summary>例 7-1　输入轮夹在三个输出轮之间，怎样分段？</summary>
             <p>轴上从左到右依次为 A、B、C、D。沿轴向右为外力偶矩矢量的正向，四轮力偶矩依次为 −2、+3.5、−1、−0.5 kN·m。它们相加为零，符合匀速转动条件。</p>
@@ -71,10 +71,10 @@
         </section>
         <section id="to-72" class="doc-section">
           <h2>7.2 薄壁圆筒扭转时的应力和变形</h2>
-          <p>在一支薄壁圆筒上画一条纵线和一圈横线。扭转后纵线倾斜，原来的直角改变了。这个小角度的改变量用弧度表示，称为<strong>切应变</strong> \(\gamma\)。设筒长 \(l\)，平均半径 \(r_0\)，壁厚 \(\delta\ll r_0\)，两端的相对转角为 \(\varphi\)。</p>
+          <p>圆筒表面的纵线与圆周线原本垂直，扭转后夹角改变。这个小角度的改变量称为<strong>切应变</strong> \(\gamma\)，用弧度表示。设筒长 \(l\)、平均半径 \(r_0\)、壁厚 \(\delta\ll r_0\)，两端相对转角为 \(\varphi\)。</p>
           <p>把筒壁沿纵线剪开展平，端部的相对切向移动约为 \(r_0\varphi\)。小变形时，切应变等于这段移动量除以筒长。在线弹性范围内，切应力与切应变成正比：</p>
           <div data-block="formula">\[ \gamma\simeq\frac{r_0\varphi}{l},\qquad \tau=G\gamma,\qquad G=\frac{E}{2(1+\nu)}. \]</div>
-          <p>最后一个关系用于各向同性线弹性材料。薄壁圆筒各处距圆心几乎相同，可以近似认为切应力大小沿圆周相同，且近似不随壁厚坐标变化，方向沿圆周切线。这一步用到了薄壁近似；一般空心圆轴的内、外表面切应力不相等。每一小块面积上的切力都以约 \(r_0\) 的力臂产生扭矩，所以</p>
+          <p>\(G=E/[2(1+\nu)]\) 适用于各向同性线弹性材料。薄壁近似下，切应力沿圆周切向，在同一圆周上等大，沿厚度也近似不变；厚壁圆筒的内外表面切应力不同。对薄壁筒，各处切向力的力臂约为 \(r_0\)，故</p>
           <div data-block="formula">\[ T\simeq\tau(2\pi r_0\delta)r_0,\qquad \tau\simeq\frac{T}{2\pi r_0^2\delta}. \]</div>
           <details data-block="example"><summary>例 7-2　薄壁管的壁厚加倍，切应力怎样变？</summary>
             <p>设 \(r_0=50\ \mathrm{mm}\)，\(\delta=2\ \mathrm{mm}\)，\(T=1\ \mathrm{kN\,m}=10^6\ \mathrm{N\,mm}\)。切应力约为 \(10^6/(2\pi\times50^2\times2)=31.8\ \mathrm{MPa}\)。</p>
@@ -84,12 +84,12 @@
         <section id="to-73" class="doc-section">
           <h2>7.3 圆杆扭转时的应力和变形</h2>
           <h3>第 1 步：由相邻截面的相对转动求剪应变</h3>
-          <p>教材先看圆轴表面预先画好的横向圆周线：受扭后各圈仍保持圆形，只是转过的角度不同。据此采用圆杆扭转的<strong>平面假设</strong>：等直圆轴的横截面仍为平面，可看作绕轴线转动的刚性圆盘。不要把这一假设套到会发生翘曲的矩形截面上。相距 \(\mathrm dx\) 的两个截面相对转过 \(\mathrm d\varphi\)。半径为 \(\rho\) 的纤维，两个端点沿圆周方向错开 \(\rho\,\mathrm d\varphi\)。这个错开量除以原来的间距，就得到小变形下的剪应变。</p>
+          <p>圆轴受扭后，表面的圆周线仍是圆，只是转角不同。这支持<strong>平面假设</strong>：等直圆轴的横截面像刚性圆盘一样绕轴旋转；会翘曲的矩形截面不适用。<br>两截面相距 \(\mathrm dx\)、相对转过 \(\mathrm d\varphi\)，半径 \(\rho\) 处沿圆周错开 \(\rho\,\mathrm d\varphi\)。小变形时，错开量除以间距就是剪应变。</p>
           <div data-block="formula">\[ \gamma_\rho=\frac{\rho\,\mathrm d\varphi}{\mathrm dx}. \]</div>
           <h3>第 2 步：用剪切胡克定律把应变换成应力</h3>
           <p>对均匀线弹性材料，\(\tau_\rho=G\gamma_\rho\)。在同一个截面，单位长度扭转角和 \(G\) 对所有材料点都一样，只有到轴线的距离 \(\rho\) 不同，因此切应力沿半径线性变化。</p>
           <h3>第 3 步：由截面力矩平衡确定应力的大小</h3>
-          <p>取一个面积为 \(\mathrm dA\) 的小面元。切应力给出的切向力是 \(\tau_\rho\,\mathrm dA\)，力臂是 \(\rho\)。所有小面元贡献的力矩相加，必须等于这一截面传递的扭矩。注意：几何关系给出的是应力如何随半径变化，只有与这条力矩平衡式合用，才能从已知扭矩算出实际应力。</p>
+          <p>小面元 \(\mathrm dA\) 上的切向力为 \(\tau_\rho\,\mathrm dA\)，力臂为 \(\rho\)。对截面积分，所得力矩等于扭矩 \(T\)，据此才能从已知扭矩确定应力的大小。</p>
           <div data-block="formula">\[ T=\int_A \rho\tau_\rho\,\mathrm dA=G\frac{\mathrm d\varphi}{\mathrm dx}\int_A\rho^2\,\mathrm dA. \]</div>
           <p>设极惯性矩 \(I_p=\int_A\rho^2\,\mathrm dA\)，抗扭截面系数 \(W_p=I_p/R\)，其中 \(R\) 为外半径。均质、线弹性圆轴满足</p>
           <div data-block="formula">\[ \tau_\rho=\frac{T\rho}{I_p},\qquad \tau_{\max}=\frac{\lvert T\rvert}{W_p},\qquad \frac{\mathrm d\varphi}{\mathrm dx}=\frac{T}{GI_p}. \]</div>
@@ -110,7 +110,7 @@
         </section>
         <section id="to-74" class="doc-section">
           <h2>7.4 受扭圆杆的强度条件及刚度条件</h2>
-          <p>联轴器两端若相对转过太大的角度，传动精度就可能不合格，哪怕轴内材料仍然安全。<strong>强度</strong>看最大切应力，<strong>刚度</strong>看单位长度上的相对扭转角。阶梯轴必须逐段检查。</p>
+          <p><strong>强度</strong>校核最大切应力，<strong>刚度</strong>校核单位长度扭转角。即使轴不断裂，转角过大也会影响传动精度。阶梯轴要逐段校核。</p>
           <div data-block="formula">\[ \frac{\lvert T\rvert}{W_p}\leq[\tau],\qquad \frac{\lvert T\rvert}{GI_p}\leq[\theta]. \]</div>
           <p>用 N、mm 和 MPa 时，第二式左边得到 rad/mm。若许用值用 °/m，需先乘 \(1000\times180/\pi\) 再比较。直径增大时，实心圆轴的最大切应力按 \(1/D^3\) 减小，单位长度扭转角按 \(1/D^4\) 减小。</p>
           <details data-block="example"><summary>例 7-4　按强度设计实心轴与空心轴</summary>
@@ -124,7 +124,7 @@
         </section>
         <section id="to-75" class="doc-section">
           <h2>7.5 等圆截面直杆在扭转时的应变能</h2>
-          <p>扭矩与相对转角是一对广义力和广义位移。在线弹性范围内，从零缓慢扭到 \(T\)，外力偶做的功是扭矩与转角关系图下的三角形面积。对于扭矩恒定的一段圆轴，有</p>
+          <p>扭矩对应的广义位移是相对转角。在线弹性范围内缓慢加扭，外力偶做功等于扭矩–转角图下的三角形面积。对扭矩恒定的一段圆轴，</p>
           <div data-block="formula">\[ U=\frac12 T\varphi=\frac{T^2l}{2GI_p}. \]</div>
           <p>当扭矩随位置变化时，微段内的应变能为 \(T^2(x)\,\mathrm dx/(2GI_p)\)。由于扭矩要平方，方向相反的扭矩会使转角抵消，却不会使能量抵消。</p>
           <details data-block="example"><summary>例 7-5　两端没有相对转动，轴中还会储能吗？</summary>
@@ -135,7 +135,7 @@
         </section>
         <section id="to-76" class="doc-section">
           <h2>7.6 矩形截面杆的扭转</h2>
-          <p>把同样的网格画在矩形橡皮条上再扭转。横截面的点不再都留在同一平面内，这种现象叫<strong>翘曲</strong>。端面允许自由翘曲的等截面杆受端部扭转力偶时，可按自由扭转处理；若翘曲受约束，截面上还可能产生轴向正应力。</p>
+          <p>矩形杆受扭后，横截面不再保持平面，称为<strong>翘曲</strong>。等截面杆受端部力偶且端部允许翘曲时，可按自由扭转处理；限制翘曲则可能产生轴向正应力。</p>
           <figure data-block="figure" style="max-width:660px;margin:20px auto;text-align:center"><img src="assets/chapter7/rectangle.svg" alt="矩形截面边界切应力沿边线，长边中点最大，角点为零" style="width:100%;height:auto"><figcaption>自由扭转时，边界切应力沿边线。角点要同时满足两边的条件，所以切应力为零。</figcaption></figure>
           <p>设矩形长边为 \(h\)，短边为 \(b\)。最大切应力出现在长边中点，而非距中心最远的角点。采用与边长比有关的抗扭截面系数 \(W_T\) 和扭转常数 \(I_T\)，不能把圆轴的极惯性矩直接换进来。</p>
           <div data-block="formula">\[ \tau_{\max}=\frac{\lvert T\rvert}{W_T},\qquad \theta=\frac{T}{GI_T},\qquad W_T=\alpha hb^2,\quad I_T=\beta hb^3. \]</div>

@@ -53,13 +53,13 @@
         <section id="sp-chapter-intro" class="doc-section doc-hero">
           <p class="chapter-label">第 5 章 · 空间力系和重心</p>
         </section>
-        <div data-block="note"><p>吊起一块钢板，要先知道绳索在空间中朝哪个方向，再看它会让钢板绕哪根轴转动。最后把问题反过来：如果只用一个吊点，应该把它放在哪里，钢板才不会向一侧倾斜？</p></div>
+        <div data-block="note"><p>吊装钢板时，绳索方向决定各力的分量；吊点不在重心正上方，重力就会使板倾转。</p></div>
 
         <section id="sp-51" class="doc-section">
           <h2>5.1 空间汇交力系的合成与平衡</h2>
-          <p><small>教材导读：第 4 版 §5-1，从印刷第 106 页开始。</small></p>
+          <p><small>教材第 4 版 §5-1（印刷第 106 页起）</small></p>
           <h3>1　用两点坐标确定绳索方向</h3>
-          <p>绳索从 A 拉向 B。若只写出两个端点的坐标差，就得到了方向，却还没有得到力。把坐标差除以绳长，得到长度为 1 的方向向量；再乘拉力大小 \(T\)，才是绳对 A 的力。</p>
+          <p>绳索从 A 拉向 B。若只写出两个端点的坐标差，就得到了方向，却还没有得到力。坐标差除以绳长就是单位方向向量，再乘拉力大小 \(T\)，才是绳对 A 的力。</p>
           <div data-block="formula">\[\boldsymbol e_{AB}=\frac{\boldsymbol r_B-\boldsymbol r_A}{|\boldsymbol r_B-\boldsymbol r_A|},\qquad \boldsymbol F_A=T\boldsymbol e_{AB}\]</div>
           <p>单位向量的三个分量正是方向余弦，其平方和等于 1。空间汇交力系的合力等于各力的矢量和。对汇交点取矩时各力矩均为零，平衡只需满足三个投影条件：</p>
           <div data-block="formula">\[\sum F_x=0,\qquad\sum F_y=0,\qquad\sum F_z=0\]</div>
@@ -77,12 +77,12 @@
 
         <section id="sp-52" class="doc-section">
           <h2>5.2 力对点之矩与力对轴之矩</h2>
-          <p><small>教材导读：第 4 版 §5-2，从印刷第 111 页开始。</small></p>
+          <p><small>教材第 4 版 §5-2（印刷第 111 页起）</small></p>
           <h3>1　对点求矢量，对轴求投影</h3>
           <p>推门时，绕铰链轴的转动才是开门所需要的效果。即便力对铰链上的某一点有矩，若该矩在铰链轴上的投影为零，它也不能使门绕轴打开。</p>
           <p>从矩心 O 指向力作用点 A 的位置向量为 \(\boldsymbol r\)。按右手定则，从 \(\boldsymbol r\) 的方向向 \(\boldsymbol F\) 的方向弯曲四指，拇指所指为力矩方向。若指定轴通过 O，且正向单位向量为 \(\boldsymbol e\)，则</p>
           <div data-block="formula">\[\boldsymbol M_O=\boldsymbol r\times\boldsymbol F,\qquad M_{\mathrm{轴}}=\boldsymbol e\cdot\boldsymbol M_O\]</div>
-          <p>对 \(z\) 轴有 \(M_z=xF_y-yF_x\)。这正把第 2 章的平面力矩推广到了空间。教材第 111 页先求对点之矩；若只关心开门，还要把这个矢量投影到 \(z\) 轴上。这里取从上方俯视的逆时针为正，和 \(+z\) 的右手定则一致。力与轴平行，或作用线与轴相交时，对该轴的矩为零。</p>
+          <p>对 \(z\) 轴有 \(M_z=xF_y-yF_x\)。按教材第 111 页的思路，先求对点之矩；绕门轴的转动只取该矢量在 \(z\) 轴上的分量。俯视逆时针为正，与 \(+z\) 的右手定则一致。力与轴平行，或作用线与轴相交时，对该轴的矩为零。</p>
           <figure data-block="figure" style="max-width:640px;margin:20px auto;text-align:center"><img src="assets/chapter5/door.svg" alt="图 5-1　从门轴上方俯视：只有垂直于门板的水平分力能使门绕竖轴转动。" style="width:100%;height:auto"><figcaption>图 5-1　从门轴上方俯视：只有垂直于门板的水平分力能使门绕竖轴转动。</figcaption></figure>
           <p><strong>例 5-3　门把手受到斜推力</strong>　令门轴为 \(z\) 轴，取同把手等高的轴上点为 O。把手位置 \(\boldsymbol r=(0.8,0,0)\,\mathrm m\)，施力 \(\boldsymbol F=(10,30,-20)\,\mathrm N\)。</p>
           <details data-block="example"><summary>解答：例 5-3　门把手受到斜推力</summary>
@@ -93,7 +93,7 @@
 
         <section id="sp-53" class="doc-section">
           <h2>5.3 空间力偶系的合成与平衡</h2>
-          <p><small>教材导读：第 4 版 §5-3，从印刷第 114 页开始。</small></p>
+          <p><small>教材第 4 版 §5-3（印刷第 114 页起）</small></p>
           <h3>1　不同平面的力偶如何相加</h3>
           <p>力偶的两个力等大反向，所以合力为零。设 \(\boldsymbol F\) 作用于 A，\(-\boldsymbol F\) 作用于 B。对 B 取矩即可求出整个力偶的矩。换矩心不影响它的大小与方向，因此力偶矩是自由矢量。</p>
           <div data-block="formula">\[\boldsymbol M=\overrightarrow{BA}\times\boldsymbol F,\qquad \boldsymbol M_{\mathrm R}=\sum_i\boldsymbol M_i\]</div>
@@ -107,7 +107,7 @@
 
         <section id="sp-54" class="doc-section">
           <h2>5.4 空间任意力系的简化·主矢与主矩</h2>
-          <p><small>教材导读：第 4 版 §5-4，从印刷第 118 页开始。</small></p>
+          <p><small>教材第 4 版 §5-4（印刷第 118 页起）</small></p>
           <h3>1　空间中的力和力偶能否合成一个力</h3>
           <p>选 O 为简化中心，先对各力求和，再把各力对 O 的矩与所有外加力偶矩相加。前者为主矢 \(\boldsymbol R\)，后者为主矩 \(\boldsymbol M_O\)。</p>
           <div data-block="formula">\[\boldsymbol R=\sum_i\boldsymbol F_i,\qquad\boldsymbol M_O=\sum_i \boldsymbol r_i\times\boldsymbol F_i+\sum_j\boldsymbol M_j\]</div>
@@ -121,7 +121,7 @@
 
         <section id="sp-55" class="doc-section">
           <h2>5.5 空间任意力系的平衡</h2>
-          <p><small>教材导读：第 4 版 §5-5，从印刷第 123 页开始。</small></p>
+          <p><small>教材第 4 版 §5-5（印刷第 123 页起）</small></p>
           <h3>1　六个方程怎样用</h3>
           <p>一般空间刚体有三个移动自由度和三个转动自由度。平衡时，主矢与主矩必须同时为零。对三个相互垂直的坐标轴写成分量：</p>
           <div data-block="formula">\[\begin{aligned}\sum F_x&=0,&\sum F_y&=0,&\sum F_z&=0,\\\sum M_x&=0,&\sum M_y&=0,&\sum M_z&=0.\end{aligned}\]</div>
@@ -136,7 +136,7 @@
 
         <section id="sp-56" class="doc-section">
           <h2>5.6 重心和形心的坐标公式</h2>
-          <p><small>教材导读：第 4 版 §5-6，从印刷第 127 页开始。</small></p>
+          <p><small>教材第 4 版 §5-6（印刷第 127 页起）</small></p>
           <h3>1　找一个点，让它代表所有小块的重量</h3>
           <p>在均匀重力场中，把物体分成许多小块。每一块重 \(P_i\)，坐标为 \((x_i,y_i,z_i)\)。让总重对各轴的力矩等于各小块重力矩之和，便能求出重心坐标。竖直重力对竖轴的矩恒为零，要找高度还得改变物体姿态或使用质量分布信息。</p>
           <div data-block="formula">\[x_C=\frac{\sum_i P_i x_i}{\sum_iP_i},\quad y_C=\frac{\sum_i P_i y_i}{\sum_iP_i},\quad z_C=\frac{\sum_i P_i z_i}{\sum_iP_i}\]</div>
@@ -150,7 +150,7 @@
 
         <section id="sp-57" class="doc-section">
           <h2>5.7 确定重心和形心位置的具体方法</h2>
-          <p><small>教材导读：第 4 版 §5-7，从印刷第 130 页开始。</small></p>
+          <p><small>教材第 4 版 §5-7（印刷第 130 页起）</small></p>
           <h3>只去掉一点材料，为什么会改变形心？</h3>
           <h4>第 1 步：先找整板的形心</h4>
           <p>完整矩形的面积为 \(9600\,\mathrm{mm^2}\)，形心距左边 60 mm。</p>
@@ -168,7 +168,7 @@
           </details>
           <p>将圆孔从右侧移向左侧，再加大孔径。观察形心何时与原中心重合，何时落在孔内。形心是面积的加权平均位置，不要求那里一定有材料。</p>
           <iframe data-block="card" data-interactive-card="offset-centroid" src="assets/interactive/offset-centroid/index.html" title="调整圆孔位置和大小，观察形心移动" loading="lazy"></iframe>
-          <p><strong>从结果读出规律。</strong>保持圆孔大小不变，把孔心从 90 mm 移到 60 mm，形心回到原中心。再把孔移到左侧，形心就偏到右侧。</p>
+          <p>孔心移到 60 mm 时，形心回到板中心；孔移到左侧，形心偏右。</p>
           <h3>2　同一个半圆，弧线和面为何不同</h3>
           <p><strong>例 5-9　半圆面与半圆弧</strong>　半径为 \(R\) 的上半圆，圆心在原点。均质薄片与只沿圆弧布置的均质细丝，哪个重心更高？</p>
           <details data-block="example"><summary>解答：例 5-9　半圆面与半圆弧</summary>
@@ -178,7 +178,7 @@
           <h3>3　形状不规则时怎样实测</h3>
           <p>将薄板从一点自由悬挂，静止后其重心必在悬点的铅垂线上，否则重力会产生转矩。换一个悬点再画一条铅垂线，两线交点就是重心。对难以悬挂的重型设备，则可测支点反力，利用力矩平衡反推重心投影。</p>
           <h3>本章自检</h3>
-          <p>想再练一遍，可从教材印刷第 133 页的本章习题选题，先独立画图，再核对平衡或计算条件。</p>
+          <p>课后练习：教材印刷第 133 页起。</p>
           <div data-block="note"><p>求力时用方向向量，求力矩时用叉积，求绕指定轴的转动效果时再作投影。计算重心或形心之前，先判断问题中应该用重量、面积还是长度作权重。</p></div>
           <div class="chapter-next"><a href="chapter4-friction.html">回顾第 4 章</a><a href="chapter6-axial.html#ax-chapter-intro">进入第 6 章：拉伸和压缩</a><a href="#sp-chapter-intro">返回本章开头</a></div>
         </section>
