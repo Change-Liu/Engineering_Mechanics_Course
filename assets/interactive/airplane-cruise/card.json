@@ -1,7 +1,7 @@
 {
   "name": "airplane-cruise",
   "title": "飞机匀速飞行时，有哪些力？",
-  "version": 1,
+  "version": 2,
   "entry": "index.html",
   "needsMathJax": false,
   "files": [

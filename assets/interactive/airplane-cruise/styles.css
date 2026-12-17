@@ -17,3 +17,11 @@ dl div{background:#f3f8f8;padding:6px 10px;border-radius:5px}
 dt{font-size:14px;color:#466371}dd{margin:0;color:#18374b;font-variant-numeric:tabular-nums;font-weight:600}
 p{font-size:15px;margin:10px 0 0;padding:8px 12px;border-left:3px solid #2d7b70;background:#f3f9f7}
 @media(max-width:560px){.grid{grid-template-columns:1fr;gap:2px}main{padding:10px}label{margin:6px 0}svg{font-size:20px}}
+
+/* Decorative airflow restarts briefly on interaction; the aircraft stays fixed. */
+.streaks{opacity:.52;animation:relative-flow 1.35s ease-out both}
+.net-vector,.result-caption{animation:result-in .27s ease-out both}
+.result-caption{font-size:15px}
+@keyframes relative-flow{0%{transform:translateX(14px);opacity:.19}40%{opacity:.65}100%{transform:translateX(-12px);opacity:.52}}
+@keyframes result-in{from{opacity:.27}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.streaks,.net-vector,.result-caption{animation:none}}
