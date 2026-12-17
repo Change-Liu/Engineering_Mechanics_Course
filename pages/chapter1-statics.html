@@ -142,7 +142,10 @@
             <li>三角形法则在多个力依次合成时更方便（第 2 章的力多边形）；</li>
             <li>它也是<strong>力的分解</strong>的依据。同一个力沿不同方向分解，得到的分力不同。</li>
           </ul>
-          <iframe data-block="card" src="assets/interactive/force-parallelogram/index.html?v=20261121" title="力的合成与分解互动卡片" loading="lazy"></iframe>
+          <h4>改变两力夹角，合力会变长还是变短？</h4>
+          <p>保持两个力的大小不变，只转动其中一个力。先猜两力同向时合力有多大，再看它们方向相反时合力是否一定为零。</p>
+          <iframe data-block="card" data-interactive-card="force-parallelogram" src="assets/interactive/force-parallelogram/index.html?v=20261217-math" title="力的合成与分解互动卡片" loading="lazy"></iframe>
+          <p>读图时看对角线的长度和方向。同向时长为两力之和，反向时长为两力大小之差；只有等大反向时合力才为零。</p>
           <p><strong>推论（三力平衡汇交定理）</strong>将在第 2 章讨论。</p>
           <h3>4 作用与反作用定律</h3>
           <div data-block="note"><p>两物体间的相互作用力总是同时存在，<strong>大小相等、方向相反、沿同一直线</strong>，分别作用在这两个物体上。</p></div>
@@ -196,7 +199,10 @@
               <tr><th scope="row">固定端</th><td>\(F_x,F_y\) 和约束力偶 \(M\)</td><td>3</td></tr>
             </tbody>
           </table></div>
-          <iframe data-block="card" src="assets/interactive/constraint-types/index.html?v=20261121" title="常见约束与约束力互动卡片" loading="lazy"></iframe>
+          <h4>同一根梁，换一种支座会多出几个未知量？</h4>
+          <p>在图中依次切换活动铰、固定铰和固定端。每次先问哪种移动或转动被限制，再对照图中的反力箭头。</p>
+          <iframe data-block="card" data-interactive-card="constraint-types" src="assets/interactive/constraint-types/index.html?v=20261217-math" title="常见约束与约束力互动卡片" loading="lazy"></iframe>
+          <p>固定铰和固定端都限制平面内的两个平移。差别在于固定铰允许转动，固定端不允许，所以固定端的受力图还要画一个反力偶。</p>
           <details data-block="example"><summary>思考题 1-1：机器人的哪些关节是铰链接？手的关节可简化为什么铰链？</summary>
             <figure data-block="figure" style="max-width:600px;margin:12px auto;text-align:center"><img src="assets/photos/atrias-biped.jpg" alt="双足步行机器人" style="max-width:38%;height:auto;display:inline-block;vertical-align:middle;margin:0 6px"><img src="assets/photos/hand-xray-1896.jpg" alt="手部 X 光片" style="max-width:36%;height:auto;display:inline-block;vertical-align:middle;margin:0 6px"><figcaption>左：双足机器人 ATRIAS；右：手部 X 光片<br><small style="color:#7a8a8f">图片：Wikimedia Commons，ATRIAS Biped（CC BY-SA 3.0）；Röntgen 1896 年手部 X 光片（公有领域）</small></figcaption></figure>
             <p>提示：只能绕一个轴转动的关节（如指间关节、膝关节）可简化为圆柱铰链；能绕多个轴转动的关节（如肩关节、髋关节）可简化为球铰链。</p>
@@ -210,12 +216,12 @@
         <section id="st-fbd" class="doc-section">
           <h2>1.5 物体的受力分析和受力图</h2>
           <p>受力分析是静力学计算（求约束力）中最重要的一步，也是动力学计算的重要环节。方法是：明确研究对象，把它从周围约束中<strong>隔离</strong>出来（取隔离体），用相应的约束力代替约束对它的作用，再画出全部受力，得到<strong>受力图</strong>。</p>
-          <figure data-block="figure" style="max-width:720px;margin:20px auto;text-align:center"><img src="assets/chapter1/fbd-steps.svg?v=20261121b" alt="由折杆 ABC 与圆柱 O 组成的结构，取圆柱为隔离体并画受力图" style="width:100%;height:auto"><figcaption>结构 → 隔离体 → 受力图</figcaption></figure>
+          <figure data-block="figure" style="max-width:720px;margin:20px auto;text-align:center"><img src="assets/chapter1/fbd-steps.svg?v=20261121b" alt="由折杆 ABC 与圆柱 O 组成的结构，取圆柱为隔离体并画受力图" style="width:100%;height:auto"><figcaption>从左到右：先在结构中找出圆柱，再单独画圆柱，最后把与杆、地面的接触换成相应的约束力。</figcaption></figure>
           <h3>1 画受力图的步骤</h3>
           <ol>
-            <li>明确研究对象，把它从周围约束中分离出来，单独画出简图；</li>
-            <li>画出全部<strong>主动力</strong>，并明确每个力是哪个物体施加的；</li>
-            <li>在所有解除约束的地方，按<strong>约束类型</strong>画出相应的约束力。</li>
+            <li><strong>第 1 步：取隔离体。</strong>先说明研究的是哪一个物体，画出它的轮廓；周围物体暂时不画。</li>
+            <li><strong>第 2 步：画主动力。</strong>逐一标出载荷和不能忽略的重力；每个箭头都能说清是谁施加的。</li>
+            <li><strong>第 3 步：用反力代替约束。</strong>把每个被移走的支座、接触面或连接件，换成它对研究对象施加的作用。</li>
           </ol>
           <div data-block="note"><p><strong>画完先问两遍：</strong>每个箭头是谁施加给研究对象的？研究对象和外界还有没有接触、铰接或绳索连接被漏掉？例如分析桌上的书，只画地球给书的重力和桌面给书的支持力；书压桌子的力画在桌子的受力图上。</p></div>
           <h3>2 注意事项</h3>

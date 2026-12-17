@@ -82,15 +82,21 @@
         </section>
         <section id="to-73" class="doc-section">
           <h2>7.3 圆杆扭转时的应力和变形</h2>
-          <h3>1　同一个截面转过相同角度，为什么外圈应力更大？</h3>
-          <p>等直圆轴受扭时，横截面可以看作刚性圆盘，绕轴线转动。相距 \(\mathrm dx\) 的两个截面相对转过 \(\mathrm d\varphi\) 时，半径 \(\rho\) 处的相对切向位移为 \(\rho\,\mathrm d\varphi\)。越靠外，这段弧长越大。由此依次得到几何关系、材料关系和力矩平衡：</p>
-          <div data-block="formula">\[ \gamma_\rho=\rho\frac{\mathrm d\varphi}{\mathrm dx},\qquad \tau_\rho=G\gamma_\rho,\qquad T=\int_A \rho\tau_\rho\,\mathrm dA . \]</div>
+          <h3>第 1 步：由相邻截面的相对转动求剪应变</h3>
+          <p>将等直圆轴的横截面看作绕轴线转动的刚性圆盘。相距 \(\mathrm dx\) 的两个截面相对转过 \(\mathrm d\varphi\)。半径为 \(\rho\) 的纤维，两个端点沿圆周方向错开 \(\rho\,\mathrm d\varphi\)。这个错开量除以原来的间距，就得到小变形下的剪应变。</p>
+          <div data-block="formula">\[ \gamma_\rho=\frac{\rho\,\mathrm d\varphi}{\mathrm dx}. \]</div>
+          <h3>第 2 步：用剪切胡克定律把应变换成应力</h3>
+          <p>对均匀线弹性材料，\(\tau_\rho=G\gamma_\rho\)。在同一个截面，单位长度扭转角和 \(G\) 对所有材料点都一样，只有到轴线的距离 \(\rho\) 不同，因此切应力沿半径线性变化。</p>
+          <h3>第 3 步：由截面力矩平衡确定应力的大小</h3>
+          <p>取一个面积为 \(\mathrm dA\) 的小面元。切应力给出的切向力是 \(\tau_\rho\,\mathrm dA\)，力臂是 \(\rho\)。所有小面元贡献的力矩相加，必须等于这一截面传递的扭矩。</p>
+          <div data-block="formula">\[ T=\int_A \rho\tau_\rho\,\mathrm dA=G\frac{\mathrm d\varphi}{\mathrm dx}\int_A\rho^2\,\mathrm dA. \]</div>
           <p>设极惯性矩 \(I_p=\int_A\rho^2\,\mathrm dA\)，抗扭截面系数 \(W_p=I_p/R\)，其中 \(R\) 为外半径。均质、线弹性圆轴满足</p>
           <div data-block="formula">\[ \tau_\rho=\frac{T\rho}{I_p},\qquad \tau_{\max}=\frac{\lvert T\rvert}{W_p},\qquad \frac{\mathrm d\varphi}{\mathrm dx}=\frac{T}{GI_p}. \]</div>
-          <h3>2　实心与空心的差别</h3>
+          <h3>实心与空心：外圈为什么保留得更多？</h3>
           <p>对外径 \(D\)、内径 \(d\) 的圆轴，\(I_p=\pi(D^4-d^4)/32\)，\(W_p=2I_p/D\)。令 \(d=0\) 就得到实心轴。扭矩、材料和截面不变的一段轴，其相对扭转角为 \(\varphi=Tl/(GI_p)\)，单位是弧度。多段轴要把各段转角<strong>带符号相加</strong>。</p>
-          <p>下图固定外径和扭矩。把内外径比从 0 调到 0.5，比较截面积损失和极惯性矩损失。空心部分没有材料，那里的应力也就无从谈起。</p>
+          <p><strong>动手试一试。</strong>固定外径 \(D\) 和扭矩 \(T\)，把内外径比 \(d/D\) 从 0 拖到 0.5。先猜截面积和极惯性矩哪一个损失更大，再比较两个读数。右图横向是半径 \(\rho\)（单位为 mm），只在有材料的一段画出切应力。</p>
           <iframe data-block="card" src="assets/interactive/torsion-annulus/index.html" title="观察空心圆轴切应力分布与材料利用率" loading="lazy"></iframe>
+          <p><strong>从图中读出规律。</strong>当 \(d/D=0.5\) 时，剩余材料的截面积为实心轴的 75%，极惯性矩却保留了约 93.8%。原因是每份面积对 \(I_p\) 的贡献还要乘以 \(\rho^2\)，中心附近的材料权重很小。注意：固定外径时，挖孔并不会让绝对刚度变大，更不会使同一扭矩下的外缘应力降低；它只是以较小的刚度损失换取较大的减重。</p>
           <details data-block="example"><summary>例 7-3　水轮机传动轴的最大切应力与两端相对转角</summary>
             <p>课件算例：传递功率 7350 kW，转速 57.7 r/min，实心钢轴直径 650 mm，长 6 m，\(G=80\ \mathrm{GPa}\)。取轴只承受扭转。</p>
             <p><strong>先求扭矩。</strong>以 W 和 rad/s 计算，\(T=7350000/(2\pi\times57.7/60)\approx1.2164\times10^6\ \mathrm{N\,m}\)。</p>

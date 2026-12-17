@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 347" role="img" aria-labelledby="title desc">
+  <title id="title">梁在正弯矩下的三条纵向纤维</title><desc id="desc">圆心在上，灰色两线是相邻横截面。蓝弧为中性层。半径更小的绿弧受压，半径更大的红弧受拉。</desc>
+  <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#526780"/></marker></defs>
+  <rect x="1" y="1" width="618" height="345" rx="14" fill="#f8fbff" stroke="#c6d8e9"/>
+  <g font-family="system-ui,'Microsoft YaHei',sans-serif" font-size="17" fill="#27466a">
+    <path d="M260 43L70 246 M260 43l190 203" fill="none" stroke="#78889b" stroke-width="2"/>
+    <path d="M226 79 A49 49 0 0 0 294 79" fill="none" stroke="#78889b" stroke-width="2"/>
+    <circle cx="260" cy="43" r="4" fill="#27466a"/><text x="273" y="39">O 圆心</text><text x="246" y="119">dθ</text>
+    <path d="M139.5 172.2 A177 177 0 0 0 380.5 172.2" fill="none" stroke="#07805a" stroke-width="4"/>
+    <path d="M111.3 202.5 A219 219 0 0 0 408.7 202.5" fill="none" stroke="#1266a9" stroke-width="4"/>
+    <path d="M83.1 232.7 A260 260 0 0 0 436.9 232.7" fill="none" stroke="#a53a37" stroke-width="4"/>
+    <line x1="260" y1="130" x2="260" y2="260" stroke="#526780" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="269" y="173">ρ</text>
+    <line x1="260" y1="263" x2="260" y2="300" stroke="#526780" stroke-width="1.5" marker-end="url(#arrow)"/><text x="270" y="285">y</text>
+    <path d="M381 172 L454 153H478 M410 202 L455 195H478 M438 233H478" fill="none" stroke="#78889b"/>
+    <text x="486" y="159" fill="#07805a">受压纤维</text><text x="486" y="201" fill="#1266a9">中性层</text><text x="486" y="239" fill="#a53a37">受拉纤维</text>
+    <text x="39" y="272">横截面</text><text x="448" y="273">相邻横截面</text>
+  </g>
+</svg>

@@ -57,15 +57,17 @@
         <section id="be-81" class="doc-section">
           <h2>8.1 剪力和弯矩·剪力图和弯矩图</h2>
           <p>梁主要承受横向载荷或纵向平面内的力偶。若这些载荷和支座反力都位于同一个纵向对称面内，变形后的轴线也在这个平面内，称为<strong>平面弯曲</strong>。</p>
-          <h3>1　先求支座反力，再沿梁切开</h3>
+          <h3>第 1 步：从整根梁的平衡求支座反力</h3>
           <p>一根长 \(L\) 的简支梁左端为铰支座 A，右端为滚动支座 B。向下的集中力 \(F\) 距 A 为 \(a\)，距 B 为 \(b=L-a\)。对 A 取矩，右支座反力为 \(R_B=Fa/L\)；再用竖向平衡得到 \(R_A=Fb/L\)。力越靠近哪一端，哪一端承担得越多。</p>
+          <h3>第 2 步：沿梁切开，确定内力符号</h3>
           <p>在距 A 为 \(x\) 的位置切开，取左段。切口处不仅要有竖向内力来平衡外力，还要有内力偶来平衡外力矩。它们分别是<strong>剪力</strong> \(F_S\) 与<strong>弯矩</strong> \(M\)。本章规定使微段左上右下错动的剪力为正，使梁上侧受压、下侧受拉的弯矩为正。因此在<strong>左段的右切口</strong>上，正剪力向下，正弯矩逆时针。</p>
-          <h3>2　经过集中力，受力图就要重画</h3>
+          <h3>第 3 步：集中力两侧分别列平衡式</h3>
           <p>切口还在集中力左边时，左段只有 \(R_A\)；越过集中力后，左段还包括向下的 \(F\)。依次由竖向平衡、对切口取矩得</p>
           <div data-block="formula">\[ F_S=\begin{cases}R_A,&amp;0&lt;x&lt;a,\\ R_A-F,&amp;a&lt;x&lt;L,\end{cases} \]</div>
           <div data-block="formula">\[ M=\begin{cases}R_Ax,&amp;0\leq x\leq a,\\ R_Ax-F(x-a),&amp;a\leq x\leq L.\end{cases} \]</div>
-          <p>把荷载从跨中向左移。注意观察：两端反力如何变化，剪力图在哪里跳跃，弯矩图的顶点又在哪里？图中正值向上画，负值向下画。</p>
+          <p><strong>动手试一试。</strong>先把荷载放在距 A 端 2 m 的跨中，再向左移到 1 m。先预测哪端反力增大，再看三张图中同一条荷载位置线。剪力图在这条线上怎么变？弯矩图的顶点是否也跟着移动？</p>
           <iframe data-block="card" src="assets/interactive/beam-load-position/index.html" title="移动简支梁集中力，联动观察支座反力、剪力图和弯矩图" loading="lazy"></iframe>
+          <p><strong>从图中读出规律。</strong>移到 1 m 后，左端反力由 6 kN 增为 9 kN。剪力图的跳点跟着荷载移动，跳幅始终等于 12 kN；弯矩图在该点不断开，只由上升转为下降。最大弯矩从跨中的 12 kN·m 降为 9 kN·m，因为较大的反力乘上了较短的力臂。</p>
           <details data-block="example"><summary>例 8-1　4 m 的简支梁，12 kN 的力距左端 1 m</summary>
             <p>代入 \(a=1\ \mathrm m,\ b=3\ \mathrm m\)，得 \(R_A=9\ \mathrm{kN},\ R_B=3\ \mathrm{kN}\)。荷载左侧剪力为 +9 kN，右侧剪力为 −3 kN。</p>
             <p>荷载点弯矩从左边算是 \(9\times1=9\ \mathrm{kN\,m}\)，从右边算是 \(3\times3=9\ \mathrm{kN\,m}\)。剪力在此处跳跃，而弯矩连续。两端没有外加力偶，弯矩应回到零。</p>
@@ -87,12 +89,16 @@
         <section id="be-83" class="doc-section">
           <h2>8.3 弯曲正应力</h2>
           <p>两端支承的梁在跨中向下弯时，上层纤维缩短，下层纤维伸长，中间有一层纵向长度不变，叫<strong>中性层</strong>。它与横截面的交线叫<strong>中性轴</strong>。纯弯曲段只有弯矩而没有剪力，横力弯曲段则常同时传递两者。</p>
-          <h3>1　从变形到应力</h3>
-          <p>纯弯曲时，变形前的平横截面变形后仍保持平面并垂直于变形后的轴线。设中性层曲率半径为 \(\rho\)，从中性轴向下量 \(y\) 为正。相同圆心角下，外层的弧长多出一段，故 \(\varepsilon_x=y/\rho\)。均质线弹性材料拉压模量相同，\(\sigma_x=E y/\rho\)。</p>
-          <p>截面没有合轴力，故 \(\int_A\sigma_x\,\mathrm dA=0\)，中性轴通过形心。再对中性轴取矩，令 \(I_z=\int_A y^2\,\mathrm dA\)，得到</p>
+          <h3>第 1 步：用弯曲后的弧长求正应变</h3>
+          <figure data-block="figure" style="max-width:660px;margin:20px auto;text-align:center"><img src="assets/chapter8/bending-fibers.svg" alt="正弯矩下，弯曲段各层纤维跨过相同圆心角；距圆心由近到远依次为受压纤维、中性层与受拉纤维" style="width:100%;height:auto"><figcaption>沿两条灰色截面线看：三条弧对应同一个圆心角 \(\mathrm d\theta\)。蓝色中性层的半径为 \(\rho\)，红色纤维再向外量 \(y\)，所以它的弧长比中性层多 \(y\,\mathrm d\theta\)。</figcaption></figure>
+          <p>纯弯曲下，变形前的平横截面变形后仍保持平面并垂直于变形后的轴线。以正弯矩为例，从中性轴向下量 \(y\) 为正。把弧长增量除以中性层的弧长 \(\rho\,\mathrm d\theta\)，得 \(\varepsilon_x=y/\rho\)。</p>
+          <h3>第 2 步：用材料关系求正应力，并确定中性轴</h3>
+          <p>对均匀线弹性材料，若拉压弹性模量相同，则 \(\sigma_x=E y/\rho\)。纯弯曲截面没有合轴力，即 \((E/\rho)\int_A y\,\mathrm dA=0\)。因此截面对中性轴的面积一阶矩为零，中性轴通过形心。</p>
+          <h3>第 3 步：由截面力矩平衡求应力分布</h3>
+          <p>一个小面元上的正应力合力为 \(\sigma_x\,\mathrm dA\)，对中性轴的力臂为 \(y\)。总力矩为 \(M=\int_A y\sigma_x\,\mathrm dA\)。令 \(I_z=\int_A y^2\,\mathrm dA\)，整理得到</p>
           <div data-block="formula">\[ \frac1\rho=\frac{M}{EI_z},\qquad \sigma_x=\frac{My}{I_z},\qquad W_z=\frac{I_z}{\lvert y\rvert_{\max}} . \]</div>
           <p>这说明弯曲正应力沿高度线性变化，中性轴处为零。正弯矩作用下，下缘 \(y&gt;0\) 受拉，上缘 \(y&lt;0\) 受压。对细长梁，远离局部加载区时，横力弯曲也常用这一正应力公式。后文挠度用向上为正的 \(w\)，与此处向下为正的截面坐标 \(y\) 分开。</p>
-          <h3>2　截面方向为什么重要？</h3>
+          <h3>应用：截面方向为什么重要？</h3>
           <p>实心矩形宽 \(b\)、高 \(h\)，\(I_z=bh^3/12\)，\(W_z=bh^2/6\)。实心圆截面直径 \(d\)，\(I_z=\pi d^4/64\)，\(W_z=\pi d^3/32\)。同心空心截面可用外轮廓与内孔的惯性矩之差，再除以外缘距离求 \(W_z\)。</p>
           <details data-block="example"><summary>例 8-3　长方形木板立放和横放，哪一种应力更小？</summary>
             <p>截面为 40 mm × 120 mm。立放时高度为 120 mm，平放时高度为 40 mm。绕水平形心轴，立放时 \(W_z=96000\ \mathrm{mm^3}\)，平放时 \(W_z=32000\ \mathrm{mm^3}\)。</p>

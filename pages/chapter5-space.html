@@ -63,12 +63,12 @@
           <p>单位向量的三个分量正是方向余弦，其平方和等于 1。空间汇交力系的合力等于各力的矢量和。对汇交点取矩时各力矩均为零，平衡只需满足三个投影条件：</p>
           <div data-block="formula">\[\sum F_x=0,\qquad\sum F_y=0,\qquad\sum F_z=0\]</div>
           <p><strong>例 5-1　斜绳的三个分量</strong>　绳端 A 在原点，另一端 B 的坐标为 \((3,-4,12)\,\mathrm m\)。绳的拉力为 260 N。求绳对 A 的力。</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 5-1　斜绳的三个分量</summary>
             <p>绳长为 \(\sqrt{3^2+(-4)^2+12^2}=13\,\mathrm m\)。所以拉力为 \(260(3,-4,12)/13=(60,-80,240)\,\mathrm N\)。负的第二分量说明绳把 A 拉向 \(y\) 减小的一侧。</p>
             <p>检查：三个分量平方和开根号等于 260 N。若求绳对 B 的力，要把整个矢量反向。</p>
           </details>
           <p><strong>例 5-2　三脚架的受压杆</strong>　把课件中的三脚架简化为对称布置。三脚在同一圆周上相隔 120°，半径 1.5 m。顶铰位于圆心正上方，三杆长均为 2.5 m，顶铰悬挂 20 kN 重物。忽略杆重。</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 5-2　三脚架的受压杆</summary>
             <p>顶铰高度为 \(\sqrt{2.5^2-1.5^2}=2\,\mathrm m\)。对称性使三杆的水平分量抵消，各杆轴力大小相同，记为 \(N\)。</p>
             <p>每根杆沿竖向的分量为 \(N(2/2.5)\)，故 \(3N(2/2.5)=20\,\mathrm{kN}\)，得 \(N=8.33\,\mathrm{kN}\)。各杆必须把顶铰向上推，故均受压。</p>
           </details>
@@ -83,7 +83,7 @@
           <p>对 \(z\) 轴有 \(M_z=xF_y-yF_x\)。只需看力在垂直该轴的平面内的投影。力与轴平行，或作用线与轴相交时，对该轴的矩为零。</p>
           <figure data-block="figure" style="max-width:640px;margin:20px auto;text-align:center"><img src="assets/chapter5/door.svg" alt="图 5-1　从门轴上方俯视：只有垂直于门板的水平分力能使门绕竖轴转动。" style="width:100%;height:auto"><figcaption>图 5-1　从门轴上方俯视：只有垂直于门板的水平分力能使门绕竖轴转动。</figcaption></figure>
           <p><strong>例 5-3　门把手受到斜推力</strong>　令门轴为 \(z\) 轴，取同把手等高的轴上点为 O。把手位置 \(\boldsymbol r=(0.8,0,0)\,\mathrm m\)，施力 \(\boldsymbol F=(10,30,-20)\,\mathrm N\)。</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 5-3　门把手受到斜推力</summary>
             <p>叉积给出 \(\boldsymbol M_O=(0,16,24)\,\mathrm{N\cdot m}\)，所以绕门轴的力矩是 \(24\,\mathrm{N\cdot m}\)，不是力矩矢量的模。</p>
             <p>向下的 20 N 使铰链承受额外作用，但不贡献 \(M_z\)。沿门板的 10 N 分量作用线通过 O，对 O 也没有矩。</p>
           </details>
@@ -96,7 +96,7 @@
           <div data-block="formula">\[\boldsymbol M=\overrightarrow{BA}\times\boldsymbol F,\qquad \boldsymbol M_{\mathrm R}=\sum_i\boldsymbol M_i\]</div>
           <p>先用右手定则确定每个力偶矩的方向，再逐分量相加。只有三个方向的力偶矩分量和同时为零，空间力偶系才平衡。</p>
           <p><strong>例 5-4　大小相等的两个力偶能抵消吗？</strong>　一个力偶矩沿 \(+x\) 方向，另一个沿 \(+z\) 方向，均为 6 N·m。</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 5-4　大小相等的两个力偶能抵消吗？</summary>
             <p>两者方向垂直，合力偶矩为 \((6,0,6)\,\mathrm{N\cdot m}\)，大小为 \(6\sqrt2\,\mathrm{N\cdot m}\)。若要平衡，应再加 \((-6,0,-6)\,\mathrm{N\cdot m}\) 的力偶矩。</p>
             <p>平面问题能直接用正负号相加，是因为所有力偶矩都沿同一条轴的正向或负向。</p>
           </details>
@@ -109,7 +109,7 @@
           <div data-block="formula">\[\boldsymbol R=\sum_i\boldsymbol F_i,\qquad\boldsymbol M_O=\sum_i \boldsymbol r_i\times\boldsymbol F_i+\sum_j\boldsymbol M_j\]</div>
           <p>若主矢为零，主矩也为零则平衡，否则只剩一个力偶。若主矢非零，要看主矩是否有沿主矢的分量。移动一个力所产生的附加矩永远垂直于该力，因此能通过改变作用线消去的，只有主矩中垂直于主矢的部分。</p>
           <p><strong>例 5-5　拧紧螺钉时还有轴向压力</strong>　螺丝刀沿 \(z\) 轴向下压 100 N，同时施加绕 \(z\) 轴的 2 N·m 力偶。能否把压力向旁边移一点来代替这个力偶？</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 5-5　拧紧螺钉时还有轴向压力</summary>
             <p>不能。竖向力无论移到哪里，其对 \(z\) 轴的矩都为零。最终必须保留一个力和一个与它共轴的力偶，称为力螺旋。</p>
             <p>若力偶改为绕水平轴，则它与竖向力垂直，选对偏移方向后，用 \(2/100=0.02\,\mathrm m\) 的偏心距离即可产生相同力矩。</p>
           </details>
@@ -122,7 +122,7 @@
           <div data-block="formula">\[\begin{aligned}\sum F_x&=0,&\sum F_y&=0,&\sum F_z&=0,\\\sum M_x&=0,&\sum M_y&=0,&\sum M_z&=0.\end{aligned}\]</div>
           <p>取矩轴尽量穿过未知力的作用点，或与未知力平行。若所有外力都竖直，只有竖向投影和两个水平轴的力矩方程有用，其余三式自动成立。</p>
           <p><strong>例 5-6　三点支承的平台</strong>　水平平台的三个支点为 A(0,0)、B(4,0)、C(0,3)，坐标单位为 m，反力都竖直。平台自重忽略，在 (1,1) 处放下 12 kN 重物。求三个支点承担的力。</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 5-6　三点支承的平台</summary>
             <p>过 A 沿 \(x\) 轴取矩，A 和 B 的反力都不参与，\(3C_z-12\times1=0\)，得 \(C_z=4\,\mathrm{kN}\)。</p>
             <p>过 A 沿 \(y\) 轴取矩，\(-4B_z+12\times1=0\)，得 \(B_z=3\,\mathrm{kN}\)。竖向平衡给出 \(A_z=12-4-3=5\,\mathrm{kN}\)。</p>
             <p>若支点只能向上托住平台，算出负反力意味着该支点无法按假设保持接触，不能简单把负号删掉。</p>
@@ -137,25 +137,34 @@
           <p><strong>形心</strong>只和形状有关。若薄板厚度、密度处处相同，小块重量与面积成正比，权重就可以由重力换成面积。细线用长度加权，均质实体用体积加权。</p>
           <div data-block="formula">\[x_C=\frac{\int_A x\,\mathrm dA}{A},\qquad y_C=\frac{\int_A y\,\mathrm dA}{A}\]</div>
           <p><strong>例 5-7　重心为什么不在几何中心？</strong>　长 2 m 的矩形板由左右各 1 m 长、等宽等厚的两块材料拼成。右块密度是左块的两倍。</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 5-7　重心为什么不在几何中心？</summary>
             <p>两部分形心距左端分别为 0.5 m 和 1.5 m。整板几何形心距左端 1 m，但重心距左端 \((1\times0.5+2\times1.5)/3=1.167\,\mathrm m\)，偏向较重的一侧。</p>
           </details>
         </section>
 
         <section id="sp-57" class="doc-section">
           <h2>5.7 确定重心和形心位置的具体方法</h2>
+          <h3>只去掉一点材料，为什么会改变形心？</h3>
+          <h4>第 1 步：先找整板的形心</h4>
+          <p>完整矩形的面积为 \(9600\,\mathrm{mm^2}\)，形心距左边 60 mm。</p>
+          <h4>第 2 步：把孔当作负面积</h4>
+          <p>孔心距左边 90 mm，截去的面积为 \(225\pi\,\mathrm{mm^2}\)。总面积要减去它，对原点的面积矩也必须减去它。</p>
+          <h4>第 3 步：用剩余面积矩除以剩余面积</h4>
+          <p>因此 \(x_C=(9600\times60-225\pi\times90)/(9600-225\pi)=57.62\,\mathrm{mm}\)（约值）。上下仍对称，故高度保持 40 mm。</p>
+
           <h3>1　先用对称性，再决定分割还是挖去</h3>
           <p>若图形有一条对称轴，形心一定在轴上。若有两条不同的对称轴，交点就是形心。遇到组合截面，把它分成不重叠的简单图形；孔洞按负面积计入，分子中的面积矩也要一起减掉。</p>
           <p><strong>例 5-8　开孔后形心向哪边移动？</strong>　120 mm 宽、80 mm 高的均质矩形薄板，在距左边 90 mm、距底边 40 mm 处开一个半径 15 mm 的圆孔。</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 5-8　开孔后形心向哪边移动？</summary>
             <p>矩形形心为 (60,40)，孔心为 (90,40)。上下对称，故 \(y_C=40\,\mathrm{mm}\)。横坐标为 \(x_C=(9600\times60-225\pi\times90)/(9600-225\pi)\approx57.62\,\mathrm{mm}\)。</p>
             <p>右边去掉了一部分面积，形心应向左移。若算到 60 mm 以右，先检查孔洞的符号。</p>
           </details>
           <p>将圆孔从右侧移向左侧，再加大孔径。观察形心何时与原中心重合，何时落在孔内。形心是面积的加权平均位置，不要求那里一定有材料。</p>
-          <iframe data-block="card" src="assets/interactive/offset-centroid/index.html" title="调整圆孔位置和大小，观察形心移动" loading="lazy"></iframe>
+          <iframe data-block="card" data-interactive-card="offset-centroid" src="assets/interactive/offset-centroid/index.html" title="调整圆孔位置和大小，观察形心移动" loading="lazy"></iframe>
+          <p><strong>从结果读出规律。</strong>保持圆孔大小不变，把孔心从 90 mm 移到 60 mm，形心回到原中心。再把孔移到左侧，形心就偏到右侧。</p>
           <h3>2　同一个半圆，弧线和面为何不同</h3>
           <p><strong>例 5-9　半圆面与半圆弧</strong>　半径为 \(R\) 的上半圆，圆心在原点。均质薄片与只沿圆弧布置的均质细丝，哪个重心更高？</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 5-9　半圆面与半圆弧</summary>
             <p>两者都关于 \(y\) 轴对称。对半圆面，取高度为 \(y\) 的水平细条，宽 \(2\sqrt{R^2-y^2}\)。面积矩为 \(\int_0^R2y\sqrt{R^2-y^2}\,\mathrm dy=2R^3/3\)。除以半圆面积 \(\pi R^2/2\)，得 \(y_C=4R/(3\pi)\)。</p>
             <p>对圆弧，取角度从 0 到 \(\pi\)，弧长微元为 \(R\,\mathrm d\theta\)，高度为 \(R\sin\theta\)。积分得 \(y_C=\int_0^\pi R^2\sin\theta\,\mathrm d\theta/(\pi R)=2R/\pi\)。圆弧的重心更高，因为弧线不包含内部靠近直径的材料。</p>
           </details>

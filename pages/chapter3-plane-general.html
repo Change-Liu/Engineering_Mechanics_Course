@@ -63,7 +63,7 @@
           <div data-block="formula">\[M_{\mathrm{附}}=M_B(\boldsymbol F)=\pm Fd\]</div>
           <p>其中 \(d\) 是 B 到原作用线的垂距。<strong>转向按原来的力绕新点 B 的效果判断</strong>，不是按“从 A 到 B 移动的方向”判断。下文约定逆时针为正。</p>
           <p><strong>例 3-1　把轮缘的力移到轮心</strong>　半径 0.25 m 的轮子，最高点受水平向右的 80 N 切向力。若在轮心画出同样的力，还缺什么？</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 3-1　把轮缘的力移到轮心</summary>
             <p>原力使轮子绕轮心顺时针转，力矩为 \(-80\times0.25=-20\,\mathrm{N\cdot m}\)。轮心上的新力对轮心没有矩，应另加一个 20 N·m 的顺时针力偶。</p>
             <p>若改在最低点向右拉，相同的力却要配一个逆时针力偶。这说明只保留移到轮心的力会丢失转动信息。</p>
           </details>
@@ -79,7 +79,7 @@
           <h3>2　最后能否只剩一个力</h3>
           <p>主矢和主矩同时为零，刚体平衡。主矢为零而主矩不为零，只能剩下一个力偶。若主矢不为零，就能用一个合力代替整个平面力系：使其作用线到 \(O\) 的距离为 \(d=|M_O|/F'_{\mathrm R}\)，并让它绕 \(O\) 的转向与主矩一致。</p>
           <p><strong>例 3-2　两个同向力的合力在哪里？</strong>　在水平杆上，距左端 O 为 1 m 和 4 m 处各有竖直向下的 6 kN 和 3 kN 力。求合力和作用线。</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 3-2　两个同向力的合力在哪里？</summary>
             <p>主矢向下，大小 \(6+3=9\,\mathrm{kN}\)。主矩为 \(-(6\times1+3\times4)=-18\,\mathrm{kN\cdot m}\)。</p>
             <p>合力要产生顺时针矩，须放在 O 的右侧，距离 \(18/9=2\,\mathrm m\)。位置在两力之间，并更靠近较大的 6 kN 力，符合预期。</p>
           </details>
@@ -93,7 +93,7 @@
           <div data-block="formula">\[Q=\int_a^b q(x)\,\mathrm dx,\qquad x_Q=\frac{\int_a^b xq(x)\,\mathrm dx}{Q}\quad(Q\ne0)\]</div>
           <p>在荷载图上，\(Q\) 对应图形面积，\(x_Q\) 对应图形形心的横坐标。矩形的形心在中点；三角形的形心距高的一端为底长的三分之一。</p>
           <p><strong>例 3-3　左小右大的梯形荷载</strong>　6 m 长梁从左到右受竖直向下的线性荷载，集度由 2 增至 8 kN/m。合力作用在跨中吗？</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 3-3　左小右大的梯形荷载</summary>
             <p>拆成矩形和三角形。矩形部分为 \(2\times6=12\,\mathrm{kN}\)，距左端 3 m；三角形部分为 \((8-2)\times6/2=18\,\mathrm{kN}\)，距左端 4 m。</p>
             <p>合力为 30 kN，向下。对左端取矩得 \(x_Q=(12\times3+18\times4)/30=3.6\,\mathrm m\)。右端载荷较大，作用线也偏右。</p>
           </details>
@@ -107,7 +107,7 @@
           <div data-block="formula">\[\sum F_x=0,\qquad\sum F_y=0,\qquad\sum M_O=0\]</div>
           <p>先画受力图，再选矩心。若铰支座 A 有两个未知反力分量，对 A 取矩可同时消去这两个量。外加力偶没有作用线，不论对哪一点取矩都必须计入。</p>
           <p><strong>例 3-4　斜拉力作用下的简支梁</strong>　水平梁 AB 长 4 m，A 是固定铰支座，B 是只提供竖向反力的滚动支座。距 A 为 1 m 处受 10 kN 的斜力，水平向右分量为 6 kN，竖直向下分量为 8 kN。忽略梁重。</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 3-4　斜拉力作用下的简支梁</summary>
             <p><strong>对 A 取矩。</strong>6 kN 分量沿梁轴，作用线经过 A。故 \(4B_y-8\times1=0\)，得 \(B_y=2\,\mathrm{kN}\)，向上。</p>
             <p><strong>按方向平衡。</strong>\(A_y+2-8=0\)，得 \(A_y=6\,\mathrm{kN}\) 向上；\(A_x+6=0\)，得 \(A_x=-6\,\mathrm{kN}\)，即向左。</p>
             <p><strong>另选 B 点复核。</strong>竖向反力与荷载对 B 的矩相加为 \(-6\times4+8\times3=0\)。这一步可查出把力臂量错端的问题。</p>
@@ -118,14 +118,23 @@
 
         <section id="pg-35" class="doc-section">
           <h2>3.5 平面平行力系的平衡</h2>
+          <h3>总重量不变，为什么支反力在变？</h3>
+          <h4>第 1 步：先画梁的受力图</h4>
+          <p>忽略梁重。竖向荷载 \(P\) 作用在距 A 为 \(a\) 的位置；两端反力暂定向上。没有水平载荷，A 的水平反力为零。</p>
+          <h4>第 2 步：对 A 取矩</h4>
+          <p>A 的反力对自身无矩。向下的荷载使梁顺时针转，B 端向上的反力使梁逆时针转，所以 \(B_yL=Pa\)。</p>
+          <h4>第 3 步：最后用竖向平衡</h4>
+          <p>\(A_y+B_y=P\)。将上一步求出的 \(B_y=Pa/L\) 代入，便得 \(A_y=P(L-a)/L\)。</p>
+
           <h3>1　移动荷载如何分给两端</h3>
           <p>所有力都竖直时，\(\sum F_x=0\) 自动成立，不能提供新信息。选 A 点取矩，再用竖直方向平衡，就能求出两个竖向支反力。</p>
           <p>对跨度 \(L\) 的水平简支梁，设竖直向下的集中力 \(P\) 距左支座 A 为 \(a\)。忽略梁重。由 \(B_yL-Pa=0\) 先求 B，再由 \(A_y+B_y=P\) 求 A。</p>
           <div data-block="formula">\[A_y=P\frac{L-a}{L},\qquad B_y=P\frac{a}{L}\]</div>
           <p>先预测再拖动：荷载靠近 A 时，哪端反力更大？把它移到跨中、再移到 B，观察两端反力之和是否改变。</p>
-          <iframe data-block="card" src="assets/interactive/beam-reactions/index.html" title="简支梁上的移动荷载与两端支反力" loading="lazy"></iframe>
+          <iframe data-block="card" data-interactive-card="beam-reactions" src="assets/interactive/beam-reactions/index.html" title="简支梁上的移动荷载与两端支反力" loading="lazy"></iframe>
+          <p><strong>从结果读出规律。</strong>固定荷载大小再移动作用点：改变的是力臂，不是总重量。即使两端读数变化很大，它们的和仍等于 \(P\)。</p>
           <p><strong>例 3-5　跨中以外的荷载</strong>　跨度为 6 m，竖直荷载为 12 kN，距 A 为 2 m。若荷载再向右移动 1 m，哪一端多承担多少？</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 3-5　跨中以外的荷载</summary>
             <p>初始 \(B_y=12\times2/6=4\,\mathrm{kN}\)，\(A_y=8\,\mathrm{kN}\)。移至跨中后两端各为 6 kN。B 多承担 2 kN，A 少承担 2 kN，总载荷没变。</p>
             <p>也可以直接看增量：对 A 的顺时针力矩增大 \(12\times1=12\,\mathrm{kN\cdot m}\)，B 端反力要增加 \(12/6=2\,\mathrm{kN}\) 才能抵消。</p>
           </details>
@@ -139,7 +148,7 @@
           <h3>2　三铰拱的水平推力从哪里来</h3>
           <figure data-block="figure" style="max-width:640px;margin:20px auto;text-align:center"><img src="assets/chapter3/arch.svg" alt="图 3-1　三铰拱的两个加载方案。整跨均布荷载与拱顶集中力的总力相同，左半拱承受的荷载却不同。" style="width:100%;height:auto"><figcaption>图 3-1　三铰拱的两个加载方案。整跨均布荷载与拱顶集中力的总力相同，左半拱承受的荷载却不同。</figcaption></figure>
           <p><strong>例 3-6　同一合力为什么给出不同的水平推力？</strong>　对称三铰拱的两端铰 A、B 等高，跨度 \(l\)，拱顶铰 C 高 \(h\)。比较两种情况：沿水平跨度均布竖向荷载 \(q\)，或在 C 施加集中力 \(P=ql\)。忽略拱重。</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 3-6　同一合力为什么给出不同的水平推力？</summary>
             <p><strong>取整体。</strong>两种情况下，左右竖向反力都是 \(ql/2\)，两水平反力等大反向。单靠整体方程无法求出水平推力的大小 \(H\)。</p>
             <p><strong>切在 C，取左半拱，对 C 取矩。</strong>均布时左半跨还背着 \(ql/2\) 的荷载，力臂为 \(l/4\)。所以 \(Hh=(ql/2)(l/2)-(ql/2)(l/4)\)，得到 \(H=ql^2/(8h)\)。</p>
             <p><strong>换成拱顶集中力。</strong>集中力作用线经过 C，对 C 的矩为零。因此 \(Hh=(ql/2)(l/2)\)，得到 \(H=ql^2/(4h)\)，是前者的两倍。全跨等效不意味着半跨也等效。</p>
@@ -152,14 +161,14 @@
           <p>理想桁架由直杆铰接而成，外载荷只加在节点上，忽略杆自重或将自重分摊到节点。每根杆只在两端受力，因而是二力杆。杆力沿杆轴，节点处构成平面汇交力系。</p>
           <p>先求必要的支座反力。每个节点只有两个独立投影方程，优先选未知杆力不超过两个、且未知方向不平行的节点。先将未知杆力都画成拉力，即箭头从节点沿杆向外。结果为负则表示杆受压。</p>
           <p><strong>例 3-7　对称三角桁架</strong>　底边 AB 水平，A 为铰支座、B 为竖向滚动支座。两根斜杆 AC、BC 与水平线均成 \(45^\circ\)，顶点 C 受竖直向下的 20 kN 荷载。求三根杆的轴力。</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 3-7　对称三角桁架</summary>
             <p>两支座各承担 10 kN 竖向力。取 C 节点，假设两斜杆均拉，拉力方向斜向下。由对称性两者相等，故 \(-2N\sin45^\circ-20=0\)，得 \(N=-10\sqrt2\,\mathrm{kN}\)，两斜杆均受压。</p>
             <p>再取 A 节点。AC 对 A 的压力向左下，水平分量为 10 kN，AB 必须向右拉 A，故 AB 受拉 10 kN。竖向分量正好抵消 A 的支反力。</p>
           </details>
           <h3>2　截面法与零杆</h3>
           <p>只求中间某根杆时，可用假想截面切断它和邻杆，取一侧为研究对象。若另外两个未知杆力的作用线相交，对交点取矩即可同时消去它们，前提是目标杆的作用线不经过该点。</p>
           <p><strong>思考　怎样不解方程就认出零杆？</strong>　一个无外力、无支反力的节点接三根杆，其中两根共线。第三根不共线的杆受力吗？</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：思考　怎样不解方程就认出零杆？</summary>
             <p>沿垂直于共线杆的方向投影，只有第三根杆可能提供分量。要使该分量为零，第三根杆的轴力只能为零。若该节点仅接两根不共线的杆又无外力，两根杆均为零杆。</p>
             <p>零杆只表示在当前载荷下轴力为零。换一种加载方式，或考虑结构稳定性，不能据此直接拆杆。</p>
           </details>

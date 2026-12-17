@@ -63,7 +63,7 @@
           <div data-block="formula">\[0\le F_s\le F_{\max}=f_s F_{\mathrm N}\]</div>
           <p>若所需摩擦力小于上限，物块静止；恰好等于上限，处于临界平衡；若超过上限，静止假设不能成立。发生相对滑动后，动摩擦力方向与相对滑动速度相反，大小近似为 \(F_d=f_dF_{\mathrm N}\)。动摩擦因数 \(f_d\) 通常略小于 \(f_s\)。</p>
           <p><strong>例 4-1　一次推不动，两次也推不动</strong>　物块重 1 kN，\(f_s=0.4\)。水平推力依次取 100 N、350 N、450 N。假定不会翻倒，静摩擦力分别是多少？</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 4-1　一次推不动，两次也推不动</summary>
             <p>上限 \(0.4\times1000=400\,\mathrm N\)。前两次只需 100 N 和 350 N，故静摩擦力分别为 100 N 和 350 N，方向均与推力相反。</p>
             <p>第三次需要 450 N，超出上限，物块开始滑动。此后若不知道动摩擦因数，就不能直接把摩擦力写成 400 N。</p>
           </details>
@@ -74,6 +74,14 @@
 
         <section id="fr-42" class="doc-section">
           <h2>4.2 考虑摩擦时的物体平衡问题</h2>
+          <h3>下滑和上滑之间，斜面上有多大的平衡范围？</h3>
+          <h4>第 1 步：先选坐标方向</h4>
+          <p>沿斜面向上为正，垂直斜面向外为正。把重力分成沿坡向下和压向坡面的两项。</p>
+          <h4>第 2 步：假设能静止，求所需摩擦力</h4>
+          <p>假设摩擦力的有向值为 \(F\)，由平衡求得 \(F=P\sin\alpha-T\)。这个值可能为负，负号表示摩擦力实际朝下。</p>
+          <h4>第 3 步：检查摩擦面能否做到</h4>
+          <p>比较 \(|F|\) 与 \(f_sP\cos\alpha\)。小于上限可静止，等于上限是临界，超过上限就不能用静止来解释。</p>
+
           <h3>1　先假设静止，再检查所需摩擦力</h3>
           <p>斜面向右上方倾斜，倾角 \(\alpha\)。取沿斜面向上为正，法向朝外为正。物块重为 \(P\)，另施加平行斜面的有向力 \(T\)，向上为正。重力沿斜面向下的分量为 \(P\sin\alpha\)，压向斜面的分量为 \(P\cos\alpha\)。</p>
           <p>假设物块保持静止。令 \(F\) 为静摩擦力沿斜面的<strong>有向分量</strong>，由两方向平衡得到</p>
@@ -81,9 +89,10 @@
           <p>若 \(F&gt;0\)，说明物块有下滑趋势，摩擦力朝上；若 \(F&lt;0\)，摩擦力朝下。将 \(|F|\le f_sF_{\mathrm N}\) 展开，得到平衡范围：</p>
           <div data-block="formula">\[P(\sin\alpha-f_s\cos\alpha)\le T\le P(\sin\alpha+f_s\cos\alpha)\]</div>
           <p>左端是即将下滑，右端是即将上滑。卡片中先固定倾角，只改拉力，观察在什么位置摩擦力改变方向。</p>
-          <iframe data-block="card" src="assets/interactive/incline-friction/index.html" title="斜面上的静摩擦力与临界平衡" loading="lazy"></iframe>
+          <iframe data-block="card" data-interactive-card="incline-friction" src="assets/interactive/incline-friction/index.html" title="斜面上的静摩擦力与临界平衡" loading="lazy"></iframe>
+          <p><strong>从结果读出规律。</strong>把向上的拉力逐渐加大，摩擦力可以先减到零，再朝下增加。它阻碍的是物块相对斜面的滑动趋势，不是机械地与外加拉力反向。</p>
           <p><strong>例 4-2　斜面上的三种临界情况</strong>　物块原先不受拉力。斜面升高到什么角度开始下滑？在更小的倾角下，分别需要沿斜面向下推、向上拉多大的力才达到滑动临界？</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 4-2　斜面上的三种临界情况</summary>
             <p><strong>不施外力。</strong>令临界下限为零，有 \(P\sin\alpha_1=f_sP\cos\alpha_1\)，所以 \(\alpha_1=\arctan f_s\)。这也给出了测量静摩擦因数的办法。</p>
             <p><strong>向下推。</strong>若 \(\alpha&lt;\alpha_1\)，下限是负值。取其大小，所需推力为 \(P(f_s\cos\alpha-\sin\alpha)\)。重力已有一部分在帮忙。</p>
             <p><strong>向上拉。</strong>拉力既要克服重力分量，又要克服朝下的极限摩擦力，故临界拉力为 \(P(\sin\alpha+f_s\cos\alpha)\)。若 \(\alpha&gt;\alpha_1\)，防止下滑的最小上拉力才是 \(P(\sin\alpha-f_s\cos\alpha)\)。</p>
@@ -91,13 +100,13 @@
           <h3>2　梯子为什么不能放得太平</h3>
           <figure data-block="figure" style="max-width:640px;margin:20px auto;text-align:center"><img src="assets/chapter4/ladder.svg" alt="图 4-1　光滑墙只提供水平推力。梯脚有向左滑出的趋势，因此地面摩擦力向右。" style="width:100%;height:auto"><figcaption>图 4-1　光滑墙只提供水平推力。梯脚有向左滑出的趋势，因此地面摩擦力向右。</figcaption></figure>
           <p><strong>例 4-3　人能爬多高？</strong>　均质梯 AB 长 \(L\)，重 \(P\)，与水平地面夹角 \(\varphi\)。墙光滑，地面静摩擦因数为 \(f_s\)。人重 \(P_1\)，距梯脚 A 的沿梯距离为 \(s\)。求人能停留的范围。</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 4-3　人能爬多高？</summary>
             <p><strong>看整体。</strong>墙对梯顶的水平推力为 \(N_B\)。地面承担 \(N_A=P+P_1\)，水平摩擦力大小为 \(N_B\)。</p>
             <p><strong>对 A 取矩。</strong>墙推力的力臂是梯顶高度，重力的力臂是水平距离。故 \(N_BL\sin\varphi=(PL/2+P_1s)\cos\varphi\)。</p>
             <p>利用 \(N_B\le f_s(P+P_1)\)，得到 \(s\le L[f_s(P+P_1)\tan\varphi-P/2]/P_1\)。与 \(0\le s\le L\) 取交集。若算出的上限为负，梯脚处也不能保持这种平衡；若上限不小于 \(L\)，则全梯都满足条件。</p>
           </details>
           <p><strong>拓展　墙也粗糙时，空梯的最小倾角有何变化？</strong>　无人时，若墙和地面的静摩擦因数均为 \(0&lt;f_s&lt;1\)，梯顶有沿墙下滑的趋势。</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：拓展　墙也粗糙时，空梯的最小倾角有何变化？</summary>
             <p>最小倾角对应两处同时达到滑动临界。地面摩擦向右，墙面摩擦向上。于是 \(N_B=f_sN_A\)，\(N_A+f_sN_B=P\)。</p>
             <p>对 A 取矩得 \(N_B\sin\varphi+f_sN_B\cos\varphi=(P/2)\cos\varphi\)。代入得 \(\tan\varphi_{\min}=(1-f_s^2)/(2f_s)\)。与光滑墙时的 \(1/(2f_s)\) 相比，墙面向上的摩擦力降低了所需的最小倾角。</p>
           </details>
@@ -110,7 +119,7 @@
           <div data-block="formula">\[0\le M_f\le M_{\max}=\delta F_{\mathrm N}\]</div>
           <p>\(\delta\) 代表最大偏移量，单位为长度。它与无量纲的静摩擦因数 \(f_s\) 不同。若水平力 \(Q\) 通过半径为 \(r\) 的轮心，绕名义接触点取矩，达到滚动临界时有 \(Qr=\delta F_{\mathrm N}\)。</p>
           <p><strong>例 4-4　先滚还是先滑？</strong>　滚轮重 1000 N，半径 100 mm，\(\delta=1\,\mathrm{mm}\)，\(f_s=0.3\)。从静止开始逐渐增大水平轮心推力。</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 4-4　先滚还是先滑？</summary>
             <p>即将滚动所需的推力为 \(1000\times1/100=10\,\mathrm N\)。即将滑动的推力为 \(0.3\times1000=300\,\mathrm N\)。两者比较，先发生滚动。</p>
             <p>若地面特别光滑，使 \(f_s&lt;\delta/r\)，则可能先滑动。是否滚动需比较两种临界值，不能只凭外形判断。</p>
           </details>

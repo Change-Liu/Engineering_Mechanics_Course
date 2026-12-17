@@ -63,7 +63,7 @@
           <div data-block="formula">\[\boldsymbol F_{\mathrm R}=\sum_i\boldsymbol F_i,\qquad \text{平衡条件：}\quad\boldsymbol F_{\mathrm R}=\boldsymbol 0\]</div>
           <figure data-block="figure" style="max-width:640px;margin:20px auto;text-align:center"><img src="assets/chapter2/force-triangle.svg" alt="图 2-1　同一组力：左图画在吊环上，右图按比例首尾相接。合力与平衡力方向相反。" style="width:100%;height:auto"><figcaption>图 2-1　同一组力：左图画在吊环上，右图按比例首尾相接。合力与平衡力方向相反。</figcaption></figure>
           <p><strong>例 2-1　给吊环补一根绳</strong>　两根绳分别向右拉 300 N、向上拉 400 N。第三根绳要拉向哪里，拉力多大，吊环才能平衡？</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 2-1　给吊环补一根绳</summary>
             <p><strong>合成。</strong>先向右画 3 格，再向上画 4 格。起点到终点的距离是 5 格，合力为 500 N，指向右上方，与水平线成 \(\arctan(4/3)\approx53.1^\circ\)。</p>
             <p><strong>闭合。</strong>第三个力要把终点拉回起点，所以它指向左下方，大小为 500 N。把三力的水平、竖直分量分别相加，两者都应为零。</p>
           </details>
@@ -82,31 +82,40 @@
           <p>判断合力方位时，先由两个投影的正负确定象限。汇交力系平衡时，两个投影和都为零。选轴时可让其中一轴沿某个未知力，另一轴上的方程就不含这个未知量。</p>
           <h3>2　吊索为什么不宜张得太开</h3>
           <p><strong>例 2-2　两根对称吊索</strong>　重为 \(P\) 的预制梁被两根等长吊索匀速吊起。两绳对称，每根与水平线夹角均为 \(\alpha\)。每根允许拉力为 \(0.6P\)，夹角至少多大？</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 2-2　两根对称吊索</summary>
             <p><strong>先画力。</strong>梁受向下的重力和沿两绳向上的拉力。对称性给出两拉力相等，设为 \(T\)。两者的水平分量相消，竖直方向要求 \(2T\sin\alpha=P\)。</p>
             <p><strong>再限值。</strong>代入 \(T\le0.6P\)，得 \(\sin\alpha\ge5/6\)，即 \(56.4^\circ\lesssim\alpha\le90^\circ\)。若从竖直线量角，则上限约为 \(33.6^\circ\)。</p>
             <p><strong>检查极限。</strong>绳越接近水平，同样大小的拉力能提供的竖直分量越小，拉力就必须越大。别只凭“有两根绳”就把拉力写成 \(P/2\)。</p>
           </details>
           <p><strong>思考　投影一定等于分力的大小吗？</strong>　把一个水平向右的 100 N 力沿上、下各偏 \(60^\circ\) 的两个方向分解，沿这两个方向的分力各是多少？</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：思考　投影一定等于分力的大小吗？</summary>
             <p>两分力竖直分量相消，水平方向 \(2T\cos60^\circ=100\,\mathrm N\)，所以每个分力为 100 N。但原力在这两个方向上的投影均为 50 N。只有正交分解时，分力的有向大小才直接等于对应轴上的投影。</p>
           </details>
         </section>
 
         <section id="pb-23" class="doc-section">
           <h2>2.3 平面力对点之矩</h2>
+          <h3>为什么沿扳手用力，螺母不会转？</h3>
+          <h4>第 1 步：先找转轴</h4>
+          <p>以螺母中心 \(O\) 为矩心。作用点 \(A\) 在其右侧 0.4 m，逆时针定为正。</p>
+          <h4>第 2 步：把力分解</h4>
+          <p>200 N 的力与手柄成 120°。沿柄分量通过 \(O\)，没有力矩；垂直分量 \(200\sin120^\circ=173.2\,\mathrm N\) 向上。</p>
+          <h4>第 3 步：用垂直分量乘柄长</h4>
+          <p>向上的分量使手柄逆时针转，故 \(M_O=+173.2\times0.4\approx69.3\,\mathrm{N\cdot m}\)。</p>
+
           <h3>1　扳手的长度不一定等于力臂</h3>
           <p>扳手一端套在螺母 \(O\) 上，手在另一端 \(A\) 用力。沿手柄推，即使用力很大，螺母也不转。力的转动效果取决于<strong>力臂</strong>，即从 \(O\) 到力的作用线的垂直距离 \(d\)，而不是简单取 \(OA\)。</p>
           <p>设 \(l=OA\)，从 \(\overrightarrow{OA}\) 逆时针转到 \(\boldsymbol F\) 的有向角为 \(\alpha\)。约定逆时针为正，顺时针为负。</p>
           <div data-block="formula">\[M_O(\boldsymbol F)=Fl\sin\alpha=x_AF_y-y_AF_x,\qquad |M_O|=Fd\]</div>
           <p>这里 \(x_A,y_A\) 均以 \(O\) 为原点。把力分成沿柄和垂直手柄的两个分力，前者作用线经过 \(O\)，力矩为零；后者才负责转动。分力矩的代数和等于合力矩，这就是<strong>合力矩定理</strong>。</p>
           <p><strong>例 2-3　课件中的扳手</strong>　手柄从 \(O\) 向右水平伸出 0.4 m，手在末端施加 200 N 的力，方向角 \(120^\circ\)。先判断转向，再求力矩。</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 2-3　课件中的扳手</summary>
             <p>力朝左上方，向上的分量使扳手逆时针转。力臂 \(d=0.4\sin120^\circ\approx0.346\,\mathrm m\)，所以 \(M_O\approx+69.3\,\mathrm{N\cdot m}\)。</p>
             <p>用分量复核：\(F_x=-100\,\mathrm N\) 沿柄，不产生力矩；\(F_y=173.2\,\mathrm N\)，乘 0.4 m 得同一结果。</p>
           </details>
           <p>先把方向角从 120° 改为 60°，再改为 90°。观察垂直分量，解释为什么前两次力矩相同，第三次最大。</p>
-          <iframe data-block="card" src="assets/interactive/wrench-moment/index.html" title="改变施力方向，比较扳手力矩" loading="lazy"></iframe>
+          <iframe data-block="card" data-interactive-card="wrench-moment" src="assets/interactive/wrench-moment/index.html" title="改变施力方向，比较扳手力矩" loading="lazy"></iframe>
+          <p><strong>从结果读出规律。</strong>把角度设为 0°，两项读数同时变为零：手柄虽长，但作用线经过矩心。设为 −90°，大小与 90° 相同，只有转向改变。</p>
         </section>
 
         <section id="pb-24" class="doc-section">
@@ -117,12 +126,12 @@
           <div data-block="formula">\[M=\pm Fd,\qquad M_{\mathrm{合}}=\sum_i M_i,\qquad \text{平衡条件：}\ \sum_i M_i=0\]</div>
           <p>在同一平面内，只要转向相同、力偶矩大小相等，两个力偶对刚体的外效应就相同。单个非零力却无法代替一个力偶，因为它必然带来非零合力。</p>
           <p><strong>例 2-4　用支座反力抵消两个力偶</strong>　水平简支梁长 4 m，左端 A 为固定铰支座，右端 B 为水平地面上的滚动支座。梁受 16 N·m 的顺时针力偶和 4 N·m 的逆时针力偶，忽略自重，求支座反力。</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：例 2-4　用支座反力抵消两个力偶</summary>
             <p>外加力偶矩之和为 \(-16+4=-12\,\mathrm{N\cdot m}\)。没有水平外力，所以 \(A_x=0\)。两竖向反力必须等大反向，才能让合力为零。</p>
             <p>令竖直向上为正。对 A 取矩，\(4B_y-12=0\)，得 \(B_y=3\,\mathrm N\)。再由 \(A_y+B_y=0\)，得 \(A_y=-3\,\mathrm N\)，即铰支座向下拉梁。两反力形成了 12 N·m 的逆时针力偶。</p>
           </details>
           <p><strong>思考　把两手的间距减半，如何维持原来的力偶矩？</strong>　两手用力方向不变，且始终垂直于连线。</p>
-          <details data-block="example"><summary>展开思路与解答</summary>
+          <details data-block="example"><summary>解答：思考　把两手的间距减半，如何维持原来的力偶矩？</summary>
             <p>力偶臂变为原来的一半，每只手施力要增至原来的两倍。计算时用一只手的力乘两作用线的间距，不要再乘 2。</p>
           </details>
           <h3>本章自检</h3>
