@@ -53,105 +53,69 @@
         <section id="fr-chapter-intro" class="doc-section doc-hero">
           <p class="chapter-label">第 4 章 · 摩擦</p>
         </section>
-        <div data-block="note"><p><strong>说明：</strong>本章暂按课件内容整理出框架：每节先给出重点公式，再列出课件要点、例题题目和思考题。插图、互动卡片和例题详解将在审阅后逐步补充。</p></div>
+        <div data-block="note"><p>推箱子时，轻轻一推没推动，再用点力还是没推动。两次摩擦力一样大吗？先算出维持平衡需要多大的摩擦力，再看接触面能否提供它，就能回答这个问题。</p></div>
+
         <section id="fr-41" class="doc-section">
           <h2>4.1 滑动摩擦</h2>
-          <div data-block="formula">
-            \[
-            0\le F_s\le F_{\max}=f_sF_\mathrm N,\qquad F_d=fF_\mathrm N,\qquad \tan\varphi_m=f_s
-            \]
-          </div>
-          <p>静滑动摩擦力随主动力变化，最大值由库仑摩擦定律给出；\(f_s\) 为静摩擦因数，\(f\) 为动摩擦因数。全约束力与法线的最大夹角 \(\varphi_m\) 称为<strong>摩擦角</strong>。主动力合力的作用线在摩擦角（摩擦锥）以内时，无论主动力多大物体都保持静止，称为<strong>自锁</strong>。</p>
-          <h3>课件要点</h3>
-          <ul>
-            <li>库仑摩擦定律</li>
-            <li>图中为一放置在水平粗糙面上的物体。分析它在几种情况下的受力图：</li>
-            <li>fs: 静摩擦因数</li>
-            <li>金属间的摩擦，静摩擦因数 fs[0.13, 0.3]，混泥土和岩石间的摩擦，fs[0.5, 0.8]。</li>
-            <li>因此，考虑摩擦的物体平衡时，对摩擦力F，必须加条件</li>
-            <li>其中fd 是动摩擦因数。一般情形下，fd 略小于 fs 。因此，动摩擦力一般小于最大静摩擦力！</li>
-            <li>物体间相对滑动时，动摩擦力Fd近似满足</li>
-            <li>FR — 全约束力（全反力）</li>
-            <li>静摩擦角：全反力与法向力夹角的最大值m。</li>
-            <li>摩擦自锁现象：当全部主动力的合力的作用线在摩擦角以内时，无论该力多大，物体都不会滑动！</li>
-            <li>摩擦角与自锁现象</li>
-          </ul>
+          <h3>1　静摩擦力有上限，但不总是达到上限</h3>
+          <p>设物块放在粗糙水平面上，只受重力 \(P\)、支持力 \(F_{\mathrm N}\) 和水平推力 \(Q\) 及摩擦力。若它静止，竖直方向有 \(F_{\mathrm N}=P\)，水平方向的静摩擦力大小必须恰好等于 \(Q\)，方向与推力相反。不推它时，摩擦力也为零。</p>
+          <p>在干摩擦的库仑模型中，\(f_s\) 表示静摩擦因数。接触面能够提供的最大静摩擦力与法向反力成正比。下面的 \(F_s\) 表示大小。</p>
+          <div data-block="formula">\[0\le F_s\le F_{\max}=f_s F_{\mathrm N}\]</div>
+          <p>若所需摩擦力小于上限，物块静止；恰好等于上限，处于临界平衡；若超过上限，静止假设不能成立。发生相对滑动后，动摩擦力方向与相对滑动速度相反，大小近似为 \(F_d=f_dF_{\mathrm N}\)。动摩擦因数 \(f_d\) 通常略小于 \(f_s\)。</p>
+          <p><strong>例 4-1　一次推不动，两次也推不动</strong>　物块重 1 kN，\(f_s=0.4\)。水平推力依次取 100 N、350 N、450 N。假定不会翻倒，静摩擦力分别是多少？</p>
+          <details data-block="example"><summary>展开思路与解答</summary>
+            <p>上限 \(0.4\times1000=400\,\mathrm N\)。前两次只需 100 N 和 350 N，故静摩擦力分别为 100 N 和 350 N，方向均与推力相反。</p>
+            <p>第三次需要 450 N，超出上限，物块开始滑动。此后若不知道动摩擦因数，就不能直接把摩擦力写成 400 N。</p>
+          </details>
+          <h3>2　摩擦角与自锁</h3>
+          <p>法向反力和静摩擦力合成<strong>全反力</strong>。它与接触面法线夹角为 \(\varphi\)，则 \(\tan\varphi=F_s/F_{\mathrm N}\)。当静摩擦力达到上限时，夹角达到摩擦角 \(\varphi_m=\arctan f_s\)。</p>
+          <p>若只有一个粗糙接触面，主动力合力压向接触面，并能与全反力共线平衡，只要所需全反力方向在摩擦锥内，按比例放大主动力也不会使物块滑动。这叫<strong>自锁</strong>。实际还要检查是否脱离接触或倾覆。</p>
         </section>
 
         <section id="fr-42" class="doc-section">
           <h2>4.2 考虑摩擦时的物体平衡问题</h2>
-          <div data-block="formula">
-            \[
-            \text{平衡方程}+\ F_s\le f_sF_\mathrm N\ (\text{临界状态取等号})
-            \]
-          </div>
-          <p>摩擦力的方向与相对滑动趋势相反。常分析临界平衡状态，再由不等式确定平衡范围。</p>
-          <h3>课件要点</h3>
-          <ul>
-            <li>⑵ 除满足力系的平衡条件外，各处的摩擦力必须满足摩擦力的物理条件，即 F≤ Fmax=fsFN。若考虑的是摩擦临界状态，则变成加一个补充方程 F=fsFN</li>
-            <li>考虑摩擦的平衡问题的解法与没有摩擦的平衡问题基本上一样。其特点是：</li>
-            <li>⑴ 受力分析时应考虑摩擦力，摩擦力的方向与相对滑动的趋势方向相反（方向必须预先判定，算出来的必须为正值！）</li>
-            <li>⑶ 平衡问题的解一般是以不等式表示的一个范围，称为平衡范围</li>
-            <li>重量为 P 的物体置于斜面上，如图所示。已知物块与斜面之间的静摩擦因数 fs。问：</li>
-            <li>⑴ 斜面的倾角φ 增大到多少时（以φ1表示），物块将下滑？</li>
-          </ul>
-          <details data-block="example"><summary>例题 4-2-01</summary>
-            <p>⑵ 在φ&lt;φ1的情况下，须在物块上沿斜面至少施加多大的力FT 才能使物块下滑？</p>
-            <p>⑶ 欲使物体沿斜面向上滑动，须在物块上沿斜面至少施加多大的力FT？</p>
-            <p>解：⑴ 受力图为</p>
-            <p>考虑临界平衡状态，有</p>
-            <p>测静摩擦系数的方法！</p>
-            <p>⑵ 受力图为</p>
-            <p>⑶ 受力图为</p>
-            <p>考虑临界平衡状态有</p>
-            <p>如图所示的物块，若斜面的倾角大于φ1，而欲阻止物块下滑，问沿斜面至少须在物块上施加多大的力FT?</p>
-            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          <h3>1　先假设静止，再检查所需摩擦力</h3>
+          <p>斜面向右上方倾斜，倾角 \(\alpha\)。取沿斜面向上为正，法向朝外为正。物块重为 \(P\)，另施加平行斜面的有向力 \(T\)，向上为正。重力沿斜面向下的分量为 \(P\sin\alpha\)，压向斜面的分量为 \(P\cos\alpha\)。</p>
+          <p>假设物块保持静止。令 \(F\) 为静摩擦力沿斜面的<strong>有向分量</strong>，由两方向平衡得到</p>
+          <div data-block="formula">\[F_{\mathrm N}=P\cos\alpha,\qquad F=P\sin\alpha-T\]</div>
+          <p>若 \(F&gt;0\)，说明物块有下滑趋势，摩擦力朝上；若 \(F&lt;0\)，摩擦力朝下。将 \(|F|\le f_sF_{\mathrm N}\) 展开，得到平衡范围：</p>
+          <div data-block="formula">\[P(\sin\alpha-f_s\cos\alpha)\le T\le P(\sin\alpha+f_s\cos\alpha)\]</div>
+          <p>左端是即将下滑，右端是即将上滑。卡片中先固定倾角，只改拉力，观察在什么位置摩擦力改变方向。</p>
+          <iframe data-block="card" src="assets/interactive/incline-friction/index.html" title="斜面上的静摩擦力与临界平衡" loading="lazy"></iframe>
+          <p><strong>例 4-2　斜面上的三种临界情况</strong>　物块原先不受拉力。斜面升高到什么角度开始下滑？在更小的倾角下，分别需要沿斜面向下推、向上拉多大的力才达到滑动临界？</p>
+          <details data-block="example"><summary>展开思路与解答</summary>
+            <p><strong>不施外力。</strong>令临界下限为零，有 \(P\sin\alpha_1=f_sP\cos\alpha_1\)，所以 \(\alpha_1=\arctan f_s\)。这也给出了测量静摩擦因数的办法。</p>
+            <p><strong>向下推。</strong>若 \(\alpha&lt;\alpha_1\)，下限是负值。取其大小，所需推力为 \(P(f_s\cos\alpha-\sin\alpha)\)。重力已有一部分在帮忙。</p>
+            <p><strong>向上拉。</strong>拉力既要克服重力分量，又要克服朝下的极限摩擦力，故临界拉力为 \(P(\sin\alpha+f_s\cos\alpha)\)。若 \(\alpha&gt;\alpha_1\)，防止下滑的最小上拉力才是 \(P(\sin\alpha-f_s\cos\alpha)\)。</p>
           </details>
-          <details data-block="example"><summary>思考题 4-2-1</summary>
-            <p>自重P =1.0kN的物体放在水平支承面上，并分别如图(a)、(b)所示，受力F 作用。已知物块与水平支承面之间的静摩擦因数为fs=0.4。问在图示的两种情况下物块是否会滑动？</p>
-            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          <h3>2　梯子为什么不能放得太平</h3>
+          <figure data-block="figure" style="max-width:640px;margin:20px auto;text-align:center"><img src="assets/chapter4/ladder.svg" alt="图 4-1　光滑墙只提供水平推力。梯脚有向左滑出的趋势，因此地面摩擦力向右。" style="width:100%;height:auto"><figcaption>图 4-1　光滑墙只提供水平推力。梯脚有向左滑出的趋势，因此地面摩擦力向右。</figcaption></figure>
+          <p><strong>例 4-3　人能爬多高？</strong>　均质梯 AB 长 \(L\)，重 \(P\)，与水平地面夹角 \(\varphi\)。墙光滑，地面静摩擦因数为 \(f_s\)。人重 \(P_1\)，距梯脚 A 的沿梯距离为 \(s\)。求人能停留的范围。</p>
+          <details data-block="example"><summary>展开思路与解答</summary>
+            <p><strong>看整体。</strong>墙对梯顶的水平推力为 \(N_B\)。地面承担 \(N_A=P+P_1\)，水平摩擦力大小为 \(N_B\)。</p>
+            <p><strong>对 A 取矩。</strong>墙推力的力臂是梯顶高度，重力的力臂是水平距离。故 \(N_BL\sin\varphi=(PL/2+P_1s)\cos\varphi\)。</p>
+            <p>利用 \(N_B\le f_s(P+P_1)\)，得到 \(s\le L[f_s(P+P_1)\tan\varphi-P/2]/P_1\)。与 \(0\le s\le L\) 取交集。若算出的上限为负，梯脚处也不能保持这种平衡；若上限不小于 \(L\)，则全梯都满足条件。</p>
           </details>
-          <details data-block="example"><summary>思考题 4-2-2</summary>
-            <p>梯子AB 长为2a，重为P，其一端置于水平面上，另一端靠在铅垂墙上。设梯子与墙壁和梯子与地板的静摩擦因数均为fs。 问梯子与水平线所成的倾角φ多大时，梯子能处于平衡？</p>
-            <p><em>（图示与完整解答待补充，见课件。）</em></p>
-          </details>
-          <details data-block="example"><summary>例题 4-2-02</summary>
-            <p>解：梯子靠摩擦力才能保持平衡。A、B两处的摩擦力都达到最大值，梯子受力图为</p>
-            <p>结合(1)、(2)、(4)，易得</p>
-            <p>由(3)、(5)两式可得</p>
-            <p>结合摩擦角φm概念，即</p>
-            <p>因此，φ应满足的条件是：</p>
-            <p>由(6)式可解得</p>
-            <p>梯子AB 长为2a，重为P，其一端置于水平面上，另一端靠在光滑的铅垂墙上。设梯子与地板的静摩擦因数为fs , 求：(1) 已知梯子与水平线所成的倾角φ，为使梯子保持静止，问重为P1 的人活动范围多 大? (2) 倾角φ多大时，不论人在什么位置梯子都能处于平衡？</p>
-            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          <p><strong>拓展　墙也粗糙时，空梯的最小倾角有何变化？</strong>　无人时，若墙和地面的静摩擦因数均为 \(0&lt;f_s&lt;1\)，梯顶有沿墙下滑的趋势。</p>
+          <details data-block="example"><summary>展开思路与解答</summary>
+            <p>最小倾角对应两处同时达到滑动临界。地面摩擦向右，墙面摩擦向上。于是 \(N_B=f_sN_A\)，\(N_A+f_sN_B=P\)。</p>
+            <p>对 A 取矩得 \(N_B\sin\varphi+f_sN_B\cos\varphi=(P/2)\cos\varphi\)。代入得 \(\tan\varphi_{\min}=(1-f_s^2)/(2f_s)\)。与光滑墙时的 \(1/(2f_s)\) 相比，墙面向上的摩擦力降低了所需的最小倾角。</p>
           </details>
         </section>
 
         <section id="fr-43" class="doc-section">
           <h2>4.3 滚动摩阻的概念</h2>
-          <div data-block="formula">
-            \[
-            0\le M_f\le M_{\max}=\delta F_\mathrm N
-            \]
-          </div>
-          <p>\(\delta\) 为滚动摩阻系数，具有长度量纲。由于 \(\delta/r\) 通常远小于 \(f_s\)，使物体滚动比使它滑动省力得多。</p>
-          <h3>课件要点</h3>
-          <ul>
-            <li>一切物体的表面都具有不同程度的粗糙度，当一物体沿接触面相对于另一物体运动或有运动趋势时，由于接触面间的凹凸不平，就产生了阻碍相对运动或运动趋势的阻力，这种阻力称为摩擦力。</li>
-            <li>两物体间存在相对滑动运动或滑动趋势时，称为滑动摩擦；存在相对滚动运动或滚动趋势时，称为滚动摩擦。两物体相对保持静止，仅有相对运动趋势的摩擦，称为静摩擦；两物体间有相对运动时的摩擦，称为动摩擦。</li>
-            <li>本章主要介绍静滑动摩擦，且只讨论干摩擦（库伦摩擦）问题，研究包含静滑动摩擦的平衡问题；最后简单介绍滚动摩阻概念。</li>
-            <li>滚阻力偶和滚阻力偶矩</li>
-            <li>设一半径为r的滚子静止地放在水平面上，滚子重为P。在滚子的中心作用一较小的水平力Q。</li>
-            <li>滚子的受力图为</li>
-            <li>滚子与支承面，实际上不是刚体，在压力作用下，它们都会发生微小变形。</li>
-            <li>真实的反作用力是分布不均匀的分布力。设反作用力的合力为R，并作用于B点。滚子在力P , Q与R作用规则下处于平衡状态。</li>
-            <li>将力 R 沿水平与竖直两个方向分解，则水平分力即为摩擦力F，竖直分力即为法向反力N。</li>
-            <li>由于物体变形，力N向前偏移一微小距离e。</li>
-            <li>滚阻力偶产生的原因</li>
-            <li>滚动摩擦定律</li>
-            <li>滚阻力偶矩的最大值与法向反力成正比。</li>
-            <li>将力F与N向A点简化，得到作用于A点的力 N与F，另外还得到一附加力偶。其力偶矩为M = Ne，即阻止滚子滚动的滚阻力偶。力F平移产生的附加力偶很小，一般忽略。</li>
-          </ul>
+          <h3>1　为什么滚轮比滑块容易推动</h3>
+          <p>滚轮和地面会发生微小变形，接触不是理想的一个点。若轮子有向右滚动的趋势，法向压力的合力可向前偏移距离 \(e\)。把它移回名义接触点，需补上一个阻碍滚动的力偶，大小为 \(M_f=F_{\mathrm N}e\)。</p>
+          <div data-block="formula">\[0\le M_f\le M_{\max}=\delta F_{\mathrm N}\]</div>
+          <p>\(\delta\) 代表最大偏移量，单位为长度。它与无量纲的静摩擦因数 \(f_s\) 不同。若水平力 \(Q\) 通过半径为 \(r\) 的轮心，绕名义接触点取矩，达到滚动临界时有 \(Qr=\delta F_{\mathrm N}\)。</p>
+          <p><strong>例 4-4　先滚还是先滑？</strong>　滚轮重 1000 N，半径 100 mm，\(\delta=1\,\mathrm{mm}\)，\(f_s=0.3\)。从静止开始逐渐增大水平轮心推力。</p>
+          <details data-block="example"><summary>展开思路与解答</summary>
+            <p>即将滚动所需的推力为 \(1000\times1/100=10\,\mathrm N\)。即将滑动的推力为 \(0.3\times1000=300\,\mathrm N\)。两者比较，先发生滚动。</p>
+            <p>若地面特别光滑，使 \(f_s&lt;\delta/r\)，则可能先滑动。是否滚动需比较两种临界值，不能只凭外形判断。</p>
+          </details>
+          <h3>本章自检</h3>
+          <div data-block="note"><p>遇到摩擦问题，先问相对滑动趋势朝哪边，再求平衡所需的摩擦力，最后比较上限。只有明确即将滑动的接触处，才能直接取等号。</p></div>
           <div class="chapter-next"><a href="chapter3-plane-general.html">回顾第 3 章</a><a href="chapter5-space.html#sp-chapter-intro">进入第 5 章：空间力系和重心</a><a href="#fr-chapter-intro">返回本章开头</a></div>
         </section>
       </article>

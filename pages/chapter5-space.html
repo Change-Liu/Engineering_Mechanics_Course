@@ -53,210 +53,116 @@
         <section id="sp-chapter-intro" class="doc-section doc-hero">
           <p class="chapter-label">第 5 章 · 空间力系和重心</p>
         </section>
-        <div data-block="note"><p><strong>说明：</strong>本章暂按课件内容整理出框架：每节先给出重点公式，再列出课件要点、例题题目和思考题。插图、互动卡片和例题详解将在审阅后逐步补充。</p></div>
+        <div data-block="note"><p>吊起一块钢板，要先知道绳索在空间中朝哪个方向，再看它会让钢板绕哪根轴转动。最后把问题反过来：如果只用一个吊点，应该把它放在哪里，钢板才不会向一侧倾斜？</p></div>
+
         <section id="sp-51" class="doc-section">
           <h2>5.1 空间汇交力系的合成与平衡</h2>
-          <div data-block="formula">
-            \[
-            F_x=F\sin\gamma\cos\varphi,\ F_y=F\sin\gamma\sin\varphi,\ F_z=F\cos\gamma;\qquad\text{平衡：}\ \sum F_x=\sum F_y=\sum F_z=0
-            \]
-          </div>
-          <h3>课件要点</h3>
-          <ul>
-            <li>空间力沿坐标轴的分解与投影</li>
-            <li>1. 直接投影法</li>
-            <li>2. 间接（二次）投影法</li>
-            <li>注意：力在轴上的投影是代数量，而力在平面上的投影是矢量。</li>
-            <li>当力F在坐标轴上的3个投影Fx、 Fy、 Fz确定后，力F的大小和方位也确定了，即</li>
-            <li>cosα、cosβ、cosγ称为力F的方向余弦。</li>
-            <li>1. 几何法：空间汇交力系的合力为各力的矢量和，即</li>
-            <li>合力FR通过它们的交点。</li>
-            <li>空间汇交力系的合成</li>
-            <li>2. 解析法：合力投影定理</li>
-            <li>合力在某一轴上的投影，等于力系中所有各力在同一轴上的投影的代数和。</li>
-            <li>从而合力的大小和方位也就确定了。</li>
-            <li>空间汇交力系平衡的必要与充分条件：力系的合力为零，即</li>
-            <li>可得空间汇交力系的平衡方程</li>
-            <li>空间汇交力系平衡的充分必要条件：力系中所有各力在三个坐标轴上投影的代数和分别为零。</li>
-            <li>空间汇交力系的平衡</li>
-            <li>重力为P的矩形板由绳索BA、CA、DA悬挂于水平位置，已知P=1kN，板的尺寸如图，试求各绳索的拉力。</li>
-          </ul>
-          <details data-block="example"><summary>例题 5-1-01</summary>
-            <p>解：以板BCD为研究对象，画受力图，然后列平衡方程</p>
-            <p>在计算3个未知力的方向余弦后，由以上三式解得</p>
-            <p>图示起重三脚架，重物重量为20kN，三杆各长为2.5m，AO=BO =CO=1.5m。杆的重量不计。求各杆的所受的力。</p>
-            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          <h3>1　用两点坐标确定绳索方向</h3>
+          <p>绳索从 A 拉向 B。若只写出两个端点的坐标差，就得到了方向，却还没有得到力。把坐标差除以绳长，得到长度为 1 的方向向量；再乘拉力大小 \(T\)，才是绳对 A 的力。</p>
+          <div data-block="formula">\[\boldsymbol e_{AB}=\frac{\boldsymbol r_B-\boldsymbol r_A}{|\boldsymbol r_B-\boldsymbol r_A|},\qquad \boldsymbol F_A=T\boldsymbol e_{AB}\]</div>
+          <p>单位向量的三个分量正是方向余弦，其平方和等于 1。空间汇交力系的合力等于各力的矢量和。对汇交点取矩时各力矩均为零，平衡只需满足三个投影条件：</p>
+          <div data-block="formula">\[\sum F_x=0,\qquad\sum F_y=0,\qquad\sum F_z=0\]</div>
+          <p><strong>例 5-1　斜绳的三个分量</strong>　绳端 A 在原点，另一端 B 的坐标为 \((3,-4,12)\,\mathrm m\)。绳的拉力为 260 N。求绳对 A 的力。</p>
+          <details data-block="example"><summary>展开思路与解答</summary>
+            <p>绳长为 \(\sqrt{3^2+(-4)^2+12^2}=13\,\mathrm m\)。所以拉力为 \(260(3,-4,12)/13=(60,-80,240)\,\mathrm N\)。负的第二分量说明绳把 A 拉向 \(y\) 减小的一侧。</p>
+            <p>检查：三个分量平方和开根号等于 260 N。若求绳对 B 的力，要把整个矢量反向。</p>
           </details>
-          <details data-block="example"><summary>例题 5-1-02</summary>
-            <p>解：销钉D的受力图为</p>
-            <p>其中角度θ求得后，由上3方程易解得</p>
-            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          <p><strong>例 5-2　三脚架的受压杆</strong>　把课件中的三脚架简化为对称布置。三脚在同一圆周上相隔 120°，半径 1.5 m。顶铰位于圆心正上方，三杆长均为 2.5 m，顶铰悬挂 20 kN 重物。忽略杆重。</p>
+          <details data-block="example"><summary>展开思路与解答</summary>
+            <p>顶铰高度为 \(\sqrt{2.5^2-1.5^2}=2\,\mathrm m\)。对称性使三杆的水平分量抵消，各杆轴力大小相同，记为 \(N\)。</p>
+            <p>每根杆沿竖向的分量为 \(N(2/2.5)\)，故 \(3N(2/2.5)=20\,\mathrm{kN}\)，得 \(N=8.33\,\mathrm{kN}\)。各杆必须把顶铰向上推，故均受压。</p>
           </details>
         </section>
 
         <section id="sp-52" class="doc-section">
           <h2>5.2 力对点之矩与力对轴之矩</h2>
-          <div data-block="formula">
-            \[
-            \boldsymbol M_O(\boldsymbol F)=\boldsymbol r\times\boldsymbol F,\qquad M_z(\boldsymbol F)=M_O(\boldsymbol F_{xy})=xF_y-yF_x,\qquad\left[\boldsymbol M_O(\boldsymbol F)\right]_z=M_z(\boldsymbol F)
-            \]
-          </div>
-          <p>力对轴之矩：力与轴平行或相交时为零。力对点之矩矢在通过该点的某轴上的投影，等于力对该轴之矩。</p>
-          <h3>课件要点</h3>
-          <ul>
-            <li>力对点的矩</li>
-            <li>力 对O点的矩矢量表示为</li>
-            <li>力矩的方位用右手螺旋法则：四个手指顺着力 使物体转动的方向，大拇指指向为 的方向。力矩是定位矢量。</li>
-            <li>力对于任一轴之矩，等于力在垂直于该轴平面上的投影对于轴与平面的交点之矩。</li>
-            <li>力与轴相交或与轴平行（力与轴在同一平面内），力对该轴的矩为零。</li>
-            <li>力对轴之矩</li>
-            <li>力矩关系定理：力对于任一点之矩矢在通过该点的任一轴上的投影等于力对于该轴之矩。</li>
-            <li>力对点的矩与力对轴的矩的关系</li>
-            <li>力 对O点的矩：</li>
-            <li>如图所示，试求: (1) 力 F 对点 B 之矩 ； (2) 对轴 AB 之矩 (3) 以及 对轴 BE 之矩 。</li>
-          </ul>
-          <details data-block="example"><summary>思考题 5-2-1</summary>
-            <p>(2) 将F分解为在平面ACBE 内和垂直于此平面的分量；</p>
-            <p>(3) 将力F分解为AC和BD方向。</p>
-            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          <h3>1　对点求矢量，对轴求投影</h3>
+          <p>推门时，绕铰链轴的转动才是开门所需要的效果。即便力对铰链上的某一点有矩，若该矩在铰链轴上的投影为零，它也不能使门绕轴打开。</p>
+          <p>从矩心 O 指向力作用点 A 的位置向量为 \(\boldsymbol r\)。按右手定则，从 \(\boldsymbol r\) 的方向向 \(\boldsymbol F\) 的方向弯曲四指，拇指所指为力矩方向。若指定轴通过 O，且正向单位向量为 \(\boldsymbol e\)，则</p>
+          <div data-block="formula">\[\boldsymbol M_O=\boldsymbol r\times\boldsymbol F,\qquad M_{\mathrm{轴}}=\boldsymbol e\cdot\boldsymbol M_O\]</div>
+          <p>对 \(z\) 轴有 \(M_z=xF_y-yF_x\)。只需看力在垂直该轴的平面内的投影。力与轴平行，或作用线与轴相交时，对该轴的矩为零。</p>
+          <figure data-block="figure" style="max-width:640px;margin:20px auto;text-align:center"><img src="assets/chapter5/door.svg" alt="图 5-1　从门轴上方俯视：只有垂直于门板的水平分力能使门绕竖轴转动。" style="width:100%;height:auto"><figcaption>图 5-1　从门轴上方俯视：只有垂直于门板的水平分力能使门绕竖轴转动。</figcaption></figure>
+          <p><strong>例 5-3　门把手受到斜推力</strong>　令门轴为 \(z\) 轴，取同把手等高的轴上点为 O。把手位置 \(\boldsymbol r=(0.8,0,0)\,\mathrm m\)，施力 \(\boldsymbol F=(10,30,-20)\,\mathrm N\)。</p>
+          <details data-block="example"><summary>展开思路与解答</summary>
+            <p>叉积给出 \(\boldsymbol M_O=(0,16,24)\,\mathrm{N\cdot m}\)，所以绕门轴的力矩是 \(24\,\mathrm{N\cdot m}\)，不是力矩矢量的模。</p>
+            <p>向下的 20 N 使铰链承受额外作用，但不贡献 \(M_z\)。沿门板的 10 N 分量作用线通过 O，对 O 也没有矩。</p>
           </details>
         </section>
 
         <section id="sp-53" class="doc-section">
           <h2>5.3 空间力偶系的合成与平衡</h2>
-          <div data-block="formula">
-            \[
-            \boldsymbol M=\boldsymbol r_{BA}\times\boldsymbol F,\qquad \boldsymbol M=\sum\boldsymbol M_i,\qquad\text{平衡：}\ \sum\boldsymbol M_i=\boldsymbol 0
-            \]
-          </div>
-          <p>空间力偶矩是自由矢量，其作用效果取决于力偶矩的大小、力偶作用面的方位和转向。</p>
-          <h3>课件要点</h3>
-          <ul>
-            <li>⑶ 作用面：力偶作用面</li>
-            <li>⑴ 大小：力与力偶臂的乘积</li>
-            <li>⑵ 方向：转动方向</li>
-            <li>力偶矩矢的概念</li>
-            <li>力偶矩矢 是个自由矢量！</li>
-            <li>作用面平行的两个力偶，若其力偶矩大小相等，转向相同，则两力偶等效（即力偶矩矢完全相同）。</li>
-            <li>空间力偶的等效定理</li>
-            <li>空间力偶系可合成为一合力偶，则该合力偶矩矢等于力偶系中所有各力偶矩矢的矢量和。</li>
-            <li>空间力偶系平衡的充要条件：该力偶系中所有的各力偶矩矢的矢量和为零 。即</li>
-            <li>空间力偶系的合成</li>
-            <li>空间力偶系的平衡</li>
-          </ul>
+          <h3>1　不同平面的力偶如何相加</h3>
+          <p>力偶的两个力等大反向，所以合力为零。设 \(\boldsymbol F\) 作用于 A，\(-\boldsymbol F\) 作用于 B。对 B 取矩即可求出整个力偶的矩。换矩心不影响它的大小与方向，因此力偶矩是自由矢量。</p>
+          <div data-block="formula">\[\boldsymbol M=\overrightarrow{BA}\times\boldsymbol F,\qquad \boldsymbol M_{\mathrm R}=\sum_i\boldsymbol M_i\]</div>
+          <p>先用右手定则确定每个力偶矩的方向，再逐分量相加。只有三个方向的力偶矩分量和同时为零，空间力偶系才平衡。</p>
+          <p><strong>例 5-4　大小相等的两个力偶能抵消吗？</strong>　一个力偶矩沿 \(+x\) 方向，另一个沿 \(+z\) 方向，均为 6 N·m。</p>
+          <details data-block="example"><summary>展开思路与解答</summary>
+            <p>两者方向垂直，合力偶矩为 \((6,0,6)\,\mathrm{N\cdot m}\)，大小为 \(6\sqrt2\,\mathrm{N\cdot m}\)。若要平衡，应再加 \((-6,0,-6)\,\mathrm{N\cdot m}\) 的力偶矩。</p>
+            <p>平面问题能直接用正负号相加，是因为所有力偶矩都沿同一条轴的正向或负向。</p>
+          </details>
         </section>
 
         <section id="sp-54" class="doc-section">
           <h2>5.4 空间任意力系的简化·主矢与主矩</h2>
-          <div data-block="formula">
-            \[
-            \boldsymbol F_\mathrm R'=\sum\boldsymbol F_i,\qquad \boldsymbol M_O=\sum\boldsymbol M_O(\boldsymbol F_i)
-            \]
-          </div>
-          <h3>课件要点</h3>
-          <ul>
-            <li>力线平移定理: 作用于刚体上的任一力，可平移至刚体的任意一点, 但必须附加一力偶，其力偶矩矢等于力对于指定点之矩矢。</li>
-            <li>空间任意力系向一点的简化</li>
-            <li>空间任意力系向任一点简化的结果：一般可得到一个力和一个力偶，该力作用于简化中心，是力系各个力的矢量和，称为力系的主矢，该力偶的力偶矩矢等于力系所有力对于简化中心力矩的矢量和，称为力系的主矩。</li>
-            <li>空间任意力系最终的最简简化结果分析：</li>
-            <li>空间力系为平衡力系</li>
-            <li>一个合力偶，与简化中心无关</li>
-            <li>最后结果为一个合力</li>
-            <li>进一步简化为一个合力</li>
-            <li>进一步简化为力螺旋</li>
-            <li>空间任意力系简化结果分析：</li>
-            <li>若空间任意力系可以合成为一个合力时，则其合力对于任一点或轴之矩，等于力系中各力对于同一点或同一轴之矩的矢量和或代数和 。</li>
-            <li>空间力系的合力矩定理</li>
-            <li>前提或条件：</li>
-            <li>①空间铰链：</li>
-            <li>②径向轴承：</li>
-            <li>③径向止推轴承：</li>
-            <li>④空间固定端：</li>
-          </ul>
+          <h3>1　空间中的力和力偶能否合成一个力</h3>
+          <p>选 O 为简化中心，先对各力求和，再把各力对 O 的矩与所有外加力偶矩相加。前者为主矢 \(\boldsymbol R\)，后者为主矩 \(\boldsymbol M_O\)。</p>
+          <div data-block="formula">\[\boldsymbol R=\sum_i\boldsymbol F_i,\qquad\boldsymbol M_O=\sum_i \boldsymbol r_i\times\boldsymbol F_i+\sum_j\boldsymbol M_j\]</div>
+          <p>若主矢为零，主矩也为零则平衡，否则只剩一个力偶。若主矢非零，要看主矩是否有沿主矢的分量。移动一个力所产生的附加矩永远垂直于该力，因此能通过改变作用线消去的，只有主矩中垂直于主矢的部分。</p>
+          <p><strong>例 5-5　拧紧螺钉时还有轴向压力</strong>　螺丝刀沿 \(z\) 轴向下压 100 N，同时施加绕 \(z\) 轴的 2 N·m 力偶。能否把压力向旁边移一点来代替这个力偶？</p>
+          <details data-block="example"><summary>展开思路与解答</summary>
+            <p>不能。竖向力无论移到哪里，其对 \(z\) 轴的矩都为零。最终必须保留一个力和一个与它共轴的力偶，称为力螺旋。</p>
+            <p>若力偶改为绕水平轴，则它与竖向力垂直，选对偏移方向后，用 \(2/100=0.02\,\mathrm m\) 的偏心距离即可产生相同力矩。</p>
+          </details>
         </section>
 
         <section id="sp-55" class="doc-section">
           <h2>5.5 空间任意力系的平衡</h2>
-          <div data-block="formula">
-            \[
-            \sum F_x=\sum F_y=\sum F_z=0,\qquad \sum M_x=\sum M_y=\sum M_z=0
-            \]
-          </div>
-          <p>空间任意力系有 6 个独立的平衡方程。</p>
-          <h3>课件要点</h3>
-          <ul>
-            <li>空间任意力系平衡的充分必要条件：该力系对任意一点的主矢和主矩分别为零。</li>
-            <li>在直角坐标系下, 空间任意力系平衡时有6个独立的方程：</li>
-            <li>即: 空间任意力系平衡时，力系中所有力在任意轴上投影的代数和为零，对任意轴的矩的代数和为零。</li>
-          </ul>
+          <h3>1　六个方程怎样用</h3>
+          <p>一般空间刚体有三个移动自由度和三个转动自由度。平衡时，主矢与主矩必须同时为零。对三个相互垂直的坐标轴写成分量：</p>
+          <div data-block="formula">\[\begin{aligned}\sum F_x&=0,&\sum F_y&=0,&\sum F_z&=0,\\\sum M_x&=0,&\sum M_y&=0,&\sum M_z&=0.\end{aligned}\]</div>
+          <p>取矩轴尽量穿过未知力的作用点，或与未知力平行。若所有外力都竖直，只有竖向投影和两个水平轴的力矩方程有用，其余三式自动成立。</p>
+          <p><strong>例 5-6　三点支承的平台</strong>　水平平台的三个支点为 A(0,0)、B(4,0)、C(0,3)，坐标单位为 m，反力都竖直。平台自重忽略，在 (1,1) 处放下 12 kN 重物。求三个支点承担的力。</p>
+          <details data-block="example"><summary>展开思路与解答</summary>
+            <p>过 A 沿 \(x\) 轴取矩，A 和 B 的反力都不参与，\(3C_z-12\times1=0\)，得 \(C_z=4\,\mathrm{kN}\)。</p>
+            <p>过 A 沿 \(y\) 轴取矩，\(-4B_z+12\times1=0\)，得 \(B_z=3\,\mathrm{kN}\)。竖向平衡给出 \(A_z=12-4-3=5\,\mathrm{kN}\)。</p>
+            <p>若支点只能向上托住平台，算出负反力意味着该支点无法按假设保持接触，不能简单把负号删掉。</p>
+          </details>
         </section>
 
         <section id="sp-56" class="doc-section">
           <h2>5.6 重心和形心的坐标公式</h2>
-          <div data-block="formula">
-            \[
-            x_C=\frac{\sum P_ix_i}{\sum P_i},\qquad x_C=\frac{\int_Ax\,\mathrm dA}{A}=\frac{S_y}{A}\ (\text{平面图形形心})
-            \]
-          </div>
-          <p>匀质物体的重心与形心重合。\(S_y=\int_Ax\,\mathrm dA\) 为图形对 \(y\) 轴的静矩。</p>
-          <h3>课件要点</h3>
-          <ul>
-            <li>右图物体的重力为P。把物体看成由无数个微元体ci组成，每个微元体受到的重力为Pi。则， P是所有这些平行力Pi的合力。即有</li>
-            <li>重心坐标的一般公式</li>
-            <li>由合力矩定理，对 y 轴取矩，有</li>
-            <li>合力 P 的作用线通过物体的重心，因而</li>
-            <li>物体容重  是常量 （= g， 是密度， g是重力加速度），则</li>
-            <li>对于均质的物体，其重心与形心的位置是重合的。上式也是求物体形心位置的公式。</li>
-            <li>均质物体的重心坐标公式</li>
-            <li>此为曲面图形的形心公式。</li>
-            <li>对于均质等厚的曲面薄板，设板厚为 ，曲面面积为S。则有</li>
-            <li>均质等厚曲面板的重心</li>
-            <li>此亦为平面图形的形心公式。</li>
-            <li>对于均质等厚的薄板，设板厚为 ，则有</li>
-            <li>均质等厚薄板的重心和平面图形的形心</li>
-            <li>此亦为曲线图形的形心公式。</li>
-            <li>对于均质等面积的曲线，设其面积为A ，曲线长度为l。则有</li>
-            <li>均质等面积曲线的重心</li>
-          </ul>
+          <h3>1　找一个点，让它代表所有小块的重量</h3>
+          <p>在均匀重力场中，把物体分成许多小块。每一块重 \(P_i\)，坐标为 \((x_i,y_i,z_i)\)。让总重对各轴的力矩等于各小块重力矩之和，便能求出重心坐标。竖直重力对竖轴的矩恒为零，要找高度还得改变物体姿态或使用质量分布信息。</p>
+          <div data-block="formula">\[x_C=\frac{\sum_i P_i x_i}{\sum_iP_i},\quad y_C=\frac{\sum_i P_i y_i}{\sum_iP_i},\quad z_C=\frac{\sum_i P_i z_i}{\sum_iP_i}\]</div>
+          <p><strong>形心</strong>只和形状有关。若薄板厚度、密度处处相同，小块重量与面积成正比，权重就可以由重力换成面积。细线用长度加权，均质实体用体积加权。</p>
+          <div data-block="formula">\[x_C=\frac{\int_A x\,\mathrm dA}{A},\qquad y_C=\frac{\int_A y\,\mathrm dA}{A}\]</div>
+          <p><strong>例 5-7　重心为什么不在几何中心？</strong>　长 2 m 的矩形板由左右各 1 m 长、等宽等厚的两块材料拼成。右块密度是左块的两倍。</p>
+          <details data-block="example"><summary>展开思路与解答</summary>
+            <p>两部分形心距左端分别为 0.5 m 和 1.5 m。整板几何形心距左端 1 m，但重心距左端 \((1\times0.5+2\times1.5)/3=1.167\,\mathrm m\)，偏向较重的一侧。</p>
+          </details>
         </section>
 
         <section id="sp-57" class="doc-section">
           <h2>5.7 确定重心和形心位置的具体方法</h2>
-          <p>对称法（形心在对称轴、对称面上）、组合法（分割法；挖去部分按负面积计算）、积分法，以及悬挂法、称重法等实验方法。</p>
-          <h3>课件要点</h3>
-          <ul>
-            <li>主要有4种方法：</li>
-            <li>1. 对于均质物体，则有</li>
-            <li>2. 平面图形，则</li>
-            <li>求半径为R的半圆的形心位置。</li>
-            <li>解：建立如图所示坐标系，则</li>
-          </ul>
-          <details data-block="example"><summary>例题 5-7-01</summary>
-            <p>求半径为R，圆心角为2 的均质圆弧线的重心。</p>
-            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          <h3>1　先用对称性，再决定分割还是挖去</h3>
+          <p>若图形有一条对称轴，形心一定在轴上。若有两条不同的对称轴，交点就是形心。遇到组合截面，把它分成不重叠的简单图形；孔洞按负面积计入，分子中的面积矩也要一起减掉。</p>
+          <p><strong>例 5-8　开孔后形心向哪边移动？</strong>　120 mm 宽、80 mm 高的均质矩形薄板，在距左边 90 mm、距底边 40 mm 处开一个半径 15 mm 的圆孔。</p>
+          <details data-block="example"><summary>展开思路与解答</summary>
+            <p>矩形形心为 (60,40)，孔心为 (90,40)。上下对称，故 \(y_C=40\,\mathrm{mm}\)。横坐标为 \(x_C=(9600\times60-225\pi\times90)/(9600-225\pi)\approx57.62\,\mathrm{mm}\)。</p>
+            <p>右边去掉了一部分面积，形心应向左移。若算到 60 mm 以右，先检查孔洞的符号。</p>
           </details>
-          <details data-block="example"><summary>例题 5-7-02</summary>
-            <p>当物体或平面图形由几个基本部分组成，而每个组成部分的重心或形心的位置又已知时，可分别利用它们已知的重心或形心来求整体的重心或形心位置。</p>
-            <p>平面图形的静矩（面积的一次矩）</p>
-            <p>注意：应用了平面图形形心的公式</p>
-            <p>则对右面的图形（A=A1+A2 ）</p>
-            <p>以薄板为例，两条铅垂线的交点即为重心C的位置。</p>
-            <p>对较笨重的物体，如汽车、飞机，由不同材料且几何形状复杂的组件构成，其重心测定常采用这种法。</p>
-            <p>解法1：将角钢分割成两个矩形，分别用1和2表示。各部分的面积和形心分别为</p>
-            <p>由组合法，得</p>
-            <p>用组合法求图示角钢图形的形心。</p>
-            <p><em>（图示与完整解答待补充，见课件。）</em></p>
+          <p>将圆孔从右侧移向左侧，再加大孔径。观察形心何时与原中心重合，何时落在孔内。形心是面积的加权平均位置，不要求那里一定有材料。</p>
+          <iframe data-block="card" src="assets/interactive/offset-centroid/index.html" title="调整圆孔位置和大小，观察形心移动" loading="lazy"></iframe>
+          <h3>2　同一个半圆，弧线和面为何不同</h3>
+          <p><strong>例 5-9　半圆面与半圆弧</strong>　半径为 \(R\) 的上半圆，圆心在原点。均质薄片与只沿圆弧布置的均质细丝，哪个重心更高？</p>
+          <details data-block="example"><summary>展开思路与解答</summary>
+            <p>两者都关于 \(y\) 轴对称。对半圆面，取高度为 \(y\) 的水平细条，宽 \(2\sqrt{R^2-y^2}\)。面积矩为 \(\int_0^R2y\sqrt{R^2-y^2}\,\mathrm dy=2R^3/3\)。除以半圆面积 \(\pi R^2/2\)，得 \(y_C=4R/(3\pi)\)。</p>
+            <p>对圆弧，取角度从 0 到 \(\pi\)，弧长微元为 \(R\,\mathrm d\theta\)，高度为 \(R\sin\theta\)。积分得 \(y_C=\int_0^\pi R^2\sin\theta\,\mathrm d\theta/(\pi R)=2R/\pi\)。圆弧的重心更高，因为弧线不包含内部靠近直径的材料。</p>
           </details>
-          <details data-block="example"><summary>例题 5-7-03</summary>
-            <p>解法2：将角钢看成一个大矩形减去一个小矩形，分别用1和2表示。各部分的面积和形心分别为</p>
-            <p>该法称为组合法中的负面积法。</p>
-            <p>求图示的机床质心位置（重2500N）。当机床水平放置时，A处称上读数为1750N；当 θ=20º 时，秤上的读数为1500N。</p>
-            <p><em>（图示与完整解答待补充，见课件。）</em></p>
-          </details>
-          <details data-block="example"><summary>思考题 5-7-1</summary>
-            <p>书面作业：p136</p>
-            <p><em>（图示与完整解答待补充，见课件。）</em></p>
-          </details>
+          <h3>3　形状不规则时怎样实测</h3>
+          <p>将薄板从一点自由悬挂，静止后其重心必在悬点的铅垂线上，否则重力会产生转矩。换一个悬点再画一条铅垂线，两线交点就是重心。对难以悬挂的重型设备，则可测支点反力，利用力矩平衡反推重心投影。</p>
+          <h3>本章自检</h3>
+          <div data-block="note"><p>求力时用方向向量，求力矩时用叉积，求绕指定轴的转动效果时再作投影。计算重心或形心之前，先判断问题中应该用重量、面积还是长度作权重。</p></div>
           <div class="chapter-next"><a href="chapter4-friction.html">回顾第 4 章</a><a href="chapter6-axial.html#ax-chapter-intro">进入第 6 章：拉伸和压缩</a><a href="#sp-chapter-intro">返回本章开头</a></div>
         </section>
       </article>

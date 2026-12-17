@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>轴力图：哪一段由拉变压？</title><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script></head>
+<body><main>
+<h3>轴力图：哪一段由拉变压？</h3><p>C 端始终向右拉 20 kN。试把 B 处的力调到 20 kN，再向两侧改变。</p>
+<div><label for="slider">B 处向左的力 P（kN）</label><input id="slider" type="range" min="0" max="40" step="1" value="30"><output id="value" for="slider"></output><button type="button" id="reset">复位</button></div>
+<svg id="diagram" role="img" viewBox="0 0 550 251" aria-label="轴力图：哪一段由拉变压？"></svg>
+<output id="result" for="slider" aria-live="polite"></output>
+</main></body></html>

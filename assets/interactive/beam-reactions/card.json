@@ -1,0 +1,12 @@
+{
+  "name": "beam-reactions",
+  "title": "荷载在哪一端，哪一端就承担得更多吗？",
+  "version": 1,
+  "entry": "index.html",
+  "needsMathJax": false,
+  "files": [
+    "index.html",
+    "script.js",
+    "styles.css"
+  ]
+}

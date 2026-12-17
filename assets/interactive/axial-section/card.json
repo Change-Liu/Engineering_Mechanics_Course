@@ -1,0 +1,12 @@
+{
+  "name": "axial-section",
+  "title": "轴力图：哪一段由拉变压？",
+  "version": 1,
+  "entry": "index.html",
+  "needsMathJax": false,
+  "files": [
+    "index.html",
+    "script.js",
+    "styles.css"
+  ]
+}

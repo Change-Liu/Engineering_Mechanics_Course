@@ -1,0 +1,12 @@
+{
+  "name": "wrench-moment",
+  "title": "扳手的施力方向",
+  "version": 1,
+  "entry": "index.html",
+  "needsMathJax": false,
+  "files": [
+    "index.html",
+    "script.js",
+    "styles.css"
+  ]
+}

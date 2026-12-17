@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>静摩擦力会改变方向吗？</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<main>
+<header><h1>静摩擦力会改变方向吗？</h1><button id="reset" type="button">复位</button></header>
+<div class="grid">
+<div>
+<label for="alpha"><span class="label">倾角 α<span id="alphaVal"></span></span><input id="alpha" type="range" min="0" max="45" step="1" value="20" data-unit="°"></label>
+<label for="pull"><span class="label">沿斜面向上拉力<span id="pullVal"></span></span><input id="pull" type="range" min="0" max="120" step="1" value="30" data-unit=" N"></label>
+<label for="mu"><span class="label">静摩擦因数<span id="muVal"></span></span><input id="mu" type="range" min="0" max="0.8" step="0.05" value="0.4" data-unit=""></label>
+</div>
+<svg id="fig" viewBox="0 0 440 260" role="img" aria-label="静摩擦力会改变方向吗？示意图"></svg>
+</div>
+<dl aria-live="polite">
+<div><dt>法向反力</dt><dd id="normal"></dd></div>
+<div><dt>平衡所需摩擦力</dt><dd id="need"></dd></div>
+<div><dt>静摩擦力上限</dt><dd id="limit"></dd></div>
+</dl>
+<p id="note"></p>
+</main>
+</body>
+</html>

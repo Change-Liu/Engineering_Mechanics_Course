@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开孔以后，形心移向哪边？</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<main>
+<header><h1>开孔以后，形心移向哪边？</h1><button id="reset" type="button">复位</button></header>
+<div class="grid">
+<div>
+<label for="hole"><span class="label">孔心距左边<span id="holeVal"></span></span><input id="hole" type="range" min="25" max="95" step="1" value="90" data-unit=" mm"></label>
+<label for="radius"><span class="label">孔半径<span id="radiusVal"></span></span><input id="radius" type="range" min="0" max="24" step="1" value="15" data-unit=" mm"></label>
+</div>
+<svg id="fig" viewBox="0 0 440 260" role="img" aria-label="开孔以后，形心移向哪边？示意图"></svg>
+</div>
+<dl aria-live="polite">
+<div><dt>剩余面积</dt><dd id="area"></dd></div>
+<div><dt>形心横坐标</dt><dd id="xc"></dd></div>
+<div><dt>相对原中心偏移</dt><dd id="shift"></dd></div>
+</dl>
+<p id="note"></p>
+</main>
+</body>
+</html>

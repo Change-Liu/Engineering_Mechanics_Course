@@ -1,0 +1,17 @@
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#263b3a;font:16px/1.55 "Microsoft YaHei","PingFang SC",sans-serif}
+main{max-width:1000px;margin:auto;padding:16px;border:1px solid #cbded8;border-radius:7px}
+header,.label{display:flex;align-items:center;justify-content:space-between;gap:.4em;flex-wrap:wrap}
+h1{margin:0;color:#2d5873;font-size:17px}
+button{padding:5px 14px;font:inherit;font-size:14px;color:#20675f;border:1px solid #b2cbd0;background:#fff;border-radius:5px;cursor:pointer}
+button:hover{background:#e2f1ef}
+label{display:block;margin:10px 0}
+.label span{color:#00756e;font-weight:600}
+input{width:100%;margin:4px 0;padding:4px 0;accent-color:#177ca5;cursor:pointer}
+.grid{display:grid;grid-template-columns:minmax(180px,.8fr) minmax(0,1.6fr);align-items:center;gap:15px}
+svg{display:block;width:100%;font-size:18px}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:8px;margin:.5em 0 0}
+dl div{background:#f3f8f8;padding:6px 10px;border-radius:5px}
+dt{font-size:14px;color:#466371}dd{margin:0;color:#18374b;font-variant-numeric:tabular-nums;font-weight:600}
+p{font-size:15px;margin:10px 0 0;padding:8px 12px;border-left:3px solid #2d7b70;background:#f3f9f7}
+@media(max-width:560px){.grid{grid-template-columns:1fr;gap:2px}main{padding:10px}label{margin:6px 0}svg{font-size:20px}}

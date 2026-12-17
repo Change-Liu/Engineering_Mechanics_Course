@@ -1,0 +1,12 @@
+{
+  "name": "incline-friction",
+  "title": "静摩擦力会改变方向吗？",
+  "version": 1,
+  "entry": "index.html",
+  "needsMathJax": false,
+  "files": [
+    "index.html",
+    "script.js",
+    "styles.css"
+  ]
+}

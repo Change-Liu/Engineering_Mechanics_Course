@@ -1,0 +1,12 @@
+{
+  "name": "beam-load-position",
+  "title": "简支梁：移动荷载，观察两张内力图",
+  "version": 1,
+  "entry": "index.html",
+  "needsMathJax": false,
+  "files": [
+    "index.html",
+    "script.js",
+    "styles.css"
+  ]
+}
