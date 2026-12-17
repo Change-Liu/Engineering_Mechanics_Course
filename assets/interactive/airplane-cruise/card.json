@@ -1,0 +1,12 @@
+{
+  "name": "airplane-cruise",
+  "title": "飞机匀速飞行时，有哪些力？",
+  "version": 1,
+  "entry": "index.html",
+  "needsMathJax": false,
+  "files": [
+    "index.html",
+    "script.js",
+    "styles.css"
+  ]
+}

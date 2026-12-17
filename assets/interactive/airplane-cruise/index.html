@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>飞机匀速飞行时，有哪些力？</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<main>
+<header><h1>飞机匀速飞行时，有哪些力？</h1><button id="reset" type="button">复位</button></header>
+<div class="presets" role="group" aria-label="对比情形"><button type="button" id="preset-balanced">匀速平飞</button> <button type="button" id="preset-thrust">只增大推力</button> <button type="button" id="preset-lift">只减小升力</button></div>
+<div class="grid">
+<div>
+<label for="lift"><span class="label">升力 L<span id="liftVal"></span></span><input id="lift" type="range" min="0" max="180" step="5" value="100" data-unit=" kN"></label>
+<label for="weight"><span class="label">重力 W<span id="weightVal"></span></span><input id="weight" type="range" min="0" max="180" step="5" value="100" data-unit=" kN"></label>
+<label for="thrust"><span class="label">推力 T<span id="thrustVal"></span></span><input id="thrust" type="range" min="0" max="180" step="5" value="50" data-unit=" kN"></label>
+<label for="drag"><span class="label">阻力 D<span id="dragVal"></span></span><input id="drag" type="range" min="0" max="180" step="5" value="50" data-unit=" kN"></label>
+</div>
+<svg id="fig" viewBox="0 0 440 260" role="img" aria-label="飞机匀速飞行时，有哪些力？示意图"></svg>
+</div>
+<dl aria-live="polite">
+<div><dt>水平合力 T − D</dt><dd id="fx"></dd></div>
+<div><dt>竖向合力 L − W</dt><dd id="fy"></dd></div>
+<div><dt>合力大小</dt><dd id="net"></dd></div>
+</dl>
+<p id="note"></p>
+</main>
+</body>
+</html>
