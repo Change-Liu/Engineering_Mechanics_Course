@@ -1,11 +1,11 @@
 <!--page
 {
-  "title": "课程简介 | 工程力学课程",
+  "title": "引言 | 工程力学课程",
   "bodyClass": "docs-body chapter-page home-page university-course",
   "brand": {
     "href": "#course-intro",
-    "ariaLabel": "返回课程简介开头",
-    "title": "课程简介"
+    "ariaLabel": "返回引言开头",
+    "title": "引言"
   },
   "sidebarLabel": "课程目录",
   "math": {
@@ -50,11 +50,50 @@
 -->
       <article class="doc-article">
         <section id="course-intro" class="doc-section doc-hero">
-          <p class="chapter-label">工程力学 · 课程简介</p>
+          <p class="chapter-label">工程力学 · 引言</p>
+        </section>
+
+        <section id="course-history" class="doc-section">
+          <p>站在桥上，桥面虽然静止，却在承受并传递荷载：人和车压在桥面上，支座把荷载传给桥墩，桥墩再传到地基。工程力学先把这些复杂的接触简化为<strong>物体、力和约束</strong>，再用它们回答三个问题：物体能不能平衡？构件能不能承受载荷？如果开始运动，运动又会怎样改变？</p>
+
+          <h2>力学简史</h2>
+          <h3>从杠杆到经典力学：工程问题怎样变成可计算的问题？</h3>
+          <div data-block="table"><table class="lesson-table">
+            <thead><tr><th scope="col">时期与实例</th><th scope="col">今天从中学什么</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">公元前 3 世纪 · 阿基米德研究杠杆平衡</th><td>改变重物离支点的距离，即便重量不变，杠杆也会从平衡变成倾斜。第 2 章将用力矩解释这一点。<a href="https://www.cambridge.org/core/books/abs/works-of-archimedes/on-the-equilibrium-of-planes-book-i/ABD143DE39C93D81B514888D0018D998">《论平面图形的平衡》卷一</a></td></tr>
+              <tr><th scope="row">隋代 · 赵州桥</th><td>主拱把荷载向两端传递，桥台既承受竖向荷载，也要抵抗水平推力。主拱两肩不用石料填实，而是留出小拱孔，减轻了桥自身的重量。这是观察结构怎样传力的实例，并不是说古代工匠使用了今天的平衡方程。<a href="https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/zhaozhou-bridge/">美国土木工程师学会史迹介绍</a></td></tr>
+              <tr><th scope="row">1638 年 · 伽利略讨论构件承载与运动</th><td>同样材料、不同尺寸的梁，承载能力不能只凭外形相似来判断。研究开始把尺寸、载荷和破坏联系起来。<a href="https://galileo.ou.edu/exhibits/discourse-two-new-sciences.html">《关于两门新科学的对话》馆藏</a></td></tr>
+              <tr><th scope="row">1687 年 · 牛顿出版《自然哲学的数学原理》</th><td>运动定律把物体运动的变化与所受的力联系起来。静力学先找其中最容易观察的一种情形：物体保持静止时，哪些力和转动效应必须彼此抵消？<a href="https://cudl.lib.cam.ac.uk/view/PR-ADV-B-00039-00001/1">剑桥大学图书馆初版馆藏</a></td></tr>
+            </tbody>
+          </table></div>
+          <figure data-block="figure" style="max-width:680px;margin:20px auto;text-align:center"><img src="assets/chapter1/mechanics-history.svg" alt="从左到右为杠杆的支点、敞肩拱桥和受力小车的教学示意" style="width:100%;height:auto"><figcaption>图 1-A　杠杆让我们比较转动效应；拱桥让我们追踪荷载；小车让我们思考力与运动。原创示意，不按比例。<a href="assets/chapter1/mechanics-history.svg">查看大图</a></figcaption></figure>
+          <figure data-block="figure" style="max-width:620px;margin:20px auto;text-align:center"><img src="assets/chapter1/zhaozhou-bridge.jpg" alt="赵州桥主拱及桥肩上的小拱" style="width:100%;height:auto"><figcaption>赵州桥实景。先找跨越河道的主拱，再找两肩的小拱。<br><small><a href="https://commons.wikimedia.org/wiki/File:Zhaozhou_or_Anji_Bridge.jpg">wanghongliu、Xyklone / Wikimedia Commons（CC0 1.0）</a></small></figcaption></figure>
+
+        </section>
+
+        <section id="course-applications" class="doc-section">
+          <h2>工程应用</h2>
+          <h3>同一种分析方法，怎样用在桥梁、铁路和飞机上？</h3>
+          <figure data-block="figure" style="max-width:700px;margin:20px auto;text-align:center"><img src="assets/chapter1/mechanics-applications.svg" alt="三幅受力示意：桥梁上车轮向下的荷载和支座向上的反力；轨道上车轮压力及枕木支承；平飞飞机的升力、重力、推力和阻力" style="width:100%;height:auto"><figcaption>图 1-B　先确定研究对象，再决定画哪些力。箭头只表示方向，不代表相对大小；支承和飞行状态均作了简化。<a href="assets/chapter1/mechanics-applications.svg">查看大图</a></figcaption></figure>
+          <ul>
+            <li><strong>桥梁：车辆停在桥面上，两端会各承担一半吗？</strong>把桥面简化为梁，把桥台的作用简化为支座反力。比较车在跨中和靠近一端的位置，便会发现总重量相同，两端分得的力却不同。第 3 章用取矩算这件事。</li>
+            <li><strong>铁路：车轮向下压，荷载由谁接住？</strong>若选一段钢轨为研究对象，车轮作用在它上面，下方扣件和轨枕提供支承。画完外力后，还可以在两支承之间做一个假想截面，问钢轨内部是怎样承担弯曲的。这是第 8 章的问题。</li>
+            <li><strong>航空：飞机匀速平飞，发动机是否还在推？</strong>在简化模型里，升力与重力平衡，推力与阻力平衡。合力为零表示速度不变，不是力都消失了。实际稳态飞行还需满足绕重心的力矩平衡。<a href="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/airplane-cruise-balanced-forces/">NASA Glenn 匀速巡航受力图解</a></li>
+          </ul>
+
+          <h3>试算一下：同一辆车，停在哪里更考验左支座？</h3>
+          <p>把桥简化为两端支承、跨长 6 m 的水平梁，暂不计梁自重。把一辆重 12 kN 的车简化成一个向下的力。车辆在跨中时左右对称，两端各承担 6 kN。若车移到距左端 2 m 处，猜一猜哪端分得更多。</p>
+          <details data-block="example"><summary>核对：为什么左端承担 8 kN？</summary>
+            <p>把左支座 A 想成转轴。车离 A 为 2 m，产生 \(12\times2=24\,\mathrm{kN\cdot m}\) 的顺时针力矩。右支座 B 离 A 为 6 m，只须向上托住 \(24/6=4\,\mathrm{kN}\)，便能抵消这一力矩。</p>
+            <p>两端向上的力还必须与车重平衡，所以左端承担 \(12-4=8\,\mathrm{kN}\)。车重没变，变的是车相对于支座的距离。<a href="chapter3-plane-general.html#pg-35">到第 3 章拖动荷载，看看反力怎样变化</a>。</p>
+          </details>
+          <figure data-block="figure" style="max-width:640px;margin:20px auto;text-align:center"><img src="assets/photos/beijing-national-stadium.jpg" alt="国家体育场（鸟巢）外景" style="width:100%;height:auto"><figcaption>国家体育场（鸟巢）：交错的钢结构需要精确的受力分析<br><small style="color:#7a8a8f"><a href="https://commons.wikimedia.org/wiki/File:Beijing_China_Beijing-National-Stadium-02.jpg">Photo by CEphoto, Uwe Aranas</a> / <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>（缩小尺寸）</small></figcaption></figure>
+          <div data-block="note"><p><strong>进入第 1 章前，先练会第一步：</strong>只取桥板作研究对象，画上车轮荷载和桥板自重，再画支座向上的反力。再改取“桥板＋支座”为研究对象，同一接触处的力就变成内部相互作用，不再画在这张整体受力图上。<a href="chapter1-statics.html#st-fbd">1.5 节</a>会用同一方法处理不同结构。</p></div>
         </section>
 
         <section id="course-overview" class="doc-section">
-          <h2>课程简介</h2>
+          <h2>课程总览</h2>
           <p>一根横梁托住重物时，支座要承担多大的力？梁会不会弯得太厉害？这两个问题分别对应本网站的两条主线：<strong>静力学</strong>先求物体如何平衡，<strong>材料力学</strong>再判断构件的应力、变形与承载能力。</p>
           <div data-block="note">
             <p><strong>第 1–5 章：先画受力图，再列平衡方程。</strong>明确研究的是整座结构还是单个构件，把支座和连接换成相应的约束力，再用力与力矩方程求未知量。</p>
@@ -87,30 +126,7 @@
         </section>
 
         <section id="course-requirements" class="doc-section">
-          <h2>学习要求与成绩评定</h2>
-          <h3>1 先修课程</h3>
-          <ul>
-            <li>高等数学：连续函数、微分、积分等；</li>
-            <li>大学物理：力、摩擦等基本概念。</li>
-          </ul>
-          <h3>2 学习要求</h3>
-          <ul>
-            <li>专心听讲，课后认真看书，掌握相关概念和公式的应用；</li>
-            <li>及时、独立完成作业。</li>
-          </ul>
-          <h3>3 成绩构成</h3>
-          <div data-block="table"><table class="lesson-table">
-            <thead><tr><th scope="col">项目</th><th scope="col">分值</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">作业（书面作业、网络作业）</th><td>20</td></tr>
-              <tr><th scope="row">实验</th><td>10</td></tr>
-              <tr><th scope="row">随堂测验、期中考试</th><td>10</td></tr>
-              <tr><th scope="row">期末考试</th><td>60</td></tr>
-            </tbody>
-          </table></div>
-          <div data-block="note"><p>期末考试成绩低于 45 分而平时成绩偏高的，平时成绩将向下修正；实验必须完成（含重修学生），无实验成绩者总评为零。成绩构成以期末考试前公布的最终标准为准。</p></div>
-          <h3>4 课堂要求</h3>
-          <p>课堂上不看手机、平板等电子产品，不吃东西，不写其他作业，不说话或做其他不适合课堂的事。</p>
+          <h2>开始学习</h2>
           <div class="chapter-next"><a href="chapter1-statics.html#st-chapter-intro">进入第 1 章：静力学基础</a></div>
         </section>
       </article>

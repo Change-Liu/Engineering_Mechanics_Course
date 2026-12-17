@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "pages": [
-    {"file": "index.html", "nav": "课程简介", "navIntro": {"id": "course-intro", "label": "工程力学"}},
+    {"file": "index.html", "nav": "引言", "navIntro": {"id": "course-intro", "label": "工程力学"}},
     {"file": "chapter1-statics.html", "nav": "第 1 章 静力学基础"},
     {"file": "chapter2-plane-basic.html", "nav": "第 2 章 平面基本力系"},
     {"file": "chapter3-plane-general.html", "nav": "第 3 章 平面任意力系"},

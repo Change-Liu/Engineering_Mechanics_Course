@@ -6,7 +6,7 @@
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   "use strict";
   const nodes = [
-    {"id":"course-intro","href":"index.html#course-intro","short":["课程","简介"],"full":"课程简介","chapter":"课程简介","hub":true},
+    {"id":"course-intro","href":"index.html#course-intro","short":["课程","引言"],"full":"引言","chapter":"引言","hub":true},
     {"id":"st-chapter-intro","href":"chapter1-statics.html#st-chapter-intro","short":["静力学","基础"],"full":"第1章 静力学基础","chapter":"第1章","hub":true},
     {"id":"st-tasks","href":"chapter1-statics.html#st-tasks","short":["内容","任务"],"full":"1.1 工程力学的内容与任务","chapter":"第1章","parent":"st-chapter-intro"},
     {"id":"st-concepts","href":"chapter1-statics.html#st-concepts","short":["基本","概念"],"full":"1.2 静力学的基本概念","chapter":"第1章","parent":"st-chapter-intro"},
