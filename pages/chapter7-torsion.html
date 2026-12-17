@@ -53,11 +53,12 @@
         <section id="to-chapter-intro" class="doc-section doc-hero">
           <p class="chapter-label">第 7 章 · 扭转</p>
         </section>
+          <div data-block="note"><p><strong>对照教材（印刷页）。</strong>《工程力学教程》第 4 版，§7-1（第 179–181 页）介绍正扭矩与扭矩图；§7-2（第 181–183 页）先用薄壁圆筒说明切应变；§7-3（第 183–184 页的推导起点）再把几何关系、物理关系和静力学关系用于一般圆轴。</p></div>
           <div data-block="note"><p><strong>为什么传动轴常做成空心？</strong>先判断轴的哪一段在传递扭矩，再看截面上的哪部分材料出力最多。最后要回答两个不同的问题：轴会不会坏？两端会不会转过太大的相对角度？</p></div>
         <section id="to-71" class="doc-section">
           <h2>7.1 扭矩和扭矩图</h2>
           <p>在螺丝刀柄上施加一个力偶，刀头受到反向的阻力偶。两端力偶平衡，并不表示中间没有内力。沿横截面截开，保留的一段需要一个内力偶来维持平衡，它的矩就是<strong>扭矩</strong> \(T\)。</p>
-          <p>用右手四指顺着截面内力偶的转向弯曲。若拇指指向保留段切口的外法线，扭矩为正，反之为负。截面两侧内力偶互为作用与反作用，外法线也相反，因此算出的扭矩符号应相同。</p>
+          <p>用右手四指顺着截面内力偶的转向弯曲。若拇指指向保留段切口的外法线，扭矩为正，反之为负。这里的“向外”随所取杆段变化，不能把“向右”一律当成正扭矩。截面两侧内力偶互为作用与反作用，外法线也相反，因此算出的扭矩符号应相同。</p>
           <h3>从功率和转速求外力偶矩</h3>
           <p>每转一圈，恒定力偶矩的做功为 \(2\pi M_e\)。轴每分钟转 \(n\) 圈，则 \(P=M_e\omega\)，其中 \(\omega=2\pi n/60\)。按下列单位代入可求力偶矩大小，转向另作判断：</p>
           <div data-block="formula">\[ M_e\;(\mathrm{N\,m})\simeq9550\,\frac{P\;(\mathrm{kW})}{n\;(\mathrm{r/min})}. \]</div>
@@ -73,7 +74,7 @@
           <p>在一支薄壁圆筒上画一条纵线和一圈横线。扭转后纵线倾斜，原来的直角改变了。这个小角度的改变量用弧度表示，称为<strong>切应变</strong> \(\gamma\)。设筒长 \(l\)，平均半径 \(r_0\)，壁厚 \(\delta\ll r_0\)，两端的相对转角为 \(\varphi\)。</p>
           <p>把筒壁沿纵线剪开展平，端部的相对切向移动约为 \(r_0\varphi\)。小变形时，切应变等于这段移动量除以筒长。在线弹性范围内，切应力与切应变成正比：</p>
           <div data-block="formula">\[ \gamma\simeq\frac{r_0\varphi}{l},\qquad \tau=G\gamma,\qquad G=\frac{E}{2(1+\nu)}. \]</div>
-          <p>最后一个关系用于各向同性线弹性材料。薄壁圆筒各处距圆心几乎相同，可以近似认为切应力大小沿壁厚不变、方向沿圆周切线。每一小块面积上的切力都以约 \(r_0\) 的力臂产生扭矩，所以</p>
+          <p>最后一个关系用于各向同性线弹性材料。薄壁圆筒各处距圆心几乎相同，可以近似认为切应力大小沿圆周相同，且近似不随壁厚坐标变化，方向沿圆周切线。这一步用到了薄壁近似；一般空心圆轴的内、外表面切应力不相等。每一小块面积上的切力都以约 \(r_0\) 的力臂产生扭矩，所以</p>
           <div data-block="formula">\[ T\simeq\tau(2\pi r_0\delta)r_0,\qquad \tau\simeq\frac{T}{2\pi r_0^2\delta}. \]</div>
           <details data-block="example"><summary>例 7-2　薄壁管的壁厚加倍，切应力怎样变？</summary>
             <p>设 \(r_0=50\ \mathrm{mm}\)，\(\delta=2\ \mathrm{mm}\)，\(T=1\ \mathrm{kN\,m}=10^6\ \mathrm{N\,mm}\)。切应力约为 \(10^6/(2\pi\times50^2\times2)=31.8\ \mathrm{MPa}\)。</p>
@@ -83,12 +84,12 @@
         <section id="to-73" class="doc-section">
           <h2>7.3 圆杆扭转时的应力和变形</h2>
           <h3>第 1 步：由相邻截面的相对转动求剪应变</h3>
-          <p>将等直圆轴的横截面看作绕轴线转动的刚性圆盘。相距 \(\mathrm dx\) 的两个截面相对转过 \(\mathrm d\varphi\)。半径为 \(\rho\) 的纤维，两个端点沿圆周方向错开 \(\rho\,\mathrm d\varphi\)。这个错开量除以原来的间距，就得到小变形下的剪应变。</p>
+          <p>教材先看圆轴表面预先画好的横向圆周线：受扭后各圈仍保持圆形，只是转过的角度不同。据此采用圆杆扭转的<strong>平面假设</strong>：等直圆轴的横截面仍为平面，可看作绕轴线转动的刚性圆盘。不要把这一假设套到会发生翘曲的矩形截面上。相距 \(\mathrm dx\) 的两个截面相对转过 \(\mathrm d\varphi\)。半径为 \(\rho\) 的纤维，两个端点沿圆周方向错开 \(\rho\,\mathrm d\varphi\)。这个错开量除以原来的间距，就得到小变形下的剪应变。</p>
           <div data-block="formula">\[ \gamma_\rho=\frac{\rho\,\mathrm d\varphi}{\mathrm dx}. \]</div>
           <h3>第 2 步：用剪切胡克定律把应变换成应力</h3>
           <p>对均匀线弹性材料，\(\tau_\rho=G\gamma_\rho\)。在同一个截面，单位长度扭转角和 \(G\) 对所有材料点都一样，只有到轴线的距离 \(\rho\) 不同，因此切应力沿半径线性变化。</p>
           <h3>第 3 步：由截面力矩平衡确定应力的大小</h3>
-          <p>取一个面积为 \(\mathrm dA\) 的小面元。切应力给出的切向力是 \(\tau_\rho\,\mathrm dA\)，力臂是 \(\rho\)。所有小面元贡献的力矩相加，必须等于这一截面传递的扭矩。</p>
+          <p>取一个面积为 \(\mathrm dA\) 的小面元。切应力给出的切向力是 \(\tau_\rho\,\mathrm dA\)，力臂是 \(\rho\)。所有小面元贡献的力矩相加，必须等于这一截面传递的扭矩。注意：几何关系给出的是应力如何随半径变化，只有与这条力矩平衡式合用，才能从已知扭矩算出实际应力。</p>
           <div data-block="formula">\[ T=\int_A \rho\tau_\rho\,\mathrm dA=G\frac{\mathrm d\varphi}{\mathrm dx}\int_A\rho^2\,\mathrm dA. \]</div>
           <p>设极惯性矩 \(I_p=\int_A\rho^2\,\mathrm dA\)，抗扭截面系数 \(W_p=I_p/R\)，其中 \(R\) 为外半径。均质、线弹性圆轴满足</p>
           <div data-block="formula">\[ \tau_\rho=\frac{T\rho}{I_p},\qquad \tau_{\max}=\frac{\lvert T\rvert}{W_p},\qquad \frac{\mathrm d\varphi}{\mathrm dx}=\frac{T}{GI_p}. \]</div>
